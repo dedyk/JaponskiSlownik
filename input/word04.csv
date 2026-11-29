@@ -13362,7 +13362,7 @@ okazale
 w widocznym miejscu
 na widoku
 w godny sposób",,DICTIONARY2_SOURCE,,GroupId: 2028160
-306328,WORD_NOUN,,KATAKANA,,,-,ラウラミドプロピル・ベタイン,,rauramidopuropiru betain,lauramidopropylo beitaina,"składnik kosmetyków, ang: lauramidopropyl beitaine",DICTIONARY2_SOURCE,,GroupId: 2240770
+306328,WORD_NOUN,,KATAKANA,,,-,ラウラミドプロピル・ベタイン,,rauramidopuropiru betain,lauramidopropyl betaine,składnik kosmetyków,DICTIONARY2_SOURCE,,GroupId: 2240770
 306329,WORD_NOUN,,KATAKANA,,,-,ヒット・エンド・ラン,,hitto endo ran,hit-and-run,baseball,DICTIONARY2_SOURCE,,GroupId: 1103810
 306330,WORD_NOUN,,KATAKANA,,,-,ヒットアンドラン,,hitto ando ran,hit-and-run,baseball,DICTIONARY2_SOURCE,,GroupId: 1103810
 306331,WORD_NOUN,,KATAKANA,,,-,ヒット・アンド・ラン,,hitto ando ran,hit-and-run,baseball,DICTIONARY2_SOURCE,,GroupId: 1103810
@@ -23156,9 +23156,12 @@ drużyna gości (sport)",,DICTIONARY2_SOURCE,,GroupId: 1104750
 haha",slang internetowy; od 笑った,DICTIONARY2_SOURCE,,GroupId: 2599620
 310145,WORD_EXPRESSION,,HIRAGANA,,,-,わらた,,warata,"LOL
 haha",slang internetowy; od 笑った,DICTIONARY2_SOURCE,,GroupId: 2599620
-310146,WORD_NOUN,,KATAKANA_EXCEPTION,,,-,ミステリィ,,misuterii,"tajemnica
-zagadka
-misterium",ang: mystery,DICTIONARY2_SOURCE,,GroupId: 1130740
+310146,WORD_NOUN,,KATAKANA_EXCEPTION,,,-,ミステリィ,,misuterii,"tajemnica (ang: mystery)
+zagadka (ang: mystery)
+misterium (ang: mystery)
+powieść kryminalna
+opowiadanie kryminalne
+kryminał (gatunek literacki)",,DICTIONARY2_SOURCE,,GroupId: 1130740
 310147,WORD_NOUN,,KATAKANA,,,-,アルコル,,arukoru,Alkor,astronomia; gwiazda w konstelacji Wielkiej Niedźwiedzicy,DICTIONARY2_SOURCE,,GroupId: 2864247
 310148,WORD_NOUN,,KATAKANA,,,ＭＣ,エム・シー,,emu shii,"mistrz ceremonii (ang: master of ceremonies)
 przerwa między utworami, w której wykonawcy rozmawiają z publicznością
@@ -25446,8 +25449,8 @@ Kagoshima mochi wykonane z mieszanki mąki ryżowej i pasty ze słodkiej fasoli 
 311264,WORD_NOUN,,HIRAGANA,,,舞台探訪,ぶたいたんぼう,,butai tanbou,"wyszukiwanie i fotografowanie miejsc wykorzystywanych jako scenerie w anime, mandze itp.",,DICTIONARY2_SOURCE,,GroupId: 2864751
 311265,WORD_NOUN,,HIRAGANA,,,頭陀,ずだ,,zuda,"praktyki ascetyczne (buddyzm)
 pozbycie się pragnień związanych z jedzeniem, ubraniem i schronieniem (buddyzm)
-medycyna religijna (buddyzm)
-mnich żebraczy (buddyzm)
+zakon żebraczy (buddyzm)
+zakonnik żebraczy (buddyzm)
 worek (skrót)
 torba podróżna (skrót)",,DICTIONARY2_SOURCE,,GroupId: 2864774
 311266,WORD_NOUN,,HIRAGANA,,,嫁期,かき,,kaki,wiek małżeński,archaizm,DICTIONARY2_SOURCE,,GroupId: 2864782
@@ -41056,7 +41059,8 @@ fontanna na terenie świątyni",,DICTIONARY2_SOURCE,,GroupId: 2868677
 WORD_NOUN",,HIRAGANA,,,縄目の恥,なわめのはじ,,nawame no haji,hańba bycia schwytanym i związanym jak przestępca,przestarzałe słowo,DICTIONARY2_SOURCE,,GroupId: 2868678
 318585,WORD_NOUN,,HIRAGANA,,,溶鉄,ようてつ,,youtetsu,stopione żelazo,,DICTIONARY2_SOURCE,,GroupId: 2868679
 318586,WORD_NOUN,,HIRAGANA,,,熔鉄,ようてつ,,youtetsu,stopione żelazo,,DICTIONARY2_SOURCE,,GroupId: 2868679
-318587,WORD_NOUN,,HIRAGANA,,,歯内治療学,しないちりょうがく,,shinai chiryougaku,endodoncja,dentystyka,DICTIONARY2_SOURCE,,GroupId: 2868680
+318587,WORD_NOUN,,HIRAGANA,,,歯内治療学,しないちりょうがく,,shinai chiryougaku,"endodontologia
+endodoncja",dentystyka,DICTIONARY2_SOURCE,,GroupId: 2868680
 318588,WORD_NOUN,,KATAKANA,,,-,ネップリ,,neppuri,drukowanie online (usługa),skrót; potocznie,DICTIONARY2_SOURCE,,GroupId: 2868681
 318589,WORD_NOUN,,HIRAGANA,,,板木,ばんぎ,,bangi,drewniana deska uderzana młotkiem jako sygnał,,DICTIONARY2_SOURCE,DUPLICATE 66749,GroupId: 2868686
 318590,WORD_NOUN,,HIRAGANA,,,住血吸虫症,じゅうけつきゅうちゅうしょう,,juuketsu kyuuchuushou,"schistosomatoza
@@ -71780,3 +71784,17 @@ chichotanie",,DICTIONARY2_SOURCE,,GroupId: 2223020
 działać na czyjąś korzyść",,DICTIONARY2_SOURCE,,GroupId: 2873564
 328521,WORD_NOUN,,HIRAGANA,,,悪形,あくけい,,akukei,zła sytuacja,"np. shogi, othello",DICTIONARY2_SOURCE,DUPLICATE 189496,GroupId: 2873565
 328522,WORD_NOUN,,HIRAGANA,,,眼閃,がんせん,,gansen,fotyzm,fizjologia; skrót; złudne wrażenia świetlne lub barwne,DICTIONARY2_SOURCE,,GroupId: 2873566
+328523,WORD_PREFIX,,HIRAGANA,,,再来,さらい,,sarai,... po następnym,"tygodniu, miesiącu itp., nie do użycia z 日",DICTIONARY2_SOURCE,DUPLICATE 45578,GroupId: 2873591
+328524,WORD_VERB_RU,,HIRAGANA,,,縊れる,くびれる,,kubireru,powiesić się,przestarzałe słowo,DICTIONARY2_SOURCE,,GroupId: 2873595
+328525,"WORD_ADVERB
+WORD_ADVERB_TO
+WORD_NOUN",,HIRAGANA_KATAKANA,,,-,すーはー,,suuhaa,"(oddychać) głęboko
+ciężko",onomatopeiczne lub mimetyczne słowo,DICTIONARY2_SOURCE,,GroupId: 2873596
+328526,"WORD_ADVERB
+WORD_ADVERB_TO
+WORD_NOUN",,KATAKANA,,,-,スーハー,,suuhaa,"(oddychać) głęboko
+ciężko",onomatopeiczne lub mimetyczne słowo,DICTIONARY2_SOURCE,,GroupId: 2873596
+328527,"WORD_ADVERB
+WORD_ADVERB_TO",,HIRAGANA,,,-,けほけほ,,keho keho,lekko i wielorotnie,onomatopeiczne lub mimetyczne słowo; kaszel,DICTIONARY2_SOURCE,,GroupId: 2873599
+328528,"WORD_ADVERB
+WORD_ADVERB_TO",,KATAKANA,,,-,ケホケホ,,keho keho,lekko i wielorotnie,onomatopeiczne lub mimetyczne słowo; kaszel,DICTIONARY2_SOURCE,,GroupId: 2873599
