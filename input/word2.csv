@@ -1,4 +1,4 @@
-HEADER,1.10,2026-11-30,,,,,,,,
+HEADER,1.10,2026-12-01,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -8155,7 +8155,7 @@ BEGIN,2146610,,,,,,,,,
 KANJI,2146610,ＬＨＲ,,,,,,,,
 READING,2146610,KATAKANA,ロングホームルーム,rongu hoomuruumu,-,,,,,
 READING,2146610,KATAKANA,ロング・ホームルーム,rongu hoomuruumu,-,,,,,
-SENSE_COMMON,2146610,,,noun (common) (futsuumeishi),see|-|1122110|-|-|ホームルーム|ホームルーム,,,,,
+SENSE_COMMON,2146610,,,noun (common) (futsuumeishi),see|-|1122110|1|-|ホームルーム|ホームルーム[1],,,,,
 SENSE_ENG,2146610,"long homeroom
 occasional or periodic extra long registration class or assembly in a school (e.g. for activities not related to class work)",,,,,,,,
 SENSE_POL,2146610,"długa godzina wychowawcza
@@ -43345,8 +43345,24 @@ END,1404870,,,,,,,,,
 BEGIN,1035260,,,,,,,,,
 READING,1035260,KATAKANA,オペレーション,opereeshon,-,,,gai1,,
 SENSE_COMMON,1035260,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1035260,operation,,,,,,,,
-SENSE_POL,1035260,operacja,ang: operation,,,,,,,
+SENSE_ENG,1035260,"operation
+running (of equipment, etc.)",,,,,,,,
+SENSE_POL,1035260,"działanie
+praca (np. urządzenia)",ang: operation,,,,,,,
+SENSE_COMMON,1035260,,,noun (common) (futsuumeishi),,medicine,,,,
+SENSE_ENG,1035260,"surgery
+surgical operation",,,,,,,,
+SENSE_POL,1035260,"operacja
+operacja chirurgiczna",ang: operation,,,,,,,
+SENSE_COMMON,1035260,,,noun (common) (futsuumeishi),,finance,,,,
+SENSE_ENG,1035260,open market operation (by a central bank),,,,,,,,
+SENSE_POL,1035260,operacja na otwartym rynku,wykonana przez bank centralny,,,,,,,
+SENSE_COMMON,1035260,,,noun (common) (futsuumeishi),,military,,,,
+SENSE_ENG,1035260,military operation,,,,,,,,
+SENSE_POL,1035260,operacja wojskowa,,,,,,,,
+SENSE_COMMON,1035260,,,noun (common) (futsuumeishi),,mathematics,,,,
+SENSE_ENG,1035260,mathematical operation,,,,,,,,
+SENSE_POL,1035260,operacja matematyczna,,,,,,,,
 END,1035260,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -178768,17 +178784,19 @@ END,2843706,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1005900,,,,,,,,,
-READING,1005900,HIRAGANA,じゃあ,jaa,-,,,ichi1,,
 READING,1005900,HIRAGANA,じゃ,ja,-,,,spec1,,
+READING,1005900,HIRAGANA,じゃあ,jaa,-,,,ichi1,,
+INFO_ENG,1005900,from では|note,,,,,,,,
+INFO_POL,1005900,"od では, połączenie partykuł de i wa|note",,,,,,,,
 SENSE_COMMON,1005900,,,conjunction,see|-|1008450|1|-|では|では[1],,,,,
 SENSE_ENG,1005900,"then
 well
 so
-well then",from では,,,,,,,
+well then",,,,,,,,
 SENSE_POL,1005900,"wtedy
 wówczas
-więc","od では, połączenie partykuł de i wa",,,,,,,
-SENSE_COMMON,1005900,,,interjection (kandoushi),see|-|2135480|-|-|じゃあまた|じゃあまた,,colloquial,,,
+więc",,,,,,,,
+SENSE_COMMON,1005900,,,interjection (kandoushi),see|-|1008450|2|-|では|では[2],,colloquial,,,
 SENSE_ENG,1005900,"bye then
 see you",when parting,,,,,,,
 SENSE_POL,1005900,"to na razie
@@ -186677,6 +186695,11 @@ SENSE_COMMON,1059450,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1059450,seat,,,,,,,,
 SENSE_POL,1059450,"siedzenie
 miejsce",ang: seat,,,,,,,
+SENSE_COMMON,1059450,,,noun (common) (futsuumeishi),,sports,,,,
+SENSE_ENG,1059450,"defensive position (in baseball, volleyball, etc.)
+fielding position",,,,,,,,
+SENSE_POL,1059450,"pozycja obronna (w baseballu, siatkówce itp.)
+pozycja w polu",,,,,,,,
 END,1059450,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -239574,7 +239597,7 @@ END,2849635,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2848030,,,,,,,,,
 READING,2848030,KATAKANA,キーマウ,kiimau,-,,,,,
-SENSE_COMMON,2848030,,,noun (common) (futsuumeishi),"see|-|1040910|-|-|キーボード|キーボード
+SENSE_COMMON,2848030,,,noun (common) (futsuumeishi),"see|-|1040910|1|-|キーボード|キーボード[1]
 see|-|1127140|2|-|マウス|マウス[2]",video games,"abbreviation
 slang",,,
 SENSE_ENG,2848030,keyboard and mouse (as controls for a computer game),,,,,,,,
@@ -291097,6 +291120,12 @@ jednak
 jednakże
 chociaż
 mimo że","pierwsza część zdania nie odpowiada temu, czego oczekiwano w pierwszym zdaniu, bądź drugie zdanie jest przeciwne pierwszemu",,,,,,,
+SENSE_COMMON,1004200,,,particle,,,colloquial,,,
+SENSE_ENG,1004200,"... though
+... but",sentence-final; softens a statement or invites a reply,,,,,,,
+SENSE_POL,1004200,"... chociaż
+... aczkolwiek
+... ale",umieszczone na końcu zdania; łagodzi ton wypowiedzi lub zachęca do odpowiedzi,,,,,,,
 END,1004200,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -314303,8 +314332,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-11-30,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-11-30,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-01,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-01,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -360630,7 +360659,7 @@ BEGIN,2848445,,,,,,,,,
 KANJI,2848445,ＳＨＲ,,,,,,,,
 READING,2848445,KATAKANA,ショートホームルーム,shooto hoomuruumu,-,,,,,
 READING,2848445,KATAKANA,ショート・ホームルーム,shooto hoomuruumu,-,,search-only kana form,,,
-SENSE_COMMON,2848445,,,noun (common) (futsuumeishi),"see|-|1122110|-|-|ホームルーム|ホームルーム
+SENSE_COMMON,2848445,,,noun (common) (futsuumeishi),"see|-|1122110|1|-|ホームルーム|ホームルーム[1]
 see|-|2146610|-|ＬＨＲ|ロングホームルーム|ＬＨＲ(ロングホームルーム)",,abbreviation,,,
 SENSE_ENG,2848445,short homeroom (at the beginning and end of the school day),,,,,,,,
 SENSE_POL,2848445,krótka lekcja wychowawcza,na początku lub końcu szkolnego dnia,,,,,,,
@@ -454028,8 +454057,20 @@ END,2855838,,,,,,,,,
 BEGIN,1110340,,,,,,,,,
 READING,1110340,KATAKANA,フォーム,foomu,-,,,gai1,,
 SENSE_COMMON,1110340,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1110340,form,,,,,,,,
-SENSE_POL,1110340,formularz,ang: form,,,,,,,
+SENSE_ENG,1110340,"form
+shape
+format",,,,,,,,
+SENSE_POL,1110340,"forma
+kształt
+format",ang: form,,,,,,,
+SENSE_COMMON,1110340,,,noun (common) (futsuumeishi),,sports,,,,
+SENSE_ENG,1110340,"form (of a swing, throw, etc.)
+posture",,,,,,,,
+SENSE_POL,1110340,"forma (wymachu, rzutu itp.)
+pozycja",ang: form,,,,,,,
+SENSE_COMMON,1110340,,,noun (common) (futsuumeishi),,computing,,,,
+SENSE_ENG,1110340,form (for data entry),,,,,,,,
+SENSE_POL,1110340,formularz,"do wprowadzania danych, ang: form",,,,,,,
 END,1110340,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -460465,7 +460506,7 @@ END,2855963,,,,,,,,,
 BEGIN,2855934,,,,,,,,,
 READING,2855934,KATAKANA,フォルム,forumu,-,,,,,
 COMMON,2855934,-|-|fre|forme,,,,,,,,
-SENSE_COMMON,2855934,,,noun (common) (futsuumeishi),see|-|1110340|-|-|フォーム|フォーム,,,,,
+SENSE_COMMON,2855934,,,noun (common) (futsuumeishi),see|-|1110340|1|-|フォーム|フォーム[1],,,,,
 SENSE_ENG,2855934,"form
 shape",,,,,,,,
 SENSE_POL,2855934,"forma
@@ -505641,6 +505682,10 @@ SENSE_POL,1005010,"kosz na śmieci
 kubeł na śmieci
 pojemnik na śmieci
 śmietnik",,,,,,,,
+SENSE_COMMON,1005010,,,noun (common) (futsuumeishi),,computing,,,,
+SENSE_ENG,1005010,"recycle bin
+trash",,,,,,,,
+SENSE_POL,1005010,kosz na śmieci,,,,,,,,
 END,1005010,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -554283,13 +554328,17 @@ END,1365230,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1595170,,,,,,,,,
-KANJI,1595170,真跡,,,,,,,,
 KANJI,1595170,真蹟,,,,,,,,
-KANJI,1595170,真迹,,,,,,,,
+KANJI,1595170,真跡,,,,,,,,
+KANJI,1595170,真迹,rarely used kanji form,,,,,,,
 READING,1595170,HIRAGANA,しんせき,shinseki,-,,,,,
 SENSE_COMMON,1595170,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1595170,true autograph,,,,,,,,
-SENSE_POL,1595170,prawdziwy autograf,,,,,,,,
+SENSE_ENG,1595170,"genuine specimen of somebody's handwriting
+authentic handwriting
+autograph",,,,,,,,
+SENSE_POL,1595170,"prawdziwy wzór czyjegoś pisma ręcznego
+autentyczne pismo ręczne
+autograf",,,,,,,,
 END,1595170,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -586301,9 +586350,31 @@ BEGIN,1044070,,,,,,,,,
 READING,1044070,KATAKANA,クラス,kurasu,-,,,"gai1
 ichi1",,
 SENSE_COMMON,1044070,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1044070,class,,,,,,,,
+SENSE_ENG,1044070,class (group of students),,,,,,,,
+SENSE_POL,1044070,klasa,"grupa uczniów, ang: class",,,,,,,
+SENSE_COMMON,1044070,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1044070,"class
+category
+type",,,,,,,,
 SENSE_POL,1044070,"klasa
-grupa",ang: class,,,,,,,
+kategoria
+typ",ang: class,,,,,,,
+SENSE_COMMON,1044070,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1044070,"rank
+grade
+level",,,,,,,,
+SENSE_POL,1044070,"pozycja
+stopień
+poziom",ang: class,,,,,,,
+SENSE_COMMON,1044070,,,noun (common) (futsuumeishi),,computing,,,,
+SENSE_ENG,1044070,class (in object-oriented programming),,,,,,,,
+SENSE_POL,1044070,klasa,"w programowaniu obiektowym, ang: class",,,,,,,
+SENSE_COMMON,1044070,,,noun (common) (futsuumeishi),,mathematics,,,,
+SENSE_ENG,1044070,class (in set theory),,,,,,,,
+SENSE_POL,1044070,klasa,"w teorii zbiorów, ang: class",,,,,,,
+SENSE_COMMON,1044070,,,noun (common) (futsuumeishi),,biology,,,,
+SENSE_ENG,1044070,class (taxonomic rank),,,,,,,,
+SENSE_POL,1044070,klasa,"stopień taksonomiczny, ang: class",,,,,,,
 END,1044070,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -589580,6 +589651,14 @@ SENSE_COMMON,1513440,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1513440,"guarantee
 warranty",,,,,,,,
 SENSE_POL,1513440,gwarancja,,,,,,,,
+SENSE_COMMON,1513440,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1513440,"insurance payout
+insurance proceeds",,,,,,,,
+SENSE_POL,1513440,"wypłata z tytułu ubezpieczenia
+środki z ubezpieczenia",,,,,,,,
+SENSE_COMMON,1513440,,,noun (common) (futsuumeishi),see|-|1256270|-|健康保険|-|健康保険,,abbreviation,,,
+SENSE_ENG,1513440,health insurance,,,,,,,,
+SENSE_POL,1513440,ubezpieczenie zdrowotne,,,,,,,,
 END,1513440,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -597417,10 +597496,18 @@ READING,1019950,KATAKANA,アンコール,ankooru,-,,,gai1,,
 SENSE_COMMON,1019950,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
 transitive verb
-intransitive verb",,,,,,
+intransitive verb",,music,,,,
 SENSE_ENG,1019950,encore,,,,,,,,
 SENSE_POL,1019950,"bis
 bisowanie","dodatkowy utwór grany na koniec koncertu, ang: encore",,,,,,,
+SENSE_COMMON,1019950,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1019950,"repeat performance
+rerun
+repeat broadcast",,,,,,,,
+SENSE_POL,1019950,"powtórka
+powtórka występu
+powtórka transmisji
+retransmisja",,,,,,,,
 END,1019950,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -614390,7 +614477,7 @@ SENSE_COMMON,1551530,,,"Ichidan verb
 transitive verb",see|-|1217790|-|顔を立てる|-|顔を立てる,,,,,
 SENSE_ENG,1551530,"to save (someone's) face
 to make (someone) look good
-to avoid embarassing (someone)",usu. as ...の顔を～,,,,,,,
+to avoid embarrassing (someone)",usu. as ...の顔を～,,,,,,,
 SENSE_POL,1551530,"zachować (komuś) twarz
 sprawić, by (ktoś) wypadł dobrze
 uniknąć zawstydzenia (kogoś)",zwykle jako ...の顔を～,,,,,,,
@@ -635027,7 +635114,7 @@ END,1035040,,,,,,,,,
 BEGIN,1035150,,,,,,,,,
 READING,1035150,KATAKANA,オペ,ope,-,,,gai1,,
 SENSE_COMMON,1035150,,,"noun (common) (futsuumeishi)
-noun or participle which takes the aux. verb suru",see|-|1035260|-|-|オペレーション|オペレーション,,abbreviation,,,
+noun or participle which takes the aux. verb suru",see|-|1035260|1|-|オペレーション|オペレーション[1],,abbreviation,,,
 SENSE_ENG,1035150,operation,,,,,,,,
 SENSE_POL,1035150,operacja,,,,,,,,
 END,1035150,,,,,,,,,
@@ -657600,7 +657687,7 @@ SENSE_COMMON,2594160,,,noun (common) (futsuumeishi),see|-|1457320|-|-|トン|ト
 SENSE_ENG,2594160,"ton
 tonne",,,,,,,,
 SENSE_POL,2594160,tona,,,,,,,,
-SENSE_COMMON,2594160,,,noun (common) (futsuumeishi),see|-|1075760|-|-|ターミナル|ターミナル,,,,,
+SENSE_COMMON,2594160,,,noun (common) (futsuumeishi),see|-|1075760|1|-|ターミナル|ターミナル[1],,,,,
 SENSE_ENG,2594160,(airport) terminal,,,,,,,,
 SENSE_POL,2594160,terminal lotniczy,,,,,,,,
 SENSE_COMMON,2594160,,,noun (common) (futsuumeishi),"see|-|1000160|-|Ｔシャツ|-|Ｔシャツ
@@ -670177,8 +670264,7 @@ READING,1302070,HIRAGANA,まいる,mairu,-,,,"ichi1
 news2
 nf35",,
 SENSE_COMMON,1302070,,,"Godan verb with 'ru' ending
-intransitive verb",,,"humble (kenjougo) language
-word usually written using kana alone",,,
+intransitive verb",,,humble (kenjougo) language,,,
 SENSE_ENG,1302070,"to go
 to come",usu. as 参ります,,,,,,,
 SENSE_POL,1302070,"iść
@@ -670265,11 +670351,12 @@ to present (a cup of sake)",,,,,,,,
 SENSE_POL,1302070,"złożyć w ofierze (alkohol)
 podarować (kielich sake)",,,,,,,,
 SENSE_COMMON,1302070,,,"auxiliary verb
-Godan verb with 'ru' ending",,,humble (kenjougo) language,,,
+Godan verb with 'ru' ending",,,"word usually written using kana alone
+humble (kenjougo) language",,,
 SENSE_ENG,1302070,"to go
-to come",after the -te form of a verb; oft. as 参ります,,,,,,,
+to come",after the -te form of a verb; oft. as まいります,,,,,,,
 SENSE_POL,1302070,"iść
-przyjść",po formie te czasownika; często jako 参ります,,,,,,,
+przyjść",po formie te czasownika; często jako まいります,,,,,,,
 END,1302070,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -674554,6 +674641,12 @@ SENSE_COMMON,1548570,,,"Godan verb with 'mu' ending
 intransitive verb",,,,,,
 SENSE_ENG,1548570,to fall into (e.g. a hole),,,,,,,,
 SENSE_POL,1548570,wpadać,np. w dołek,,,,,,,
+SENSE_COMMON,1548570,,,"Godan verb with 'mu' ending
+intransitive verb",,,,,,
+SENSE_ENG,1548570,"to sink in
+to become hollow",,,,,,,,
+SENSE_POL,1548570,"zapadać się
+stawać się pustym",,,,,,,,
 END,1548570,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -681830,8 +681923,14 @@ END,1040900,,,,,,,,,
 BEGIN,1040910,,,,,,,,,
 READING,1040910,KATAKANA,キーボード,kiiboodo,-,,,gai1,,
 SENSE_COMMON,1040910,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1040910,keyboard,,,,,,,,
-SENSE_POL,1040910,klawiatura,ang: keyboard,,,,,,,
+SENSE_ENG,1040910,"keyboard (of a computer, typewriter, etc.)",,,,,,,,
+SENSE_POL,1040910,klawiatura,"np. komputera, maszyny do pisania, ang: keyboard",,,,,,,
+SENSE_COMMON,1040910,,,noun (common) (futsuumeishi),,music,,,,
+SENSE_ENG,1040910,"keyboard (of a piano, organ, etc.)",,,,,,,,
+SENSE_POL,1040910,klawiatura,"np. fortepianu, organów itp., ang: keyboard",,,,,,,
+SENSE_COMMON,1040910,,,noun (common) (futsuumeishi),,music,,,,
+SENSE_ENG,1040910,keyboard instrument (esp. an electronic keyboard),,,,,,,,
+SENSE_POL,1040910,instrument klawiszowy,zwłaszcza keyboard elektroniczny,,,,,,,
 END,1040910,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -685243,7 +685342,8 @@ READING,1057960,KATAKANA,サラーリマン,saraari man,-,,search-only kana form
 READING,1057960,KATAKANA,サラリー・マン,sararii man,-,,search-only kana form,,,
 COMMON,1057960,-|y|eng|salaryman,,,,,,,,
 SENSE_COMMON,1057960,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1057960,"office worker
+SENSE_ENG,1057960,"salaried worker
+office worker
 company employee
 company man
 salaryman",,,,,,,,
@@ -697546,7 +697646,7 @@ READING,2827247,KATAKANA,エイチ・アール,eichi aaru,-,,,,,
 READING,2827247,KATAKANA,エッチ・アール,ecchi aaru,-,,search-only kana form,,,
 READING,2827247,KATAKANA,エイチアール,eichi aaru,-,,search-only kana form,,,
 READING,2827247,KATAKANA,エッチアール,ecchi aaru,-,,search-only kana form,,,
-SENSE_COMMON,2827247,,,noun (common) (futsuumeishi),see|-|1122110|-|-|ホームルーム|ホームルーム,,,,,
+SENSE_COMMON,2827247,,,noun (common) (futsuumeishi),see|-|1122110|1|-|ホームルーム|ホームルーム[1],,,,,
 SENSE_ENG,2827247,"homeroom
 form room
 form class",,,,,,,,
@@ -705949,7 +706049,7 @@ BEGIN,1924090,,,,,,,,,
 READING,1924090,KATAKANA,ダストボックス,dasuto bokkusu,-,,,,,
 READING,1924090,KATAKANA,ダスト・ボックス,dasuto bokkusu,-,,,,,
 COMMON,1924090,-|y|eng|dust box,,,,,,,,
-SENSE_COMMON,1924090,,,noun (common) (futsuumeishi),see|-|1005010|-|ゴミ箱|-|ゴミ箱,,,,,
+SENSE_COMMON,1924090,,,noun (common) (futsuumeishi),see|-|1005010|1|ゴミ箱|-|ゴミ箱[1],,,,,
 SENSE_ENG,1924090,"trash can
 garbage can
 rubbish bin
@@ -726509,8 +726609,10 @@ BEGIN,1050870,,,,,,,,,
 READING,1050870,KATAKANA,コミックス,komikkusu,-,,,gai1,,
 SENSE_COMMON,1050870,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1050870,"comics
-comic book",,,,,,,,
-SENSE_POL,1050870,komiks,ang: comics,,,,,,,
+comic book
+manga volume",,,,,,,,
+SENSE_POL,1050870,"komiks
+tom mangi",ang: comics,,,,,,,
 END,1050870,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -772727,6 +772829,9 @@ there's no need",usu. いいです,,,,,,,
 SENSE_POL,2820690,"nie, dziękuję
 nie potrzebuję tego
 nie ma takiej potrzeby",zwykle いいです,,,,,,,
+SENSE_COMMON,2820690,,,auxiliary adjective,see|-|1605820|5|良い|よい|良い(よい)[5],,,,,
+SENSE_ENG,2820690,easy to ...,after the -masu stem of a verb,,,,,,,
+SENSE_POL,2820690,łatwy ......,po czasowniku w formie bez masu,,,,,,,
 END,2820690,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -830286,8 +830391,18 @@ READING,1072240,KATAKANA,スピーカー,supiikaa,-,,,"gai1
 ichi1",,
 READING,1072240,KATAKANA,スピーカ,supiika,-,,,,,
 SENSE_COMMON,1072240,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1072240,speaker,,,,,,,,
-SENSE_POL,1072240,głośnik,ang: speaker,,,,,,,
+SENSE_ENG,1072240,"loudspeaker
+speaker (audio equipment)",,,,,,,,
+SENSE_POL,1072240,głośnik,"sprzęt audio, ang: speaker",,,,,,,
+SENSE_COMMON,1072240,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1072240,"speaker (at a lecture, symposium, etc.)
+presenter",,,,,,,,
+SENSE_POL,1072240,"prelegent (podczas wykładu, sympozjum itp.)
+prowadzący",ang: speaker,,,,,,,
+SENSE_COMMON,1072240,,,noun (common) (futsuumeishi),,,colloquial,,,
+SENSE_ENG,1072240,"gossip
+rumormonger",,,,,,,,
+SENSE_POL,1072240,plotkarz,,,,,,,,
 END,1072240,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -843178,8 +843293,18 @@ BEGIN,1075760,,,,,,,,,
 READING,1075760,KATAKANA,ターミナル,taaminaru,-,,,"gai1
 ichi1",,
 SENSE_COMMON,1075760,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1075760,terminal,,,,,,,,
-SENSE_POL,1075760,terminał,,,,,,,,
+SENSE_ENG,1075760,"terminal (rail, bus, air, etc.)
+terminus",,,,,,,,
+SENSE_POL,1075760,"terminal (np. lotniczy)
+przystanek (np. kolejowy, autobusowy, itp.)
+końcowa stacja",,,,,,,,
+SENSE_COMMON,1075760,,,noun (common) (futsuumeishi),,"electricity, elec. eng.",,,,
+SENSE_ENG,1075760,"terminal (of a battery, circuit, etc.)",,,,,,,,
+SENSE_POL,1075760,"końcówka
+zacisk","np. baterii, obwodu",,,,,,,
+SENSE_COMMON,1075760,,,noun (common) (futsuumeishi),,computing,,,,
+SENSE_ENG,1075760,computer terminal,,,,,,,,
+SENSE_POL,1075760,terminal komputerowy,,,,,,,,
 END,1075760,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -847871,6 +847996,8 @@ BEGIN,2769040,,,,,,,,,
 KANJI,2769040,当たって砕けろ,,,,,,,,
 KANJI,2769040,あたって砕けろ,,,,,,,,
 KANJI,2769040,当たってくだけろ,search-only kanji form,,,,,,,
+KANJI,2769040,当って砕けろ,search-only kanji form,,,,,,,
+KANJI,2769040,当ってくだけろ,search-only kanji form,,,,,,,
 READING,2769040,HIRAGANA,あたってくだけろ,atatte kudakero,-,,,,,
 SENSE_COMMON,2769040,,,"expressions (phrases, clauses, etc.)",,,,,,
 SENSE_ENG,2769040,"take a chance
@@ -857695,12 +857822,37 @@ END,1077950,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1077960,,,,,,,,,
-READING,1077960,KATAKANA,チャネル,chaneru,-,,,gai1,,
 READING,1077960,KATAKANA,チャンネル,channeru,-,,,"gai1
 ichi1",,
+READING,1077960,KATAKANA,チャネル,chaneru,-,,,gai1,,
 SENSE_COMMON,1077960,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1077960,channel,,,,,,,,
-SENSE_POL,1077960,kanał,ang: channel,,,,,,,
+SENSE_ENG,1077960,"broadcast channel (on television, radio, etc.)",,,,,,,,
+SENSE_POL,1077960,kanał,"np. telewizyjny, radiowy i etc, ang: channel",,,,,,,
+SENSE_COMMON,1077960,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1077960,channel selector (on a television),,,,,,,,
+SENSE_POL,1077960,przełącznik kanałów,w telewizorze,,,,,,,
+SENSE_COMMON,1077960,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1077960,"channel (of communication, distribution, etc.)
+route",,,,,,,,
+SENSE_POL,1077960,"kanał (komunikacyjny, dystrybucyjny itp.)
+trasa",ang: channel,,,,,,,
+SENSE_COMMON,1077960,,,noun (common) (futsuumeishi),,"electricity, elec. eng.",,,,
+SENSE_ENG,1077960,"channel (for sound, data, etc.)",,,,,,,,
+SENSE_POL,1077960,kanał,"dla dźwięku, danych i etc, ang: channel",,,,,,,
+SENSE_COMMON,1077960,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1077960,channel (on a video-sharing platform),,,,,,,,
+SENSE_POL,1077960,kanał,"na platformie do udostępniania filmów, ang: channel",,,,,,,
+SENSE_COMMON,1077960,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1077960,"waterway
+strait",,,,,,,,
+SENSE_POL,1077960,"droga wodna
+cieśnina",,,,,,,,
+SENSE_COMMON,1077960,,,noun (common) (futsuumeishi),,biology,,,,
+SENSE_ENG,1077960,membrane channel,,,,,,,,
+SENSE_POL,1077960,kanał błonowy,,,,,,,,
+SENSE_COMMON,1077960,,,noun (common) (futsuumeishi),,"electricity, elec. eng.",,,,
+SENSE_ENG,1077960,channel (in a field-effect transistor),,,,,,,,
+SENSE_POL,1077960,kanał,"w tranzystorze polowym, ang: channel",,,,,,,
 END,1077960,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -881863,7 +882015,7 @@ news1
 nf06",,
 SENSE_COMMON,1444780,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
-intransitive verb",ant|-|1185050|-|下山|-|下山,,,,,
+intransitive verb",ant|-|1185050|1|下山|-|下山[1],,,,,
 SENSE_ENG,1444780,"mountain climbing
 mountaineering
 ascent of a mountain",,,,,,,,
@@ -940707,6 +940859,11 @@ SENSE_ENG,1105000,visual,,,,,,,,
 SENSE_POL,1105000,"wizualny
 wzrokowy
 widoczny",ang: visual,,,,,,,
+SENSE_COMMON,1105000,,,noun (common) (futsuumeishi),see|-|2858790|-|-|ビジュ|ビジュ,,,,,
+SENSE_ENG,1105000,"looks (of a person)
+physical appearance",,,,,,,,
+SENSE_POL,1105000,"wygląd (osoby)
+wygląd fizyczny",,,,,,,,
 END,1105000,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1015091,6 +1015248,11 @@ form class",,,,,,,,
 SENSE_POL,1122110,"zajęcia wychowawcze
 lekcja wychowawcza
 godzina wychowawcza","w szkole, ang: homeroom",,,,,,,
+SENSE_COMMON,1122110,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1122110,"homeroom period
+form time",,,,,,,,
+SENSE_POL,1122110,"okres wychowawczy
+czas formowania",,,,,,,,
 END,1122110,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1037534,8 +1037696,24 @@ END,1126280,,,,,,,,,
 BEGIN,1126430,,,,,,,,,
 READING,1126430,KATAKANA,マージン,maajin,-,,,gai1,,
 SENSE_COMMON,1126430,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1126430,margin,,,,,,,,
-SENSE_POL,1126430,margines,ang: margin,,,,,,,
+SENSE_ENG,1126430,profit margin,,,,,,,,
+SENSE_POL,1126430,marża zysku,ang: margin,,,,,,,
+SENSE_COMMON,1126430,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1126430,"commission
+fee",,,,,,,,
+SENSE_POL,1126430,"prowizja
+opłata",,,,,,,,
+SENSE_COMMON,1126430,,,noun (common) (futsuumeishi),,finance,,,,
+SENSE_ENG,1126430,margin (collateral for trading),,,,,,,,
+SENSE_POL,1126430,depozyt zabezpieczający,"zabezpieczenie transakcji handlowych, ang: margin",,,,,,,
+SENSE_COMMON,1126430,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1126430,margin (of a page),,,,,,,,
+SENSE_POL,1126430,margines,"na stronie, ang: margin",,,,,,,
+SENSE_COMMON,1126430,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1126430,"margin for error
+leeway",,,,,,,,
+SENSE_POL,1126430,"margines błędu
+swoboda działania",ang: margin,,,,,,,
 END,1126430,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1062180,8 +1062358,10 @@ nf04",,
 SENSE_COMMON,1154060,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
 intransitive verb",,baseball,,,,
-SENSE_ENG,1154060,safe hit,,,,,,,,
-SENSE_POL,1154060,bezpieczne uderzenie,,,,,,,,
+SENSE_ENG,1154060,"(safe) hit
+base hit",,,,,,,,
+SENSE_POL,1154060,"bezpieczne uderzenie
+trafienie na bazę",,,,,,,,
 END,1154060,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1065554,8 +1065734,14 @@ przebranie",,,,,,,,
 SENSE_COMMON,1187790,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
 intransitive verb",,,,,,
-SENSE_ENG,1187790,converted (cruiser),,,,,,,,
-SENSE_POL,1187790,???,,,,,,,,
+SENSE_ENG,1187790,temporary conversion (e.g. of a ship for military use),,,,,,,,
+SENSE_POL,1187790,tymczasowe przystosowanie,np. statku do celów wojskowych,,,,,,,
+SENSE_COMMON,1187790,,,"noun (common) (futsuumeishi)
+noun or participle which takes the aux. verb suru",,law,,,,
+SENSE_ENG,1187790,"sham declaration of intent
+simulation (of a transaction)",,,,,,,,
+SENSE_POL,1187790,"fałszywe oświadczenie o zamiarze
+symulacja (transakcji)",,,,,,,,
 END,1187790,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1073145,11 +1073331,16 @@ END,1140830,,,,,,,,,
 BEGIN,1140840,,,,,,,,,
 READING,1140840,KATAKANA,リール,riiru,-,,,gai1,,
 SENSE_COMMON,1140840,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1140840,reel,,,,,,,,
+SENSE_ENG,1140840,"reel (for winding film, tape, etc.)
+spool",,,,,,,,
 SENSE_POL,1140840,"szpula
-szpulka
-rolka
-kołowrotek",ang: reel,,,,,,,
+szpulka","do nawijania np. folii, taśmy itp., ang: reel",,,,,,,
+SENSE_COMMON,1140840,,,noun (common) (futsuumeishi),,film,,,,
+SENSE_ENG,1140840,reel (of film),,,,,,,,
+SENSE_POL,1140840,rolka filmu,ang: reel,,,,,,,
+SENSE_COMMON,1140840,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1140840,fishing reel,,,,,,,,
+SENSE_POL,1140840,kołowrotek,,,,,,,,
 END,1140840,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1118619,7 +1118810,7 @@ SENSE_COMMON,2860099,,,noun (common) (futsuumeishi),see|-|2466470|-|-|センタ�
 SENSE_ENG,2860099,"center half
 centre half",,,,,,,,
 SENSE_POL,2860099,środkowa połowa,"ang: ang: center half, centre half",,,,,,,
-SENSE_COMMON,2860099,,,noun (common) (futsuumeishi),see|-|1077960|-|-|チャンネル|チャンネル,,,,,
+SENSE_COMMON,2860099,,,noun (common) (futsuumeishi),see|-|1077960|1|-|チャンネル|チャンネル[1],,,,,
 SENSE_ENG,2860099,channel,,,,,,,,
 SENSE_POL,2860099,kanał,ang: channel,,,,,,,
 SENSE_COMMON,2860099,,,noun (common) (futsuumeishi),,,,,,
@@ -1119325,6 +1119516,11 @@ descent",,,,,,,,
 SENSE_POL,1185050,"spadek góry
 zejście góry
 zbocze góry",,,,,,,,
+SENSE_COMMON,1185050,,,"noun (common) (futsuumeishi)
+noun or participle which takes the aux. verb suru
+intransitive verb",,Buddhism,,,,
+SENSE_ENG,1185050,leaving a temple after completing one's training,,,,,,,,
+SENSE_POL,1185050,opuszczenie świątyni po zakończeniu szkolenia,,,,,,,,
 END,1185050,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1232380,6 +1232576,13 @@ SENSE_COMMON,1335760,,,noun (common) (futsuumeishi),see|-|2644790|-|軽さ|-|軽
 SENSE_ENG,1335760,weight,,,,,,,,
 SENSE_POL,1335760,"ciężar
 waga",,,,,,,,
+SENSE_COMMON,1335760,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1335760,"seriousness
+gravity
+importance",,,,,,,,
+SENSE_POL,1335760,"powaga
+waga
+znaczenie",,,,,,,,
 END,1335760,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1682408,12 +1682611,13 @@ KANJI,1338040,だし汁,,,,,,,,
 KANJI,1338040,出し汁,,,,,,,,
 READING,1338040,HIRAGANA,だしじる,dashi jiru,-,,,,,
 SENSE_COMMON,1338040,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1338040,"broth
-stock
-sauce",,,,,,,,
+SENSE_ENG,1338040,"stock
+broth
+dashi",,,,,,,,
 SENSE_POL,1338040,"bulion
+wywar
 rosół
-sos",,,,,,,,
+dashi",,,,,,,,
 END,1338040,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1776534,6 +1776738,14 @@ czołowa postać
 wpływowa osoba
 magnat
 potentat",,,,,,,,
+SENSE_COMMON,1786680,,,noun (common) (futsuumeishi),,,"honorific or respectful (sonkeigo) language
+historical term",,,
+SENSE_ENG,1786680,retired shogun,,,,,,,,
+SENSE_POL,1786680,emerytowany szogun,,,,,,,,
+SENSE_COMMON,1786680,,,noun (common) (futsuumeishi),,,"honorific or respectful (sonkeigo) language
+historical term",,,
+SENSE_ENG,1786680,residence of a retired shogun,,,,,,,,
+SENSE_POL,1786680,rezydencja emerytowanego szoguna,,,,,,,,
 END,1786680,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1850489,14 +1850701,13 @@ END,1952810,,,,,,,,,
 BEGIN,1364290,,,,,,,,,
 KANJI,1364290,真筆,,,,,,,,
 READING,1364290,HIRAGANA,しんぴつ,shinpitsu,-,,,,,
-SENSE_COMMON,1364290,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1364290,"autograph
-one's own handwriting
-personal note",,,,,,,,
-SENSE_POL,1364290,"autograf
-własne pismo odręczne
-osobista nota
-osobista notatka",,,,,,,,
+SENSE_COMMON,1364290,,,noun (common) (futsuumeishi),ant|-|1224630|-|偽筆|-|偽筆,,,,,
+SENSE_ENG,1364290,"one's own handwriting
+genuine sample of somebody's handwriting
+autograph",,,,,,,,
+SENSE_POL,1364290,"własne pismo
+autentyczna próbka czyjegoś pisma
+autograf",,,,,,,,
 END,1364290,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1947329,7 +1947540,7 @@ END,1735630,,,,,,,,,
 BEGIN,2644790,,,,,,,,,
 KANJI,2644790,軽さ,,,,,,,,
 READING,2644790,HIRAGANA,かるさ,karusa,-,,,,,
-SENSE_COMMON,2644790,,,noun (common) (futsuumeishi),see|-|1335760|-|重さ|-|重さ,,,,,
+SENSE_COMMON,2644790,,,noun (common) (futsuumeishi),see|-|1335760|1|重さ|-|重さ[1],,,,,
 SENSE_ENG,2644790,lightness,,,,,,,,
 SENSE_POL,2644790,"lekkość
 łatwość",,,,,,,,
@@ -2077910,6 +2078121,13 @@ condolences",,,,,,,,
 SENSE_POL,1592370,"kondolencja
 kondolencje
 wyrazy współczucia",,,,,,,,
+SENSE_COMMON,1592370,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1592370,"regret
+remorse
+repentance",,,,,,,,
+SENSE_POL,1592370,"żal
+wyrzuty sumienia
+skrucha",,,,,,,,
 END,1592370,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
