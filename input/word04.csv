@@ -11668,7 +11668,7 @@ HSCR","medycyna; rzadkie, wrodzone schorzenie unerwienia jelita, uwarunkowane ge
 oszust
 udający
 symulant
-kłamca",,DICTIONARY2_SOURCE,"DUPLICATE 74965
+szarlatan",,DICTIONARY2_SOURCE,"DUPLICATE 74965
 DUPLICATE 111751",GroupId: 1224480
 305872,WORD_NOUN,,KATAKANA,,,牡鳥,オンドリ,,ondori,kogut,pisanie zwykle z użyciem kana; szczególnie 雄鶏,DICTIONARY2_SOURCE,DUPLICATE 87368,GroupId: 1542550
 305873,WORD_NOUN,,KATAKANA_EXCEPTION,,,-,イェルサレム,,yerusaremu,Jerozolima,"pisanie zwykle z użyciem kana; największe miasto Izraela, ang: Jerusalem",DICTIONARY2_SOURCE,,GroupId: 2833966
@@ -23056,8 +23056,16 @@ wiatrówka",ang: air gun,DICTIONARY2_SOURCE,,GroupId: 1027150
 310087,WORD_NOUN,,KATAKANA,,,-,エアー・ガン,,eaa gan,"broń pneumatyczna
 wiatrówka",ang: air gun,DICTIONARY2_SOURCE,,GroupId: 1027150
 310088,"WORD_ADJECTIVE_NA
-WORD_NOUN",,KATAKANA_EXCEPTION,,,-,マヂ,,madi,"poważny
-nienażarty",skrót; potocznie,DICTIONARY2_SOURCE,,GroupId: 1127680
+WORD_NOUN
+WORD_INTERJECTION
+WORD_ADVERB",,KATAKANA_EXCEPTION,,,-,マヂ,,madi,"poważny (skrót)
+nienażarty (skrót)
+naprawdę?
+serio?
+na serio?
+naprawdę (również często jako ～で)
+poważnie (również często jako ～で)
+autentycznie (również często jako ～で)",potocznie,DICTIONARY2_SOURCE,,GroupId: 1127680
 310089,WORD_NOUN,,KATAKANA,,,-,マシン・ガン,,mashin gan,karabin maszynowy,ang: machine gun,DICTIONARY2_SOURCE,,GroupId: 1127610
 310090,WORD_NOUN,,KATAKANA,,,-,モデル・ガン,,moderu gan,"replika broni palnej
 realistyczny pistolet-zabawka bez mechanizmu strzelającego (wyjaśnienie)",ang: model gun,DICTIONARY2_SOURCE,,GroupId: 1135280
@@ -53197,11 +53205,23 @@ strata czasu
 (coś, co jest) zbyt mało, zbyt późno
 polewanie wodą gorącego kamienia (dosłownie)",wyrażenie idiomatyczne,DICTIONARY2_SOURCE,,GroupId: 2152910
 322539,WORD_VERB_U,,HIRAGANA,,,しぼり出す,しぼりだす,,shibori dasu,"wycisnąć
-wyżymać",,DICTIONARY2_SOURCE,,GroupId: 1848680
+wyżymać
+wydobywać z siebie (np. szept)
+naprężać (głos)
+łamać sobie głowę
+wymyślać (np. pomysł) z trudem",,DICTIONARY2_SOURCE,,GroupId: 1848680
 322540,WORD_VERB_U,,HIRAGANA,,,絞りだす,しぼりだす,,shibori dasu,"wycisnąć
-wyżymać",,DICTIONARY2_SOURCE,,GroupId: 1848680
+wyżymać
+wydobywać z siebie (np. szept)
+naprężać (głos)
+łamać sobie głowę
+wymyślać (np. pomysł) z trudem",,DICTIONARY2_SOURCE,,GroupId: 1848680
 322541,WORD_VERB_U,,HIRAGANA,,,搾りだす,しぼりだす,,shibori dasu,"wycisnąć
-wyżymać",,DICTIONARY2_SOURCE,,GroupId: 1848680
+wyżymać
+wydobywać z siebie (np. szept)
+naprężać (głos)
+łamać sobie głowę
+wymyślać (np. pomysł) z trudem",,DICTIONARY2_SOURCE,,GroupId: 1848680
 322542,WORD_NOUN,,KATAKANA_HIRAGANA,,,デモ音源,デモおんげん,,demo ongen,"nagranie demonstracyjne
 utwór demonstracyjny",muzyka,DICTIONARY2_SOURCE,,GroupId: 2870380
 322543,WORD_NOUN,,HIRAGANA,,,成型炭,せいけいたん,,seikeitan,"brykiet (zwłaszcza węgiel drzewny)
@@ -72016,3 +72036,69 @@ przekręcać (np. prawdę)",,DICTIONARY2_SOURCE,,GroupId: 2873682
 328608,WORD_NOUN,,HIRAGANA,,,中質原油,ちゅうしつげんゆ,,chuushitsu gen'yu,ropa naftowa średnia,,DICTIONARY2_SOURCE,,GroupId: 2873716
 328609,WORD_NOUN,,HIRAGANA,,,蓄蔵,ちくぞう,,chikuzou,"gromadzenie
 składowanie",,DICTIONARY2_SOURCE,,GroupId: 2873717
+328610,"WORD_NOUN
+WORD_PREFIX",,KATAKANA,,,-,エヤ,,eya,"powietrze (ang: air)
+sprężone powietrze
+transport lotniczy (ang: air)
+lotnictwo (ang: air)
+manewr powietrzny (sport; w narciarstwie freestyle’owym)
+udawany (potocznie)
+wyimaginowany (potocznie)
+naśladowany (potocznie)",,DICTIONARY2_SOURCE,,GroupId: 1027090
+328611,WORD_VERB_RU,,HIRAGANA,,,検べる,しらべる,,shiraberu,"sprawdzać
+dochodzić
+badać
+studiować
+poszukiwać
+kontrolować
+szukać
+przesłuchiwać (np. świadka, podejrzanego itp.)
+grać (przestarzałe słowo; na instrumencie)
+stroić (przestarzałe słowo; tradycyjny japoński instrument)",,DICTIONARY2_SOURCE,,GroupId: 1429060
+328612,WORD_VERB_RU,,HIRAGANA,,,突きぬける,つきぬける,,tsuki nukeru,"przebić się przez
+przekłuć się przez
+przedzierać się przez",,DICTIONARY2_SOURCE,,GroupId: 1456820
+328613,WORD_INTERJECTION,,HIRAGANA,,,-,うふ,,ufu,"hi hi
+chichot
+stłumiony śmiech
+podśmiewanie się",kobiecy termin lub język; onomatopeiczne lub mimetyczne słowo,DICTIONARY2_SOURCE,,GroupId: 2036150
+328614,WORD_INTERJECTION,,KATAKANA,,,-,ウフ,,ufu,"hi hi
+chichot
+stłumiony śmiech
+podśmiewanie się",kobiecy termin lub język; onomatopeiczne lub mimetyczne słowo,DICTIONARY2_SOURCE,,GroupId: 2036150
+328615,"WORD_VERB_U
+WORD_EXPRESSION",,HIRAGANA,,,孤を描く,こをえがく,,ko o egaku,"narysować łuk (np. cyrklem)
+opisywać łuk (np. w powietrzu)
+utworzyć łuk",,DICTIONARY2_SOURCE,,GroupId: 1266910
+328616,"WORD_VERB_U
+WORD_EXPRESSION",,HIRAGANA,,,弧をえがく,こをえがく,,ko o egaku,"narysować łuk (np. cyrklem)
+opisywać łuk (np. w powietrzu)
+utworzyć łuk",,DICTIONARY2_SOURCE,,GroupId: 1266910
+328617,WORD_NOUN,,HIRAGANA,,,眼内閃光,がんないせんこう,,gannai senkou,"fotyzm
+fosfen","fizjologia; złudne wrażenie świetlne lub barwne (np. błyski, gwiazdki, zygzaki, plamki) pojawiające się bez udziału światła docierającego do oka",DICTIONARY2_SOURCE,,GroupId: 2873567
+328618,"WORD_ADJECTIVE_NA
+WORD_NOUN",,HIRAGANA,,,温柔,おんじゅう,,onjuu,"łagodny
+delikatny
+miły
+ciepły i miękki",,DICTIONARY2_SOURCE,,GroupId: 2873574
+328619,"WORD_NOUN
+WORD_ADJECTIVE_NO",,HIRAGANA,,,揚げ立て,あげたて,,agetate,świeżo usmażone (jedzenie),,DICTIONARY2_SOURCE,,GroupId: 2873610
+328620,WORD_NOUN,,HIRAGANA,,,髪色,かみいろ,,kami iro,kolor włosów,,DICTIONARY2_SOURCE,,GroupId: 2873637
+328621,WORD_NOUN,,HIRAGANA,,,愛戯,あいぎ,,aigi,"uprawianie miłości
+zabawy seksualne",,DICTIONARY2_SOURCE,,GroupId: 2873691
+328622,WORD_NOUN,,KATAKANA,,,-,アンティークショップ,,antiiku shoppu,"antykwariat
+sklep z antykami",ang: antique shop,DICTIONARY2_SOURCE,,GroupId: 2873708
+328623,WORD_NOUN,,KATAKANA,,,-,アンティーク・ショップ,,antiiku shoppu,"antykwariat
+sklep z antykami",ang: antique shop,DICTIONARY2_SOURCE,,GroupId: 2873708
+328624,WORD_NOUN,,HIRAGANA,,,堅果油,けんかゆ,,kenkayu,olej orzechowy,,DICTIONARY2_SOURCE,,GroupId: 2873713
+328625,WORD_NOUN,,HIRAGANA,,,渡橋恐怖症,ときょうきょうふしょう,,tokyou kyoufushou,gefyrofobia,psychiatria; lęk przed mostami,DICTIONARY2_SOURCE,,GroupId: 2873718
+328626,WORD_NOUN,,HIRAGANA,,,閃光現象,せんこうげんしょう,,senkou genshou,"fotyzm
+fosfen","fizjologia; złudne wrażenie świetlne lub barwne (np. błyski, gwiazdki, zygzaki, plamki) pojawiające się bez udziału światła docierającego do oka",DICTIONARY2_SOURCE,,GroupId: 2873719
+328627,WORD_NOUN,,HIRAGANA,,,扼腕,やくわん,,yakuwan,"zaciskanie pięści (z gniewu)
+bycie wściekłym
+bycie oburzonym",formalny lub literacki termin,DICTIONARY2_SOURCE,,GroupId: 2873720
+328628,WORD_NOUN,,HIRAGANA,,,搤腕,やくわん,,yakuwan,"zaciskanie pięści (z gniewu)
+bycie wściekłym
+bycie oburzonym",formalny lub literacki termin,DICTIONARY2_SOURCE,,GroupId: 2873720
+328629,WORD_EXPRESSION,,HIRAGANA,,,衆寡敵せず,しゅうかてきせず,,shuukateki sezu,"znajdowanie się w beznadziejnej przewadze liczebnej przeciwnika
+brak szans na zwycięstwo w obliczu przytłaczającej przewagi przeciwnika",,DICTIONARY2_SOURCE,,GroupId: 2873721
