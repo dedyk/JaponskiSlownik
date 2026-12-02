@@ -1,4 +1,4 @@
-HEADER,1.10,2026-12-01,,,,,,,,
+HEADER,1.10,2026-12-02,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -41019,9 +41019,13 @@ BEGIN,2825982,,,,,,,,,
 READING,2825982,HIRAGANA,だろうか,darou ka,-,,,spec1,,
 SENSE_COMMON,2825982,,,"expressions (phrases, clauses, etc.)",,,,,,
 SENSE_ENG,2825982,"don't you think?
-indicates question|expl",,,,,,,,
+I wonder
+could it be (that) ...?
+I'm not sure (if, whether, etc.)",,,,,,,,
 SENSE_POL,2825982,"nie sądzisz?
-wskazuje na pytanie|expl",,,,,,,,
+zastanawiam się
+czy to możliwe, że...?
+nie jestem pewien (czy itp.)",,,,,,,,
 END,2825982,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -157885,16 +157889,6 @@ noun (common) (futsuumeishi)",,,,,,
 SENSE_ENG,2324410,face-to-face,,,,,,,,
 SENSE_POL,2324410,twarzą w twarz,ang: face-to-face,,,,,,,
 END,2324410,,,,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
-BEGIN,2357380,,,,,,,,,
-KANJI,2357380,再帰的に呼ぶ,,,,,,,,
-READING,2357380,HIRAGANA,さいきてきによぶ,saikiteki ni yobu,-,,,,,
-SENSE_COMMON,2357380,,,"expressions (phrases, clauses, etc.)
-Godan verb with 'bu' ending",,computing,,,,
-SENSE_ENG,2357380,to call recursively,,,,,,,,
-SENSE_POL,2357380,wywoływać rekurencyjnie,,,,,,,,
-END,2357380,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2366700,,,,,,,,,
@@ -314335,8 +314329,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-01,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-01,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-02,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-02,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -414678,6 +414672,7 @@ END,1285660,,,,,,,,,
 BEGIN,1412890,,,,,,,,,
 KANJI,1412890,大きな,,"news1
 nf04",,,,,,
+KANJI,1412890,巨きな,search-only kanji form,,,,,,,
 READING,1412890,HIRAGANA,おおきな,ookina,-,,,"news1
 nf04",,
 SENSE_COMMON,1412890,,,pre-noun adjectival (rentaishi),see|-|2136180|-|小さな|-|小さな,,,,,
@@ -479607,6 +479602,11 @@ SENSE_COMMON,1002430,,,noun (common) (futsuumeishi),see|-|1422610|-|茶の湯|-|
 SENSE_ENG,1002430,tea ceremony,,,,,,,,
 SENSE_POL,1002430,"ceremonia parzenia herbaty
 ceremonia herbaciana",,,,,,,,
+SENSE_COMMON,1002430,,,"noun (common) (futsuumeishi)
+noun or participle which takes the aux. verb suru
+intransitive verb",,,,,,
+SENSE_ENG,1002430,having tea or coffee (esp. at a café),,,,,,,,
+SENSE_POL,1002430,picie herbaty lub kawy,zwłaszcza w kawiarni,,,,,,,
 END,1002430,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -541865,7 +541865,7 @@ END,2764830,,,,,,,,,
 BEGIN,2837726,,,,,,,,,
 KANJI,2837726,不潔恐怖症,,,,,,,,
 READING,2837726,HIRAGANA,ふけつきょうふしょう,fuketsu kyoufushou,-,,,,,
-SENSE_COMMON,2837726,,,noun (common) (futsuumeishi),,,,,,
+SENSE_COMMON,2837726,,,noun (common) (futsuumeishi),,psychiatry,,,,
 SENSE_ENG,2837726,"mysophobia
 germophobia",,,,,,,,
 SENSE_POL,2837726,"mizofobia
@@ -582372,7 +582372,7 @@ END,1013130,,,,,,,,,
 BEGIN,2847290,,,,,,,,,
 READING,2847290,KATAKANA,ウエスト,uesuto,-,,,,,
 READING,2847290,KATAKANA,ウェスト,wesuto,-,,,,,
-SENSE_COMMON,2847290,,,noun (common) (futsuumeishi),see|-|1380840|-|西|-|西,,,,,
+SENSE_COMMON,2847290,,,noun (common) (futsuumeishi),see|-|1380840|1|西|-|西[1],,,,,
 SENSE_ENG,2847290,west,,,,,,,,
 SENSE_POL,2847290,zachód,ang: west,,,,,,,
 END,2847290,,,,,,,,,
@@ -590059,7 +590059,7 @@ news1
 nf18
 nf20",,
 SENSE_COMMON,1512130,,,"Godan verb with 'su' ending
-transitive verb",see|-|1221240|-|帰す|かえす|帰す(かえす),,,,,
+transitive verb",see|-|1221240|1|帰す|かえす|帰す(かえす)[1],,,,,
 SENSE_ENG,1512130,"to return (something)
 to restore
 to put back",,,,,,,,
@@ -592697,6 +592697,27 @@ SENSE_POL,1151260,"przepraszam
 (mój) błąd
 (moja) wina
 niewybaczalny",,,,,,,,
+SENSE_COMMON,1151260,,,adjective (keiyoushi),,,,,,
+SENSE_ENG,1151260,"unwell
+ailing
+out of order
+faulty",,,,,,,,
+SENSE_POL,1151260,"nie w formie
+chory
+niesprawny
+uszkodzony
+wadliwy",,,,,,,,
+SENSE_COMMON,1151260,,,adjective (keiyoushi),,,,,,
+SENSE_ENG,1151260,"spoiled (e.g. food)
+rotten
+gone bad",,,,,,,,
+SENSE_POL,1151260,"zepsuty
+zgniły",np. jedzenie,,,,,,,
+SENSE_COMMON,1151260,,,adjective (keiyoushi),,,,,,
+SENSE_ENG,1151260,"harmful (to)
+bad (for)",as …に悪い,,,,,,,
+SENSE_POL,1151260,"szkodliwy (dla)
+zły (dla)",jako ...に悪い,,,,,,,
 END,1151260,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -597475,8 +597496,18 @@ END,1019880,,,,,,,,,
 BEGIN,1019900,,,,,,,,,
 READING,1019900,KATAKANA,アングル,anguru,-,,,gai1,,
 SENSE_COMMON,1019900,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1019900,angle,,,,,,,,
-SENSE_POL,1019900,kąt,ang: angle,,,,,,,
+SENSE_ENG,1019900,angle (esp. of a camera),,,,,,,,
+SENSE_POL,1019900,kąt,"szczególnie kamery, ang: angle",,,,,,,
+SENSE_COMMON,1019900,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1019900,"viewpoint
+perspective",,,,,,,,
+SENSE_POL,1019900,"punkt widzenia
+perspektywa",,,,,,,,
+SENSE_COMMON,1019900,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1019900,"angle iron
+angle bar",,,,,,,,
+SENSE_POL,1019900,"kątownik
+pręt kątowy",,,,,,,,
 END,1019900,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -618081,15 +618112,21 @@ SENSE_POL,1601900,"cytować
 przytoczyć
 odwołać się",,,,,,,,
 SENSE_COMMON,1601900,,,"Godan verb with 'ru' ending
-transitive verb",,baseball,,,,
-SENSE_ENG,1601900,to pull the ball,,,,,,,,
-SENSE_POL,1601900,pociągnąć piłkę,,,,,,,,
-SENSE_COMMON,1601900,,,"Godan verb with 'ru' ending
 transitive verb",,,,,,
 SENSE_ENG,1601900,"to wear
 to put on",,,,,,,,
 SENSE_POL,1601900,"nosić
 zakładać",,,,,,,,
+SENSE_COMMON,1601900,,,"Godan verb with 'ru' ending
+transitive verb",,,,,,
+SENSE_ENG,1601900,"to keep (someone) interested
+to hold (someone's) attention",,,,,,,,
+SENSE_POL,1601900,"utrzymać (czyjeś) zainteresowanie
+przyciągnąć (czyjąś) uwagę",,,,,,,,
+SENSE_COMMON,1601900,,,"Godan verb with 'ru' ending
+transitive verb",,baseball,,,,
+SENSE_ENG,1601900,to pull (the ball),,,,,,,,
+SENSE_POL,1601900,pociągnąć piłkę,,,,,,,,
 END,1601900,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -618925,10 +618962,30 @@ END,1027030,,,,,,,,,
 BEGIN,1027090,,,,,,,,,
 READING,1027090,KATAKANA,エア,ea,-,,,gai1,,
 READING,1027090,KATAKANA,エアー,eaa,-,,,gai1,,
-READING,1027090,KATAKANA,エヤー,eyaa,-,,,,,
+READING,1027090,KATAKANA,エヤー,eyaa,-,,out-dated or obsolete kana usage,,,
+READING,1027090,KATAKANA,エヤ,eya,-,,out-dated or obsolete kana usage,,,
 SENSE_COMMON,1027090,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1027090,air,,,,,,,,
 SENSE_POL,1027090,powietrze,ang: air,,,,,,,
+SENSE_COMMON,1027090,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1027090,compressed air,,,,,,,,
+SENSE_POL,1027090,sprężone powietrze,,,,,,,,
+SENSE_COMMON,1027090,,,prefix,,,,,,
+SENSE_ENG,1027090,"air (transport)
+aviation",,,,,,,,
+SENSE_POL,1027090,"transport lotniczy
+lotnictwo",ang: air,,,,,,,
+SENSE_COMMON,1027090,,,noun (common) (futsuumeishi),,sports,,,,
+SENSE_ENG,1027090,aerial maneuver (in freestyle skiing),,,,,,,,
+SENSE_POL,1027090,manewr powietrzny,w narciarstwie freestyle’owym,,,,,,,
+SENSE_COMMON,1027090,,,"noun (common) (futsuumeishi)
+prefix",see|-|2121570|-|-|エアギター|エアギター,,colloquial,,,
+SENSE_ENG,1027090,"pretend
+imaginary
+mimed",,,,,,,,
+SENSE_POL,1027090,"udawany
+wyimaginowany
+naśladowany",,,,,,,,
 END,1027090,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -626237,16 +626294,26 @@ nf23",,
 SENSE_COMMON,1267220,,,"Ichidan verb
 intransitive verb",,,,,,
 SENSE_ENG,1267220,"to wither (of a plant)
-to be blasted
+to dry up
 to die",,,,,,,,
 SENSE_POL,1267220,"usychać
 więdnąć
 obumierać
-być zwiędły",o roślinie,,,,,,,
+umierać",o roślinie,,,,,,,
 SENSE_COMMON,1267220,,,"Ichidan verb
 intransitive verb",,,,,,
-SENSE_ENG,1267220,"to mature (of one's personality, abilities, etc.)",,,,,,,,
-SENSE_POL,1267220,dojrzewać,"o osobowości, zdolności i etc",,,,,,,
+SENSE_ENG,1267220,"to mature (of one's personality, abilities, etc.)
+to become seasoned
+to become refined",,,,,,,,
+SENSE_POL,1267220,"dojrzewać (w odniesieniu do osobowości, umiejętności itp.)
+nabierać doświadczenia
+nabierać wyrafinowania",,,,,,,,
+SENSE_COMMON,1267220,,,"Ichidan verb
+intransitive verb",,computing,,,,
+SENSE_ENG,1267220,"to mature (of software, technology, etc.)
+to become stable and reliable (e.g. through bug fixes)",,,,,,,,
+SENSE_POL,1267220,"dojrzeć (w odniesieniu do oprogramowania, technologii itp.)
+stać się stabilnym i niezawodnym (np. dzięki usuwaniu błędów)",,,,,,,,
 END,1267220,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -636596,6 +636663,7 @@ BEGIN,1429060,,,,,,,,,
 KANJI,1429060,調べる,,"ichi1
 news2
 nf42",,,,,,
+KANJI,1429060,検べる,search-only kanji form,,,,,,,
 READING,1429060,HIRAGANA,しらべる,shiraberu,-,,,"ichi1
 news2
 nf42",,
@@ -636616,6 +636684,19 @@ studiować
 poszukiwać
 kontrolować
 szukać",,,,,,,,
+SENSE_COMMON,1429060,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1429060,"to question (a witness, suspect, etc.)
+to interrogate",,,,,,,,
+SENSE_POL,1429060,przesłuchiwać,"np. świadka, podejrzanego itp.",,,,,,,
+SENSE_COMMON,1429060,,,"Ichidan verb
+transitive verb",,,dated term,,,
+SENSE_ENG,1429060,to play (an instrument),,,,,,,,
+SENSE_POL,1429060,grać,na instrumencie,,,,,,,
+SENSE_COMMON,1429060,,,"Ichidan verb
+transitive verb",,,dated term,,,
+SENSE_ENG,1429060,to tune (a traditional Japanese instrument),,,,,,,,
+SENSE_POL,1429060,stroić,tradycyjny japoński instrument,,,,,,,
 END,1429060,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -639542,6 +639623,12 @@ nf02",,
 SENSE_COMMON,1380840,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1380840,west,,,,,,,,
 SENSE_POL,1380840,zachód,kierunek geograficzny,,,,,,,
+SENSE_COMMON,1380840,,,noun (common) (futsuumeishi),,sumo,,,,
+SENSE_ENG,1380840,west side of the ring,,,,,,,,
+SENSE_POL,1380840,zachodnia strona ringu,,,,,,,,
+SENSE_COMMON,1380840,,,noun (common) (futsuumeishi),,sumo,,,,
+SENSE_ENG,1380840,west side of the rankings,,,,,,,,
+SENSE_POL,1380840,zachodnia część rankingu,,,,,,,,
 END,1380840,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -685345,10 +685432,10 @@ READING,1057960,KATAKANA,サラーリマン,saraari man,-,,search-only kana form
 READING,1057960,KATAKANA,サラリー・マン,sararii man,-,,search-only kana form,,,
 COMMON,1057960,-|y|eng|salaryman,,,,,,,,
 SENSE_COMMON,1057960,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1057960,"salaried worker
-office worker
+SENSE_ENG,1057960,"office worker
 company employee
 company man
+salaried worker
 salaryman",,,,,,,,
 SENSE_POL,1057960,"pracownik biura
 pracownik biurowy
@@ -700314,6 +700401,18 @@ upturned eyes",,,,,,,,
 SENSE_POL,1354400,"spojrzenie w górę
 wzrok skierowany ku górze
 zadarte oczy",,,,,,,,
+SENSE_COMMON,1354400,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1354400,"gross weight
+tare-inclusive weighing",,,,,,,,
+SENSE_POL,1354400,"waga brutto
+ważenie z uwzględnieniem tary (opakowania)",,,,,,,,
+SENSE_COMMON,1354400,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1354400,"exceeding (an amount)
+excess quantity
+surplus",,,,,,,,
+SENSE_POL,1354400,"przekraczający (określoną kwotę)
+nadwyżka
+nadwyżka ilościowa",,,,,,,,
 END,1354400,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -717796,6 +717895,10 @@ SENSE_POL,1048330,brama,ang: gate,,,,,,,
 SENSE_COMMON,1048330,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1048330,logic element,,,,,,,,
 SENSE_POL,1048330,bramka logiczna,"elektronika, ang: gate",,,,,,,
+SENSE_COMMON,1048330,,,noun (common) (futsuumeishi),,horse racing,,,,
+SENSE_ENG,1048330,starting gate,,,,,,,,
+SENSE_POL,1048330,"maszyna startowa
+bramka startowa",,,,,,,,
 END,1048330,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -744498,6 +744601,12 @@ przeciwstawiać się
 być przeciwko
 buntować się
 naruszać",,,,,,,,
+SENSE_COMMON,1472680,,,"Godan verb with 'ku' ending
+intransitive verb",,,,,,
+SENSE_ENG,1472680,"to turn one's back on (someone)
+to abandon",,,,,,,,
+SENSE_POL,1472680,"odwrócić się plecami do (kogoś)
+porzucić",,,,,,,,
 END,1472680,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -765372,7 +765481,7 @@ END,1835550,,,,,,,,,
 BEGIN,1837770,,,,,,,,,
 KANJI,1837770,立ち回り,,"news2
 nf32",,,,,,
-KANJI,1837770,立回り,,,,,,,,
+KANJI,1837770,立回り,search-only kanji form,,,,,,,
 READING,1837770,HIRAGANA,たちまわり,tachi mawari,-,,,"news2
 nf32",,
 SENSE_COMMON,1837770,,,noun (common) (futsuumeishi),,,,,,
@@ -765393,6 +765502,11 @@ prowadzenie się",,,,,,,,
 SENSE_COMMON,1837770,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1837770,"stroll (in noh, an action piece involving circling the stage)",,,,,,,,
 SENSE_POL,1837770,przechadzanie się,"w teatrze no, działanie polegające na okrążeniu sceny",,,,,,,
+SENSE_COMMON,1837770,,,noun (common) (futsuumeishi),see|-|1299150|-|殺陣|-|殺陣,,,,,
+SENSE_ENG,1837770,"fight scene (in a play, film, etc.)
+stage combat",,,,,,,,
+SENSE_POL,1837770,"scena walki
+walka sceniczna","np. w sztuce, filmie itp.",,,,,,,
 END,1837770,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -772832,7 +772946,8 @@ there's no need",usu. いいです,,,,,,,
 SENSE_POL,2820690,"nie, dziękuję
 nie potrzebuję tego
 nie ma takiej potrzeby",zwykle いいです,,,,,,,
-SENSE_COMMON,2820690,,,auxiliary adjective,see|-|1605820|5|良い|よい|良い(よい)[5],,,,,
+SENSE_COMMON,2820690,,,"suffix
+adjective (keiyoushi)",see|-|1605820|5|良い|よい|良い(よい)[5],,,,,
 SENSE_ENG,2820690,easy to ...,after the -masu stem of a verb,,,,,,,
 SENSE_POL,2820690,łatwy ......,po czasowniku w formie bez masu,,,,,,,
 END,2820690,,,,,,,,,
@@ -777462,6 +777577,11 @@ intransitive verb",,,,,,
 SENSE_ENG,1061100,"gearshift
 changing gears",,,,,,,,
 SENSE_POL,1061100,zmiana biegów,ang: shift,,,,,,,
+SENSE_COMMON,1061100,,,noun (common) (futsuumeishi),,baseball,,,,
+SENSE_ENG,1061100,"defensive shift
+shift",,,,,,,,
+SENSE_POL,1061100,"zmiana defensywna
+defensywna zmiana",,,,,,,,
 END,1061100,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -805352,14 +805472,17 @@ SENSE_ENG,1414010,"major company
 big company",,,,,,,,
 SENSE_POL,1414010,"ważna firma
 duża firma",,,,,,,,
-SENSE_COMMON,1414010,,,"noun (common) (futsuumeishi)
-nouns which may take the genitive case particle 'no'",,,,,,
+SENSE_COMMON,1414010,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1414010,front castle gate,,,,,,,,
 SENSE_POL,1414010,główna brama zamku,,,,,,,,
-SENSE_COMMON,1414010,,,"noun (common) (futsuumeishi)
-nouns which may take the genitive case particle 'no'",,,,,,
+SENSE_COMMON,1414010,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1414010,force attacking the front of a castle,,,,,,,,
 SENSE_POL,1414010,atakowanie siłą frontu zamku,,,,,,,,
+SENSE_COMMON,1414010,,,noun (common) (futsuumeishi),,finance,,,,
+SENSE_ENG,1414010,"large-scale trader
+major market participant",,,,,,,,
+SENSE_POL,1414010,"duży podmiot handlowy
+główny uczestnik rynku",,,,,,,,
 END,1414010,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -839915,6 +840038,11 @@ nf11",,
 SENSE_COMMON,1450890,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1450890,headache,,,,,,,,
 SENSE_POL,1450890,ból głowy,,,,,,,,
+SENSE_COMMON,1450890,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1450890,"worry
+source of distress",,,,,,,,
+SENSE_POL,1450890,"zmartwienie
+źródło niepokoju",,,,,,,,
 END,1450890,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -839926,15 +840054,22 @@ READING,1450900,HIRAGANA,ずのう,zunou,-,,,"ichi1
 news1
 nf14",,
 SENSE_COMMON,1450900,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1450900,"head
-brains",,,,,,,,
-SENSE_POL,1450900,"głowa
-mózg",,,,,,,,
+SENSE_ENG,1450900,"brain
+head",,,,,,,,
+SENSE_POL,1450900,"mózg
+głowa",,,,,,,,
 SENSE_COMMON,1450900,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1450900,"intellect
-understanding",,,,,,,,
+understanding
+brains",,,,,,,,
 SENSE_POL,1450900,"intelekt
+rozum
 rozumienie",,,,,,,,
+SENSE_COMMON,1450900,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1450900,"brilliant mind (person)
+(the) brains (e.g. behind a project)",,,,,,,,
+SENSE_POL,1450900,"genialny umysł (osoba)
+(główny) mózg (np. stojący za projektem)",,,,,,,,
 END,1450900,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -840269,6 +840404,11 @@ SENSE_ENG,1587820,"false tooth
 denture",,,,,,,,
 SENSE_POL,1587820,"sztuczny ząb
 proteza",,,,,,,,
+SENSE_COMMON,1587820,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1587820,"attaching new supports to a geta
+replacing the teeth of a geta",,,,,,,,
+SENSE_POL,1587820,"mocowanie nowych podpórek do geta
+wymiana ząbków w geta",,,,,,,,
 END,1587820,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -844216,6 +844356,12 @@ to send (someone) home",,,,,,,,
 SENSE_POL,1221240,"zwrócić
 zwracać
 oddawać",osoba ni rzecz,,,,,,,
+SENSE_COMMON,1221240,,,"Godan verb with 'su' ending
+transitive verb",,baseball,,,,
+SENSE_ENG,1221240,"to drive in (a runner)
+to make (a runner) reach home plate",,,,,,,,
+SENSE_POL,1221240,"wprowadzić (biegacza)
+sprawić, by (biegacz) dotarł do bazy domowej",,,,,,,,
 END,1221240,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -860593,7 +860739,7 @@ END,1342800,,,,,,,,,
 BEGIN,1208600,,,,,,,,,
 KANJI,1208600,滑り込む,,"news2
 nf28",,,,,,
-KANJI,1208600,滑りこむ,,,,,,,,
+KANJI,1208600,滑りこむ,search-only kanji form,,,,,,,
 READING,1208600,HIRAGANA,すべりこむ,suberi komu,-,,,"news2
 nf28",,
 SENSE_COMMON,1208600,,,"Godan verb with 'mu' ending
@@ -860603,6 +860749,17 @@ to slip into",,,,,,,,
 SENSE_POL,1208600,"wsuwać się do
 wślizgać się do
 wskoczyć do",,,,,,,,
+SENSE_COMMON,1208600,,,"Godan verb with 'mu' ending
+intransitive verb",,,,,,
+SENSE_ENG,1208600,"to arrive just in time
+to make it at the last minute",,,,,,,,
+SENSE_POL,1208600,"przybyć w samą porę
+udać się w ostatniej chwili",,,,,,,,
+SENSE_COMMON,1208600,,,"Godan verb with 'mu' ending
+intransitive verb",,baseball,,,,
+SENSE_ENG,1208600,"slide
+sliding (onto the base)",,,,,,,,
+SENSE_POL,1208600,ślizg na bazę,,,,,,,,
 END,1208600,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -877165,13 +877322,23 @@ nf01
 spec1",,
 SENSE_COMMON,1599120,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
-transitive verb",,,,,,
+transitive verb
+intransitive verb",,,,,,
 SENSE_ENG,1599120,"transactions
 dealings
 business",,,,,,,,
 SENSE_POL,1599120,"transakcja
 interes
 biznes",,,,,,,,
+SENSE_COMMON,1599120,,,"noun (common) (futsuumeishi)
+noun or participle which takes the aux. verb suru
+intransitive verb",,,,,,
+SENSE_ENG,1599120,"negotiation
+bargaining
+striking a deal (e.g. in politics)",,,,,,,,
+SENSE_POL,1599120,"negocjacje
+postępowanie negocjacyjne
+zawarcie porozumienia (np. w polityce)",,,,,,,,
 END,1599120,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -926165,7 +926332,7 @@ patrzenie w drugą stronę
 patrzenie ku górze",,,,,,,,
 SENSE_COMMON,1675490,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
-intransitive verb",see|-|1354400|-|上目|-|上目,,,,,
+intransitive verb",see|-|1354400|1|上目|-|上目[1],,,,,
 SENSE_ENG,1675490,"looking upwards
 upward glance",,,,,,,,
 SENSE_POL,1675490,"spojrzenie w górę
@@ -934274,6 +934441,19 @@ personhood",,,,,,,,
 SENSE_POL,1366730,"osobowość
 charakter
 indywidualność",,,,,,,,
+SENSE_COMMON,1366730,,,noun (common) (futsuumeishi),,law,,,,
+SENSE_ENG,1366730,"legal personality
+capacity to hold rights and duties",,,,,,,,
+SENSE_POL,1366730,"osobowość prawna
+zdolność do posiadania praw i obowiązków",,,,,,,,
+SENSE_COMMON,1366730,,,noun (common) (futsuumeishi),,law,,,,
+SENSE_ENG,1366730,"legal subject
+subject of rights and duties",,,,,,,,
+SENSE_POL,1366730,"podmiot prawny
+podmiot praw i obowiązków",,,,,,,,
+SENSE_COMMON,1366730,,,noun (common) (futsuumeishi),,psychology,,,,
+SENSE_ENG,1366730,personality,,,,,,,,
+SENSE_POL,1366730,osobowość,,,,,,,,
 END,1366730,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -987780,28 +987960,30 @@ END,1006320,,,,,,,,,
 BEGIN,1007030,,,,,,,,,
 KANJI,1007030,其れなり,rarely used kanji form,,,,,,,
 READING,1007030,HIRAGANA,それなり,sorenari,-,,,,,
-SENSE_COMMON,1007030,,,adverb (fukushi),see|-|2138450|1|形|なり|形(なり)[1],,word usually written using kana alone,,,
+SENSE_COMMON,1007030,,,"adverb (fukushi)
+noun (common) (futsuumeishi)","see|-|2138450|1|形|なり|形(なり)[1]
+see|-|2862450|1|-|それなりに|それなりに[1]",,word usually written using kana alone,,,
 SENSE_ENG,1007030,"in itself
 as it is
 in its own way
-as suits the occasion",,,,,,,,
+as suits the occasion",oft. as ～に,,,,,,,
 SENSE_POL,1007030,"sam w sobie
 taki, jaki jest
-na swój własny sposób",,,,,,,,
+na swój własny sposób",często jako ～に,,,,,,,
 SENSE_COMMON,1007030,,,"adverb (fukushi)
 noun (common) (futsuumeishi)
-nouns which may take the genitive case particle 'no'",,,word usually written using kana alone,,,
+nouns which may take the genitive case particle 'no'",see|-|2862450|2|-|それなりに|それなりに[2],,word usually written using kana alone,,,
 SENSE_ENG,1007030,"reasonably
 adequately
 within its limitations
 within its capacity
-respectably",,,,,,,,
+respectably",oft. as ～に,,,,,,,
 SENSE_POL,1007030,"w miarę
 odpowiednio
 stosownie
 w limitach
 w ramach ograniczeń
-w ramach możliwości",,,,,,,,
+w ramach możliwości",często jako ～に,,,,,,,
 END,1007030,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1017703,10 +1017885,10 @@ END,1127600,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1127680,,,,,,,,,
-READING,1127680,HIRAGANA,まじ,maji,-,,,,,
-READING,1127680,KATAKANA,マジ,maji,-,,,,,
-READING,1127680,HIRAGANA,まぢ,madi,-,,,,,
-READING,1127680,KATAKANA_EXCEPTION,マヂ,madi,-,,,,,
+READING,1127680,KATAKANA,マジ,maji,-,,,spec1,,
+READING,1127680,HIRAGANA,まじ,maji,-,,,spec1,,
+READING,1127680,HIRAGANA,まぢ,madi,-,,search-only kana form,,,
+READING,1127680,KATAKANA_EXCEPTION,マヂ,madi,-,,search-only kana form,,,
 SENSE_COMMON,1127680,,,"adjectival nouns or quasi-adjectives (keiyodoshi)
 noun (common) (futsuumeishi)",see|-|1364360|1|真面目|まじめ|真面目(まじめ)[1],,"colloquial
 abbreviation",,,
@@ -1017715,6 +1017897,21 @@ not joking
 straight",,,,,,,,
 SENSE_POL,1127680,"poważny
 nienażarty",,,,,,,,
+SENSE_COMMON,1127680,,,interjection (kandoushi),,,colloquial,,,
+SENSE_ENG,1127680,"really?
+seriously?
+for real?",,,,,,,,
+SENSE_POL,1127680,"naprawdę?
+serio?
+na serio?",,,,,,,,
+SENSE_COMMON,1127680,,,"adverb (fukushi)
+noun (common) (futsuumeishi)",,,colloquial,,,
+SENSE_ENG,1127680,"really
+seriously
+genuinely",also oft. as ～で,,,,,,,
+SENSE_POL,1127680,"naprawdę
+poważnie
+autentycznie",również często jako ～で,,,,,,,
 END,1127680,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1112633,6 +1112830,20 @@ SENSE_ENG,1176820,"acting
 performance",,,,,,,,
 SENSE_POL,1176820,"występ
 przedstawienie",,,,,,,,
+SENSE_COMMON,1176820,,,"noun (common) (futsuumeishi)
+noun or participle which takes the aux. verb suru
+intransitive verb",,sports,,,,
+SENSE_ENG,1176820,"routine (in gymnastics, figure skating, etc.)
+performing a routine",,,,,,,,
+SENSE_POL,1176820,"układ (w gimnastyce, łyżwiarstwie figurowym itp.)
+wykonanie układu",,,,,,,,
+SENSE_COMMON,1176820,,,"noun (common) (futsuumeishi)
+noun or participle which takes the aux. verb suru
+intransitive verb",,,,,,
+SENSE_ENG,1176820,"putting on an act
+pretense",,,,,,,,
+SENSE_POL,1176820,"udawanie
+pozory",,,,,,,,
 END,1176820,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1146860,6 +1147071,16 @@ confidence (of a superior)",,,,,,,,
 SENSE_POL,1206040,"przychylność
 zaufanie
 pewność (ze strony przełożonego)",,,,,,,,
+SENSE_COMMON,1206040,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1206040,"learning
+acquisition (of a skill, etc.)",,,,,,,,
+SENSE_POL,1206040,"uczenie się
+przyswajanie (umiejętności itp.)",,,,,,,,
+SENSE_COMMON,1206040,,,noun (common) (futsuumeishi),see|-|1589300|1|覚書|-|覚書[1],,,,,
+SENSE_ENG,1206040,"memo
+note",,,,,,,,
+SENSE_POL,1206040,"notatka
+uwaga",,,,,,,,
 END,1206040,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1157286,6 +1157507,13 @@ SENSE_POL,1480800,"reakcja
 oddziaływanie
 odrzut (np. z karabinu)
 kopnięcie",,,,,,,,
+SENSE_COMMON,1480800,,,noun (common) (futsuumeishi),,politics,,,,
+SENSE_ENG,1480800,"political reaction
+reactionary
+opponent of reform",,,,,,,,
+SENSE_POL,1480800,"polityczna reakcja
+reakcjonista
+przeciwnik reform",,,,,,,,
 END,1480800,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1160347,8 +1160575,10 @@ nf04",,,,,,
 READING,1291930,HIRAGANA,ざちょう,zachou,-,,,"news1
 nf04",,
 SENSE_COMMON,1291930,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1291930,chairman,,,,,,,,
-SENSE_POL,1291930,przewodniczący,,,,,,,,
+SENSE_ENG,1291930,"chairperson (of a meeting)
+moderator",,,,,,,,
+SENSE_POL,1291930,"przewodniczący (posiedzenia)
+moderator",,,,,,,,
 SENSE_COMMON,1291930,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1291930,"leader of a troupe
 proprietor of a theatrical company",,,,,,,,
@@ -1343923,15 +1344153,28 @@ KANJI,1855000,渡し,,"news1
 nf21",,,,,,
 READING,1855000,HIRAGANA,わたし,watashi,-,,,"news1
 nf21",,
+SENSE_COMMON,1855000,,,"noun (common) (futsuumeishi)
+noun, used as a suffix",,,,,,
+SENSE_ENG,1855000,"handing over
+delivery",,,,,,,,
+SENSE_POL,1855000,"przekazanie
+dostawa",,,,,,,,
 SENSE_COMMON,1855000,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1855000,"ferry (crossing)
-ferry(boat)",,,,,,,,
+SENSE_ENG,1855000,"ferryboat
+ferry",,,,,,,,
+SENSE_POL,1855000,prom,,,,,,,,
+SENSE_COMMON,1855000,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1855000,ferrying (e.g. people) over,,,,,,,,
+SENSE_POL,1855000,przewóz (np. osób) przez,,,,,,,,
+SENSE_COMMON,1855000,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1855000,ferry (crossing),,,,,,,,
 SENSE_POL,1855000,"przeprawa
-przewóz
-prom",,,,,,,,
-SENSE_COMMON,1855000,,,suffix,,,,,,
-SENSE_ENG,1855000,delivery,,,,,,,,
-SENSE_POL,1855000,dostawa,,,,,,,,
+przewóz",,,,,,,,
+SENSE_COMMON,1855000,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1855000,"gangplank
+gangboard",,,,,,,,
+SENSE_POL,1855000,"trap
+kładka",,,,,,,,
 END,1855000,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1388217,6 +1388460,14 @@ SENSE_POL,1361190,"odwracać się
 odwrócić się
 odwrócić swoją twarz
 patrzeć przez swoje ramię",,,,,,,,
+SENSE_COMMON,1361190,,,"Godan verb with 'ku' ending
+intransitive verb",,,,,,
+SENSE_ENG,1361190,"to pay attention (to)
+to take an interest (in)
+to heed",oft. in the negative,,,,,,,
+SENSE_POL,1361190,"zwracać uwagę (na)
+interesować się (czymś)
+słuchać",często w przeczeniu,,,,,,,
 END,1361190,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1397765,7 +1398016,7 @@ awes",,,,,,,,
 SENSE_POL,2833768,"łał
 super
 świetnie",,,,,,,,
-SENSE_COMMON,2833768,,,interjection (kandoushi),see|-|1127680|-|-|マジ|マジ,,"slang
+SENSE_COMMON,2833768,,,interjection (kandoushi),see|-|1127680|1|-|マジ|マジ[1],,"slang
 female term or language",,,
 SENSE_ENG,2833768,"really?
 are you kidding me?",,,,,,,,
@@ -1409864,12 +1410115,13 @@ SENSE_COMMON,1224480,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1224480,"impostor
 imposter
 pretender
-liar",,,,,,,,
+charlatan
+fraud",,,,,,,,
 SENSE_POL,1224480,"impostor
 oszust
 udający
 symulant
-kłamca",,,,,,,,
+szarlatan",,,,,,,,
 END,1224480,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1416942,6 +1417194,10 @@ SENSE_ENG,1393520,"prelude
 overture",,,,,,,,
 SENSE_POL,1393520,"preludium
 uwertura",,,,,,,,
+SENSE_COMMON,1393520,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1393520,"precursor
+harbinger",,,,,,,,
+SENSE_POL,1393520,zwiastun,,,,,,,,
 END,1393520,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1521251,7 +1521507,8 @@ END,1456650,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1456820,,,,,,,,,
 KANJI,1456820,突き抜ける,,ichi1,,,,,,
-KANJI,1456820,突抜ける,,,,,,,,
+KANJI,1456820,突きぬける,search-only kanji form,,,,,,,
+KANJI,1456820,突抜ける,search-only kanji form,,,,,,,
 READING,1456820,HIRAGANA,つきぬける,tsuki nukeru,-,,,ichi1,,
 SENSE_COMMON,1456820,,,"Ichidan verb
 intransitive verb",,,,,,
@@ -1632860,6 +1633117,11 @@ SENSE_COMMON,1554120,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1554120,two wheels,,,,,,,,
 SENSE_POL,1554120,"dwa koła
 dwukołowy",,,,,,,,
+SENSE_COMMON,1554120,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1554120,"two complementary parts of a whole
+closely-connected people, roles, etc.",,,,,,,,
+SENSE_POL,1554120,"dwie uzupełniające się części całości
+ściśle powiązane osoby, role itp.",,,,,,,,
 END,1554120,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1654024,6 +1654286,11 @@ SENSE_ENG,1590070,"shout (of encouragement, etc.)
 ""yell (used to time or encourage activity, e.g. """"Heave ho!"""")""",,,,,,,,
 SENSE_POL,1590070,"okrzyk
 krzyczenie",np. do wyrażania zachęty,,,,,,,
+SENSE_COMMON,1590070,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1590070,"call to action
+rallying cry",,,,,,,,
+SENSE_POL,1590070,"wezwanie do działania
+okrzyk bojowy",,,,,,,,
 END,1590070,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1708919,6 +1709186,11 @@ bitwa
 akcja (np. militarna)
 służba czynna
 rzeczywista walka",,,,,,,,
+SENSE_COMMON,1658740,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1658740,"real match
+actual game",,,,,,,,
+SENSE_POL,1658740,"prawdziwy mecz
+rzeczywisty mecz",,,,,,,,
 END,1658740,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1771434,17 +1771706,18 @@ END,1789380,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2825981,,,,,,,,,
-READING,2825981,HIRAGANA,だろうに,darou ni,-,,,,,
+READING,2825981,HIRAGANA,だろうに,darou ni,-,,,spec2,,
 SENSE_COMMON,2825981,,,"expressions (phrases, clauses, etc.)",,,,,,
 SENSE_ENG,2825981,"but I suppose
-it seems
-probably
-I guess","usu. sentence end, expressing supposition",,,,,,,
+would have ... (if only)
+must ... (and yet)","at sentence end; indicates regret, sympathy or reproach",,,,,,,
 SENSE_POL,2825981,"ale przypuszczam
 wydaje się
 prawdopodobnie
 przypuszczalnie
-domyślam się","zwykle na końcu zdania, wyraża przypuszczenie",,,,,,,
+domyślam się
+musiałbym... (gdyby tylko)
+musieć... (a jednak)","na końcu zdania; wyraża żal, współczucie lub wyrzut",,,,,,,
 END,2825981,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1925169,6 +1925442,16 @@ SENSE_ENG,1848680,"to squeeze out
 to wring out",,,,,,,,
 SENSE_POL,1848680,"wycisnąć
 wyżymać",,,,,,,,
+SENSE_COMMON,1848680,,,"Godan verb with 'su' ending
+transitive verb",,,,,,
+SENSE_ENG,1848680,"to force out (e.g. a whisper)
+to strain (one's voice)
+to rack (one's brains)
+to come up with (e.g. an idea) with difficulty",,,,,,,,
+SENSE_POL,1848680,"wydobywać z siebie (np. szept)
+naprężać (głos)
+łamać sobie głowę
+wymyślać (np. pomysł) z trudem",,,,,,,,
 END,1848680,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1949443,10 +1949726,13 @@ END,1645790,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2036150,,,,,,,,,
 READING,2036150,HIRAGANA,うふふ,ufufu,-,,,,,
+READING,2036150,HIRAGANA,うふ,ufu,-,,,,,
 READING,2036150,KATAKANA,ウフフ,ufufu,-,,,,,
+READING,2036150,KATAKANA,ウフ,ufu,-,,,,,
 SENSE_COMMON,2036150,,,interjection (kandoushi),,,"female term or language
 onomatopoeic or mimetic word",,,
-SENSE_ENG,2036150,tee-hee,,,,,,,,
+SENSE_ENG,2036150,"tee-hee!
+hee!",,,,,,,,
 SENSE_POL,2036150,"hi hi
 chichot
 stłumiony śmiech
@@ -2031560,6 +2031846,8 @@ END,2845343,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1266910,,,,,,,,,
 KANJI,1266910,弧を描く,,,,,,,,
+KANJI,1266910,孤を描く,word containing irregular kanji usage,,,,,,,
+KANJI,1266910,弧をえがく,search-only kanji form,,,,,,,
 READING,1266910,HIRAGANA,こをえがく,ko o egaku,-,,,,,
 SENSE_COMMON,1266910,,,"expressions (phrases, clauses, etc.)
 Godan verb with 'ku' ending",,,,,,
@@ -2098094,7 +2098382,7 @@ END,1015110,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1015680,,,,,,,,,
 READING,1015680,KATAKANA,アゴラフォビア,agorafobia,-,,,gai2,,
-SENSE_COMMON,1015680,,,noun (common) (futsuumeishi),,,,,,
+SENSE_COMMON,1015680,,,noun (common) (futsuumeishi),see|-|1992610|-|広場恐怖症|-|広場恐怖症,psychiatry,,,,
 SENSE_ENG,1015680,agoraphobia,,,,,,,,
 SENSE_POL,1015680,agorafobia,"lęk przed otwartymi przestrzeniami, ang: agoraphobia",,,,,,,
 END,1015680,,,,,,,,,
@@ -2124970,9 +2125258,10 @@ nf45",,,,,,
 READING,1453520,HIRAGANA,どうもん,doumon,-,,,"news2
 nf45",,
 SENSE_COMMON,1453520,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1453520,fellow student,,,,,,,,
-SENSE_POL,1453520,"kolega ze studiów
-koleżanka ze studiów",,,,,,,,
+SENSE_ENG,1453520,"studying under the same teacher
+fellow pupil of the same teacher",,,,,,,,
+SENSE_POL,1453520,"uczenie się u tego samego nauczyciela
+kolega z klasy u tego samego nauczyciela",,,,,,,,
 END,1453520,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2297805,7 +2298094,7 @@ END,2873565,,,,,,,,,
 BEGIN,2873566,,,,,,,,,
 KANJI,2873566,眼閃,,,,,,,,
 READING,2873566,HIRAGANA,がんせん,gansen,-,,,,,
-SENSE_COMMON,2873566,,,noun (common) (futsuumeishi),,physiology,abbreviation,,,
+SENSE_COMMON,2873566,,,noun (common) (futsuumeishi),see|-|2873567|-|眼内閃光|-|眼内閃光,physiology,abbreviation,,,
 SENSE_ENG,2873566,phosphene,,,,,,,,
 SENSE_POL,2873566,fotyzm,złudne wrażenia świetlne lub barwne,,,,,,,
 END,2873566,,,,,,,,,
