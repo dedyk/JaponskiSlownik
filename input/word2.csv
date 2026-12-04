@@ -1,4 +1,4 @@
-HEADER,1.10,2026-12-03,,,,,,,,
+HEADER,1.10,2026-12-04,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -76445,6 +76445,8 @@ BEGIN,1584670,,,,,,,,,
 KANJI,1584670,免れる,,"news2
 nf28
 spec2",,,,,,
+KANJI,1584670,免かれる,search-only kanji form,,,,,,,
+KANJI,1584670,免がれる,search-only kanji form,,,,,,,
 READING,1584670,HIRAGANA,まぬがれる,manu gareru,-,,,"news2
 nf28
 spec2",,
@@ -253646,6 +253648,9 @@ SENSE_POL,1604135,"festiwal
 uroczystość
 karnawał
 matsuri",,,,,,,,
+SENSE_COMMON,1604135,お祭り,,noun (common) (futsuumeishi),,fishing,,,,
+SENSE_ENG,1604135,tangling of two anglers' lines,,,,,,,,
+SENSE_POL,1604135,splątanie dwóch żyłek wędkarskich,,,,,,,,
 END,1604135,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -314339,8 +314344,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-03,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-03,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-04,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-04,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -382973,9 +382978,9 @@ nf19",,
 READING,1339160,KATAKANA,ダシ,dashi,NO_KANJI,,,,,
 SENSE_COMMON,1339160,,,noun (common) (futsuumeishi),,"food, cooking",word usually written using kana alone,,,
 SENSE_ENG,1339160,"dashi
-Japanese soup stock made from fish and kelp|expl",,,,,,,,
+stock usu. made from kelp and dried bonito|expl",,,,,,,,
 SENSE_POL,1339160,"dashi
-japoński bulion z ryb i wodorostów|expl",,,,,,,,
+bulion z wodorostów i suszonego bonito|expl",,,,,,,,
 SENSE_COMMON,1339160,出し,ダシ,noun (common) (futsuumeishi),see|-|1337980|-|出しにする|-|出しにする,,,,,
 SENSE_ENG,1339160,"pretext
 excuse
@@ -600980,6 +600985,13 @@ SENSE_COMMON,1461160,,,numeric,,,,,,
 SENSE_ENG,1461160,two,,,,,,,,
 SENSE_POL,1461160,"dwa
 2",,,,,,,,
+SENSE_COMMON,1461160,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1461160,two years old,,,,,,,,
+SENSE_POL,1461160,"dwa lata
+dwuletni",,,,,,,,
+SENSE_COMMON,1461160,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1461160,second (in order),,,,,,,,
+SENSE_POL,1461160,drugi,w kolejności,,,,,,,
 END,1461160,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -603004,7 +603016,7 @@ KANJI,1604130,祭,,ichi1,,,,,,
 READING,1604130,HIRAGANA,まつり,matsuri,-,,,"ichi1
 news1
 nf06",,
-SENSE_COMMON,1604130,,,noun (common) (futsuumeishi),see|-|1604135|-|お祭り|-|お祭り,,,,,
+SENSE_COMMON,1604130,,,noun (common) (futsuumeishi),see|-|1604135|1|お祭り|-|お祭り[1],,,,,
 SENSE_ENG,1604130,"festival
 feast
 matsuri",,,,,,,,
@@ -603589,6 +603601,14 @@ it's important to ...",as 〜ことだ,,,,,,,
 SENSE_POL,1313580,"powinieneś ...
 radzę Ci ...
 jest ważne, aby ...",jako 〜ことだ,,,,,,,
+SENSE_COMMON,1313580,,,noun (common) (futsuumeishi),,,word usually written using kana alone,,,
+SENSE_ENG,1313580,"regarding ...
+concerning ...
+when it comes to ...",as こと～においては,,,,,,,
+SENSE_POL,1313580,"odnośnie ...
+w odniesieniu ...
+dotyczące ...
+jeśli chodzi o ...",jako こと～においては,,,,,,,
 END,1313580,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -712900,8 +712920,8 @@ READING,1192270,HIRAGANA,やちん,yachin,-,,,"ichi1
 news1
 nf07",,
 SENSE_COMMON,1192270,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1192270,rent,,,,,,,,
-SENSE_POL,1192270,czynsz,,,,,,,,
+SENSE_ENG,1192270,"rent (house, apartment, etc.)",,,,,,,,
+SENSE_POL,1192270,czynsz,"np. za dom, mieszkanie i etc",,,,,,,
 END,1192270,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -874176,7 +874196,7 @@ transitive verb",,,,,,
 SENSE_ENG,1478620,divination,,,,,,,,
 SENSE_POL,1478620,"wróżenie
 przepowiadanie przyszłości",,,,,,,,
-SENSE_COMMON,1478620,,,noun (common) (futsuumeishi),,mathematics,,,,
+SENSE_COMMON,1478620,,,noun (common) (futsuumeishi),,logic,,,,
 SENSE_ENG,1478620,judgement,,,,,,,,
 SENSE_POL,1478620,???,,,,,,,,
 END,1478620,,,,,,,,,
@@ -958365,6 +958385,14 @@ SENSE_ENG,1177930,"detour
 roundabout way",,,,,,,,
 SENSE_POL,1177930,"objazd
 okrężna droga",,,,,,,,
+SENSE_COMMON,1177930,,,"adjectival nouns or quasi-adjectives (keiyodoshi)
+noun (common) (futsuumeishi)",,,,,,
+SENSE_ENG,1177930,"indirect (approach)
+time-consuming
+roundabout",,,,,,,,
+SENSE_POL,1177930,"pośredni (podejście)
+czasochłonny
+okrężny",,,,,,,,
 END,1177930,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1030741,6 +1030769,9 @@ SENSE_ENG,1500400,"side effect
 adverse reaction",,,,,,,,
 SENSE_POL,1500400,"efekt uboczny
 działanie niepożądane",,,,,,,,
+SENSE_COMMON,1500400,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1500400,"unintended adverse consequence (of a policy, measure, etc.)",,,,,,,,
+SENSE_POL,1500400,niezamierzony negatywny skutek,"np. polityki, środka i etc",,,,,,,
 END,1500400,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1199312,6 +1199343,13 @@ SENSE_POL,1237130,"profesor
 nauczyciel
 wykładowca
 instruktor",,,,,,,,
+SENSE_COMMON,1237130,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1237130,"religious instructor
+preacher
+missionary",,,,,,,,
+SENSE_POL,1237130,"nauczyciel religii
+kaznodzieja
+misjonarz",,,,,,,,
 END,1237130,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1229640,10 +1229678,10 @@ nf38",,,,,,
 READING,1262320,HIRAGANA,げんつき,gentsuki,-,,,"news2
 nf38",,
 SENSE_COMMON,1262320,,,noun (common) (futsuumeishi),see|-|2079750|-|原動機付自転車|-|原動機付自転車,,abbreviation,,,
-SENSE_ENG,1262320,"motorized two-wheeled vehicle (with a displacement of less than 50cc)
+SENSE_ENG,1262320,"low-powered motorbike
 scooter
 moped",,,,,,,,
-SENSE_POL,1262320,"dwukołowy pojazd silnikowy (o pojemności skokowej mniejszej niż 50 cm3)
+SENSE_POL,1262320,"motocykl o małej mocy
 skuter
 motorower",,,,,,,,
 END,1262320,,,,,,,,,
@@ -1427485,9 +1427523,7 @@ SENSE_COMMON,1386780,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
 intransitive verb",,,,,,
 SENSE_ENG,1386780,"scream
-shriek
-shout
-exclamation",,,,,,,,
+shriek",,,,,,,,
 SENSE_POL,1386780,"okrzyk
 krzyk
 wrzask
@@ -1468586,6 +1468622,14 @@ Godan verb with 'ku' ending",,,,,,
 SENSE_ENG,2183560,"to stretch out (and keep going)
 to linger on",,,,,,,,
 SENSE_POL,2183560,???,,,,,,,,
+SENSE_COMMON,2183560,,,"expressions (phrases, clauses, etc.)
+Godan verb with 'ku' ending",,,,,,
+SENSE_ENG,2183560,to form sticky threads (e.g. of natto),,,,,,,,
+SENSE_POL,2183560,tworzyć lepkie nitki,np. natto,,,,,,,
+SENSE_COMMON,2183560,,,"expressions (phrases, clauses, etc.)
+Godan verb with 'ku' ending",,,,,,
+SENSE_ENG,2183560,to fly in a straight line (e.g. of a ball),,,,,,,,
+SENSE_POL,2183560,lecieć po linii prostej,np. piłka,,,,,,,
 END,2183560,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1515333,12 +1515377,15 @@ END,1866230,,,,,,,,,
 BEGIN,1468630,,,,,,,,,
 KANJI,1468630,年貢,,,,,,,,
 READING,1468630,HIRAGANA,ねんぐ,nengu,-,,,,,
-SENSE_COMMON,1468630,,,noun (common) (futsuumeishi),,,,,,
+SENSE_COMMON,1468630,,,noun (common) (futsuumeishi),,,historical term,,,
 SENSE_ENG,1468630,"annual tribute
 land tax",,,,,,,,
 SENSE_POL,1468630,"coroczny podatek
 coroczna danina
 podatek gruntowy",,,,,,,,
+SENSE_COMMON,1468630,,,noun (common) (futsuumeishi),,,historical term,,,
+SENSE_ENG,1468630,farm rent paid by a tenant farmer (Meiji period),,,,,,,,
+SENSE_POL,1468630,czynsz za dzierżawę gospodarstwa płacony przez dzierżawcę,okres Meiji,,,,,,,
 END,1468630,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1531735,6 +1531782,11 @@ SENSE_POL,1468950,"lata
 wiek
 okres
 epoka",,,,,,,,
+SENSE_COMMON,1468950,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1468950,"age group
+generation",,,,,,,,
+SENSE_POL,1468950,"grupa wiekowa
+pokolenie",,,,,,,,
 END,1468950,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1548360,6 +1548412,17 @@ odcisk stopy",,,,,,,,
 SENSE_COMMON,1581330,,,noun (common) (futsuumeishi),,computing,,,,
 SENSE_ENG,1581330,record of page visitors (e.g. in social networking sites),,,,,,,,
 SENSE_POL,1581330,rekord w bazie odwiedzających,np. na stronie w internecie,,,,,,,
+SENSE_COMMON,1581330,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1581330,"trail
+route taken",,,,,,,,
+SENSE_POL,1581330,"szlak
+pokonana trasa
+przebyta trasa",,,,,,,,
+SENSE_COMMON,1581330,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1581330,"achievements
+mark left (by a person's work)",,,,,,,,
+SENSE_POL,1581330,"osiągnięcia
+ślad pozostawiony (przez czyjąś pracę)",,,,,,,,
 END,1581330,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1710761,7 +1710824,7 @@ END,2433380,,,,,,,,,
 BEGIN,2367070,,,,,,,,,
 KANJI,2367070,親展書留郵便,,,,,,,,
 READING,2367070,HIRAGANA,しんてんかきとめゆうびん,shinten kakitome yuubin,-,,,,,
-SENSE_COMMON,2367070,,,noun (common) (futsuumeishi),,computing,,,,
+SENSE_COMMON,2367070,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,2367070,"registered mail to addressee in person
 PD PR",,,,,,,,
 SENSE_POL,2367070,list polecony do odbiorcy osobiście,,,,,,,,
