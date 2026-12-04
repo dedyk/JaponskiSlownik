@@ -5164,10 +5164,14 @@ nawet nie (z czasownikiem w formie przeczącej)
 po prostu (np. po prostu spróbuj)
 pewnego rodzaju
 jakiegoś rodzaju",,DICTIONARY2_SOURCE,,GroupId: 1160820
-711,WORD_NUMBER,,HIRAGANA,"Genki 1-9
+711,"WORD_NUMBER
+WORD_NOUN",,HIRAGANA,"Genki 1-9
 Klasyfikatory
 Genki kanji 1-3",,二つ,ふたつ,,futatsu,"dwa
-2",,DICTIONARY2_SOURCE,,GroupId: 1461160
+2
+dwa lata
+dwuletni
+drugi (w kolejności)",,DICTIONARY2_SOURCE,,GroupId: 1461160
 712,"WORD_NUMBER
 WORD_NOUN",,HIRAGANA,"Genki 1-9
 Klasyfikatory
@@ -9190,7 +9194,11 @@ konieczność (jako 〜ことはない)
 potrzeba (jako 〜ことはない)
 powinieneś ... (jako 〜ことだ)
 radzę Ci ... (jako 〜ことだ)
-jest ważne, aby ... (jako 〜ことだ)",pisanie zwykle z użyciem kana,DICTIONARY2_SOURCE,"DUPLICATE 2153
+jest ważne, aby ... (jako 〜ことだ)
+odnośnie ... (jako こと～においては)
+w odniesieniu ... (jako こと～においては)
+dotyczące ... (jako こと～においては)
+jeśli chodzi o ... (jako こと～においては)",pisanie zwykle z użyciem kana,DICTIONARY2_SOURCE,"DUPLICATE 2153
 DUPLICATE 66536
 DUPLICATE 66934",GroupId: 1313580
 1375,WORD_NOUN,,HIRAGANA,Genki kanji 1-8,,火事,かじ,,kaji,pożar,,DICTIONARY2_SOURCE,,GroupId: 1193950
@@ -14749,7 +14757,7 @@ przełączanie (z jednej rzeczy na drugą)
 zmiana",,DICTIONARY2_SOURCE,DUPLICATE 303071,GroupId: 1067210
 2631,WORD_NOUN,,KATAKANA,Genki 2-18,,-,ポップコーン,,poppukoon,"popcorn
 prażona kukurydza",,DICTIONARY2_SOURCE,,GroupId: 2074740
-2632,WORD_NOUN,,HIRAGANA,Genki 2-18,,家賃,やちん,,yachin,czynsz,,DICTIONARY2_SOURCE,,GroupId: 1192270
+2632,WORD_NOUN,,HIRAGANA,Genki 2-18,,家賃,やちん,,yachin,czynsz,"np. za dom, mieszkanie i etc",DICTIONARY2_SOURCE,,GroupId: 1192270
 2633,WORD_NOUN,,KATAKANA,Genki 2-18,,-,ラジカセ,,rajikase,radiomagnetofon,skrót,DICTIONARY2_SOURCE,,GroupId: 1138960
 2634,WORD_NOUN,,HIRAGANA,Genki 2-18,,冷蔵庫,れいぞうこ,,reizouko,lodówka,,DICTIONARY2_SOURCE,,GroupId: 1557110
 2635,WORD_NOUN,,HIRAGANA,Genki 2-18,,蝋燭,ろうそく,,rousoku,"świeca
@@ -26752,7 +26760,7 @@ osąd
 werdykt
 wróżenie
 przepowiadanie przyszłości
-??? (matematyka)",,DICTIONARY2_SOURCE,,GroupId: 1478620
+??? (logika)",,DICTIONARY2_SOURCE,,GroupId: 1478620
 5042,WORD_NOUN,,HIRAGANA,,,判決,はんけつ,,hanketsu,"wyrok sądu
 wyrok sądowy
 orzeczenie sądowe
@@ -29741,8 +29749,12 @@ wskazanie szacunku (po czasowniku w formie bez masu)",honoryfikatywnie,DICTIONAR
 wycieczka szkolna
 długi spacer (przestarzałe słowo)
 wycieczka (piesza) (przestarzałe słowo)",,DICTIONARY2_SOURCE,,GroupId: 1178260
-5613,WORD_NOUN,,HIRAGANA,,,遠回り,とおまわり,,too mawari,"objazd
-okrężna droga",,DICTIONARY2_SOURCE,,GroupId: 1177930
+5613,"WORD_NOUN
+WORD_ADJECTIVE_NA",,HIRAGANA,,,遠回り,とおまわり,,too mawari,"objazd
+okrężna droga
+pośredni (podejście)
+czasochłonny
+okrężny",,DICTIONARY2_SOURCE,,GroupId: 1177930
 5614,"WORD_NOUN
 WORD_ADJECTIVE_NO",,HIRAGANA,,,遠視,えんし,,enshi,"dalekowzroczność
 nadwzroczność
@@ -36027,7 +36039,12 @@ DUPLICATE 316277",GroupId: 1404750
 ślady
 odcisk buta
 odcisk stopy
-rekord w bazie odwiedzających (informatyka; np. na stronie w internecie)",,DICTIONARY2_SOURCE,DUPLICATE 29286,GroupId: 1581330
+rekord w bazie odwiedzających (informatyka; np. na stronie w internecie)
+szlak
+pokonana trasa
+przebyta trasa
+osiągnięcia
+ślad pozostawiony (przez czyjąś pracę)",,DICTIONARY2_SOURCE,DUPLICATE 29286,GroupId: 1581330
 6859,"WORD_ADJECTIVE_NA
 WORD_NOUN",,HIRAGANA,,,不足,ふそく,,fusoku,"niedobór
 niedostatek
@@ -39691,7 +39708,10 @@ DUPLICATE 29648",GroupId: 1579690
 7565,WORD_NOUN,,HIRAGANA,,,教師,きょうし,,kyoushi,"profesor
 nauczyciel
 wykładowca
-instruktor",,DICTIONARY2_SOURCE,,GroupId: 1237130
+instruktor
+nauczyciel religii
+kaznodzieja
+misjonarz",,DICTIONARY2_SOURCE,,GroupId: 1237130
 7566,WORD_NOUN,,HIRAGANA,,,医師,いし,,ishi,"lekarz
 doktor",,DICTIONARY2_SOURCE,DUPLICATE 57392,GroupId: 1159930
 7567,WORD_NOUN,,HIRAGANA,,,師弟,してい,,shitei,"nauczyciel i uczeń
@@ -51767,7 +51787,9 @@ WORD_ADJECTIVE_NO",,HIRAGANA,,,奇跡,きせき,,kiseki,cud,,DICTIONARY2_SOURCE,
 9921,WORD_NOUN,,HIRAGANA,,,年代,ねんだい,,nendai,"lata
 wiek
 okres
-epoka",,DICTIONARY2_SOURCE,,GroupId: 1468950
+epoka
+grupa wiekowa
+pokolenie",,DICTIONARY2_SOURCE,,GroupId: 1468950
 9922,"WORD_NOUN
 WORD_ADJECTIVE_NO",,HIRAGANA,,,後悔,こうかい,,koukai,"żałowanie
 ubolewanie
@@ -83136,7 +83158,7 @@ region Chūkyō",,DICTIONARY2_SOURCE,,GroupId: 1423910
 japońska literatura",,DICTIONARY2_SOURCE,,GroupId: 1657470
 18326,WORD_NOUN,,HIRAGANA,,,血痕,けっこん,,kekkon,plama krwi,,DICTIONARY2_SOURCE,,GroupId: 1255250
 18327,WORD_NOUN,,HIRAGANA,,,出し,だし,,dashi,"dashi
-japoński bulion z ryb i wodorostów (wyjaśnienie)","jedzenie, gotowanie; pisanie zwykle z użyciem kana",DICTIONARY2_SOURCE,,GroupId: 1339160
+bulion z wodorostów i suszonego bonito (wyjaśnienie)","jedzenie, gotowanie; pisanie zwykle z użyciem kana",DICTIONARY2_SOURCE,,GroupId: 1339160
 18328,WORD_NOUN,,HIRAGANA,,,商戦,しょうせん,,shousen,"bitwa sprzedażowa
 konkurencja biznesowa",,DICTIONARY2_SOURCE,,GroupId: 1775130
 18329,"WORD_ADJECTIVE_NA
@@ -94600,8 +94622,9 @@ zabójca
 kandydat wystawiony przez partię polityczną w celu usunięcia urzędującego członka tej samej partii (skrót)",,DICTIONARY2_SOURCE,"DUPLICATE 21272
 DUPLICATE 70153
 DUPLICATE 71201",GroupId: 1306490
-21274,WORD_NOUN,,HIRAGANA,,,副作用,ふくさよう,,fukusayou,"efekt uboczny
-działanie niepożądane",medycyna,DICTIONARY2_SOURCE,,GroupId: 1500400
+21274,WORD_NOUN,,HIRAGANA,,,副作用,ふくさよう,,fukusayou,"efekt uboczny (medycyna)
+działanie niepożądane (medycyna)
+niezamierzony negatywny skutek (np. polityki, środka i etc)",,DICTIONARY2_SOURCE,,GroupId: 1500400
 21275,WORD_ADJECTIVE_I,,HIRAGANA,,,執拗い,しつこい,,shitsukoi,"uparty
 uporczywy
 zawzięty
@@ -107084,8 +107107,7 @@ DUPLICATE 241340",GroupId: 2011700
 24555,WORD_NOUN,,HIRAGANA,,,演奏旅行,えんそうりょこう,,ensou ryokou,trasa koncertowa,,DICTIONARY2_SOURCE,,GroupId: 1930760
 24556,WORD_NOUN,,KATAKANA,,,-,レコードレーベル,,rekoodo reeberu,wytwórnia płytowa,ang: record label,IGNORE_NO_JMEDICT,,
 24557,WORD_NOUN,,HIRAGANA,,,記譜法,きふほう,,kifuhou,"zapis nutowy
-notacja muzyczna",,,,"GroupId: 1223410
-Translate: musical notation"
+notacja muzyczna",,DICTIONARY2_SOURCE,,GroupId: 1223410
 24558,WORD_NOUN,,HIRAGANA,,,藺,い,,i,"sit rozpierzchły
 sit pospolity","pisanie zwykle z użyciem kana; gatunek byliny z rodziny sitowatych, Juncus effusus odm. decipiens",DICTIONARY2_SOURCE,DUPLICATE 79051,GroupId: 2035220
 24559,WORD_NOUN,,HIRAGANA,,,藺草,いぐさ,,i gusa,sit rozpierzchły,"gatunek byliny z rodziny sitowatych, Juncus effusus odm. decipiens",DICTIONARY2_SOURCE,,GroupId: 2035410
@@ -115708,8 +115730,12 @@ DUPLICATE 47496
 DUPLICATE 52732
 DUPLICATE 61641
 DUPLICATE 203496",GroupId: 1160820
-26515,WORD_NUMBER,,HIRAGANA,,,２つ,ふたつ,,futatsu,"dwa
-2",,DICTIONARY2_SOURCE,,GroupId: 1461160
+26515,"WORD_NUMBER
+WORD_NOUN",,HIRAGANA,,,２つ,ふたつ,,futatsu,"dwa
+2
+dwa lata
+dwuletni
+drugi (w kolejności)",,DICTIONARY2_SOURCE,,GroupId: 1461160
 26516,"WORD_NUMBER
 WORD_NOUN",,HIRAGANA,,,三つ,みつ,,mitsu,"trzy
 3
@@ -118041,7 +118067,11 @@ konieczność (jako 〜ことはない)
 potrzeba (jako 〜ことはない)
 powinieneś ... (jako 〜ことだ)
 radzę Ci ... (jako 〜ことだ)
-jest ważne, aby ... (jako 〜ことだ)",pisanie zwykle z użyciem kana,DICTIONARY2_SOURCE,DUPLICATE 2153,GroupId: 1313580
+jest ważne, aby ... (jako 〜ことだ)
+odnośnie ... (jako こと～においては)
+w odniesieniu ... (jako こと～においては)
+dotyczące ... (jako こと～においては)
+jeśli chodzi o ... (jako こと～においては)",pisanie zwykle z użyciem kana,DICTIONARY2_SOURCE,DUPLICATE 2153,GroupId: 1313580
 26910,WORD_VERB_U,,HIRAGANA,,,ブチ壊す,ぶちこわす,,buchi kowasu,"niszczyć
 rozbić
 zepsuć
@@ -127603,9 +127633,7 @@ zatracić się (w)
 przewracać się w grobie
 być niespokojnym w grobie
 nie być w stanie spocząć w spokoju",,DICTIONARY2_SOURCE,,GroupId: 1532710
-28688,WORD_NOUN,,HIRAGANA,,,有羊膜類,ゆうようまくるい,,yuuyou makurui,owodniowce,"klad obejmujący kręgowce, mające zdolność rozwoju zarodkowego na lądzie (gady, ptaki i ssaki)",,,"GroupId: 2443870
-Translate: Amniota
-Translate: amniotes"
+28688,WORD_NOUN,,HIRAGANA,,,有羊膜類,ゆうようまくるい,,yuuyou makurui,owodniowce,"klad obejmujący kręgowce, mające zdolność rozwoju zarodkowego na lądzie (gady, ptaki i ssaki), Amniota",DICTIONARY2_SOURCE,,GroupId: 2443870
 28689,WORD_VERB_RU,,HIRAGANA,,,邀える,むかえる,,mukaeru,"wychodzić na spotkanie
 witać
 powitać
@@ -131145,7 +131173,8 @@ sługa
 orszak",,DICTIONARY2_SOURCE,DUPLICATE 18938,GroupId: 1233560
 29265,WORD_NOUN,,HIRAGANA,,,御供,おとも,,otomo,"opiekun
 towarzysz
-osoba towarzysząca",,DICTIONARY2_SOURCE,,GroupId: 1001810
+osoba towarzysząca",,DICTIONARY2_SOURCE,"DUPLICATE 328675
+DUPLICATE 328676",GroupId: 1001810
 29266,WORD_NOUN,,HIRAGANA,,,お伴,おとも,,otomo,"opiekun
 towarzysz
 osoba towarzysząca",,DICTIONARY2_SOURCE,,GroupId: 1001810
@@ -131290,12 +131319,22 @@ okazja",,DICTIONARY2_SOURCE,,GroupId: 1332560
 ślady
 odcisk buta
 odcisk stopy
-rekord w bazie odwiedzających (informatyka; np. na stronie w internecie)",,DICTIONARY2_SOURCE,DUPLICATE 6858,GroupId: 1581330
+rekord w bazie odwiedzających (informatyka; np. na stronie w internecie)
+szlak
+pokonana trasa
+przebyta trasa
+osiągnięcia
+ślad pozostawiony (przez czyjąś pracę)",,DICTIONARY2_SOURCE,DUPLICATE 6858,GroupId: 1581330
 29287,WORD_NOUN,,HIRAGANA,,,足あと,あしあと,,ashi ato,"ślad
 ślady
 odcisk buta
 odcisk stopy
-rekord w bazie odwiedzających (informatyka; np. na stronie w internecie)",,DICTIONARY2_SOURCE,,GroupId: 1581330
+rekord w bazie odwiedzających (informatyka; np. na stronie w internecie)
+szlak
+pokonana trasa
+przebyta trasa
+osiągnięcia
+ślad pozostawiony (przez czyjąś pracę)",,DICTIONARY2_SOURCE,,GroupId: 1581330
 29288,WORD_NOUN,,HIRAGANA_KATAKANA,,,日焼けマシン,ひやけマシン,,hiyake mashin,łóżko opalające (w solarium),,DICTIONARY2_SOURCE,,GroupId: 2592650
 29289,"WORD_NOUN
 WORD_COUNTER
@@ -157992,8 +158031,7 @@ pieniądze i dobra",,DICTIONARY2_SOURCE,,GroupId: 1630360
 kimchee","jedzenie, gotowanie; potrawa z kuchni koreańskiej",DICTIONARY2_SOURCE,,GroupId: 2797190
 35576,WORD_NOUN,,HIRAGANA,,,朝鮮漬,ちょうせんづけ,,chousenduke,"kimchi
 kimchee","jedzenie, gotowanie; potrawa z kuchni koreańskiej",DICTIONARY2_SOURCE,,GroupId: 2797190
-35577,WORD_NOUN,,KATAKANA,,,-,カクテキ,,kakuteki,pokrojona w kostkę daikon kimchi,potrawa z kuchni koreańskiej,,,"GroupId: 2426210
-Translate: cubed daikon kimchi"
+35577,WORD_NOUN,,KATAKANA,,,-,カクテキ,,kakuteki,pokrojona w kostkę daikon kimchi,potrawa z kuchni koreańskiej; kor: kkakdugi,DICTIONARY2_SOURCE,,GroupId: 2426210
 35578,WORD_NOUN,,KATAKANA,,,沈菜,キムチ,,kimuchi,kimchi,"jedzenie, gotowanie; pisanie zwykle z użyciem kana; potrawa z kuchni koreańskiej, ostra koreańska marynowana kapusta; słowo pochodzenia koreańskiego",DICTIONARY2_SOURCE,,GroupId: 1041300
 35579,WORD_VERB_U,,HIRAGANA,,,綴る,つづる,,tsuduru,"literować
 przeliterować
@@ -160852,7 +160890,8 @@ kicia (język dzieci)",,DICTIONARY2_SOURCE,,GroupId: 2222730
 uczucie satysfakcji",,DICTIONARY2_SOURCE,,GroupId: 1947220
 36366,WORD_NOUN,,HIRAGANA,,,年貢,ねんぐ,,nengu,"coroczny podatek
 coroczna danina
-podatek gruntowy",,DICTIONARY2_SOURCE,,GroupId: 1468630
+podatek gruntowy
+czynsz za dzierżawę gospodarstwa płacony przez dzierżawcę (okres Meiji)",termin historyczny,DICTIONARY2_SOURCE,,GroupId: 1468630
 36367,WORD_NOUN,,HIRAGANA,,,二酸化炭素,にさんかたんそ,,nisanka tanso,"dwutlenek węgla
 CO2",,DICTIONARY2_SOURCE,,GroupId: 1461820
 36368,WORD_NOUN,,HIRAGANA,,,今世紀,こんせいき,,konseiki,"obecny wiek
@@ -175385,7 +175424,9 @@ ważny
 znaczny",,DICTIONARY2_SOURCE,,GroupId: 1324970
 40471,WORD_NOUN,,HIRAGANA,,,付け根,つけね,,tsukene,"staw (miejsce połączenia kości)
 przegub
-krocze",,DICTIONARY2_SOURCE,,GroupId: 1495910
+krocze
+nasada
+spoina",,DICTIONARY2_SOURCE,,GroupId: 1495910
 40472,"WORD_ADVERB
 WORD_NOUN
 WORD_ADJECTIVE_NO
@@ -175788,16 +175829,24 @@ stymulant",,DICTIONARY2_SOURCE,,GroupId: 1403790
 40604,WORD_NOUN,,KATAKANA,,,-,マザー・グース,,mazaa guusu,Babcia Gąska,"postać występująca w baśniach i rymowankach, rozpowszechniona w literaturze Stanów Zjednoczonych, Wielkiej Brytanii i innych narodów anglojęzycznych, ang: Mother Goose",DICTIONARY2_SOURCE,,GroupId: 1127530
 40605,WORD_NOUN,,HIRAGANA,,,付根,つけね,,tsukene,"staw (miejsce połączenia kości)
 przegub
-krocze",,DICTIONARY2_SOURCE,,GroupId: 1495910
+krocze
+nasada
+spoina",,DICTIONARY2_SOURCE,,GroupId: 1495910
 40606,WORD_NOUN,,HIRAGANA,,,附け根,つけね,,tsukene,"staw (miejsce połączenia kości)
 przegub
-krocze",,DICTIONARY2_SOURCE,,GroupId: 1495910
+krocze
+nasada
+spoina",,DICTIONARY2_SOURCE,,GroupId: 1495910
 40607,WORD_NOUN,,HIRAGANA,,,附根,つけね,,tsukene,"staw (miejsce połączenia kości)
 przegub
-krocze",,DICTIONARY2_SOURCE,,GroupId: 1495910
+krocze
+nasada
+spoina",,DICTIONARY2_SOURCE,,GroupId: 1495910
 40608,WORD_NOUN,,HIRAGANA,,,つけ根,つけね,,tsukene,"staw (miejsce połączenia kości)
 przegub
-krocze",,DICTIONARY2_SOURCE,,GroupId: 1495910
+krocze
+nasada
+spoina",,DICTIONARY2_SOURCE,,GroupId: 1495910
 40609,"WORD_ADJECTIVE_NA
 WORD_ADJECTIVE_NO",,HIRAGANA,,,安上り,やすあがり,,yasu agari,"tani
 ekonomiczny
@@ -184168,9 +184217,7 @@ WORD_ADJECTIVE_NO",,HIRAGANA,,,一つひとつ,ひとつひとつ,,hitotsu hitot
 osobno
 rozdzielnie",,DICTIONARY2_SOURCE,,GroupId: 1160830
 43236,WORD_NOUN,,HIRAGANA,,,お洒落さん,おしゃれさん,,oshare san,"modna osoba
-elegancka osoba",,,,"GroupId: 2826943
-Translate: fashionable person
-MiscInfo: uk"
+elegancka osoba",pisanie zwykle z użyciem kana,DICTIONARY2_SOURCE,,GroupId: 2826943
 43237,WORD_VERB_U,,HIRAGANA,,,打出す,うちだす,,uchi dasu,"wytłaczać
 wytłoczyć
 wydrukować
@@ -185331,13 +185378,9 @@ EDICT_DUPLICATE 14815",GroupId: 1577270
 43525,WORD_NOUN,,KATAKANA,,,-,コクテル,,kokuteru,koktajl,ang: cocktail,DICTIONARY2_SOURCE,,GroupId: 1037070
 43526,WORD_NOUN,,KATAKANA,,,-,カクテール,,kakuteeru,koktajl,ang: cocktail,DICTIONARY2_SOURCE,,GroupId: 1037070
 43527,WORD_NOUN,,HIRAGANA,,,御洒落さん,おしゃれさん,,oshare san,"modna osoba
-elegancka osoba",,,,"GroupId: 2826943
-Translate: fashionable person
-MiscInfo: uk"
+elegancka osoba",pisanie zwykle z użyciem kana,DICTIONARY2_SOURCE,,GroupId: 2826943
 43528,WORD_NOUN,,KATAKANA_HIRAGANA,,,-,オシャレさん,,oshare san,"modna osoba
-elegancka osoba",,,,"GroupId: 2826943
-Translate: fashionable person
-MiscInfo: uk"
+elegancka osoba",pisanie zwykle z użyciem kana,DICTIONARY2_SOURCE,,GroupId: 2826943
 43529,WORD_NOUN,,KATAKANA,,,-,テクノロジ,,tekunoroji,technologia,ang: technology,DICTIONARY2_SOURCE,,GroupId: 1079670
 43530,WORD_NOUN,,KATAKANA,,,-,フリー・エージェント,,furii eejento,"wolny agent
 pan samego siebie",ang: free agent,DICTIONARY2_SOURCE,,GroupId: 1111670
@@ -188141,10 +188184,7 @@ adwokat
 zwolennik
 orędownik
 stronnik
-poplecznik",,,,"GroupId: 2805190
-Translate: advocate
-Translate: proponent
-Translate: supporter"
+poplecznik",,DICTIONARY2_SOURCE,,GroupId: 2805190
 44320,WORD_VERB_RU,,HIRAGANA,,,夢見る,ゆめみる,,yume miru,"marzyć
 śnić o",,DICTIONARY2_SOURCE,,GroupId: 1529440
 44321,WORD_NOUN,,HIRAGANA,,,分かれ道,わかれみち,,wakare michi,"rozgałęzienie
@@ -188541,8 +188581,7 @@ już",pisanie zwykle z użyciem kana,DICTIONARY2_SOURCE,,GroupId: 1590570
 od dłuższego czasu
 od jakiegoś czasu
 już",pisanie zwykle z użyciem kana,DICTIONARY2_SOURCE,,GroupId: 1590570
-44431,WORD_NOUN,,HIRAGANA,,,製鋼業,せいこうぎょう,,seikougyou,przemysł stalowy,,,,"GroupId: 1380630
-Translate: steel industry"
+44431,WORD_NOUN,,HIRAGANA,,,製鋼業,せいこうぎょう,,seikougyou,przemysł stalowy,,DICTIONARY2_SOURCE,,GroupId: 1380630
 44432,WORD_NOUN,,HIRAGANA,,,中心地,ちゅうしんち,,chuushinchi,"centrum
 metropolia",,DICTIONARY2_SOURCE,,GroupId: 1424590
 44433,"WORD_EXPRESSION
@@ -190383,8 +190422,7 @@ ohydny
 odpychający",,DICTIONARY2_SOURCE,,GroupId: 2531230
 45010,WORD_NOUN,,KATAKANA,,,-,ギュヨー,,gyuyoo,"gujot
 guyot
-podwodna stołowa góra","rodzaj góry podwodnej o kształcie ściętego stożka; jest to pozostałość podwodnego wulkanu, którego wierzchołek, pierwotnie wyrastający ponad powierzchnię wody, został zniszczony, głównie wskutek abrazyjnej działalności fal morskich",,,"GroupId: 2469390
-Translate: guyot"
+podwodna stołowa góra","rodzaj góry podwodnej o kształcie ściętego stożka; jest to pozostałość podwodnego wulkanu, którego wierzchołek, pierwotnie wyrastający ponad powierzchnię wody, został zniszczony, głównie wskutek abrazyjnej działalności fal morskich",DICTIONARY2_SOURCE,,GroupId: 2469390
 45011,WORD_NOUN,,HIRAGANA,,,団欒,だんらん,,danran,"siedzenie razem w kółeczku
 szczęśliwy krąg
 harmonia",,DICTIONARY2_SOURCE,,GroupId: 1623660
@@ -199124,8 +199162,12 @@ nieobecność (uprzejmie)
 sen (honoryfikatywnie)
 odpoczynek (honoryfikatywnie)
 dobranoc (skrót)",,DICTIONARY2_SOURCE,,GroupId: 1612680
-47443,WORD_NOUN,,HIRAGANA,,,遠まわり,とおまわり,,too mawari,"objazd
-okrężna droga",,DICTIONARY2_SOURCE,,GroupId: 1177930
+47443,"WORD_NOUN
+WORD_ADJECTIVE_NA",,HIRAGANA,,,遠まわり,とおまわり,,too mawari,"objazd
+okrężna droga
+pośredni (podejście)
+czasochłonny
+okrężny",,DICTIONARY2_SOURCE,,GroupId: 1177930
 47444,WORD_NOUN,,HIRAGANA,,,あまり物,あまりもの,,amari mono,"resztki
 pozostałości
 nadwyżka",,DICTIONARY2_SOURCE,,GroupId: 1543900
@@ -199458,8 +199500,7 @@ w dzisiejszych czasach
 ostatnio
 niedawno",,DICTIONARY2_SOURCE,,GroupId: 2825510
 47503,WORD_NOUN,,KATAKANA,,,-,チョウ,,chou,motyl,,DICTIONARY2_SOURCE,,GroupId: 1429010
-47504,WORD_NOUN,,KATAKANA,,,-,セレクションマッチ,,serekushon macchi,mecz eliminacyjny,ang: selection match,,,"GroupId: 2473350
-Translate: selection match"
+47504,WORD_NOUN,,KATAKANA,,,-,セレクションマッチ,,serekushon macchi,mecz eliminacyjny,ang: selection match,DICTIONARY2_SOURCE,,GroupId: 2473350
 47505,WORD_NOUN,,KATAKANA_HIRAGANA,,,ローカル変数,ローカルへんすう,,rookaru hensuu,zmienna lokalna,informatyka,DICTIONARY2_SOURCE,,GroupId: 2339200
 47506,WORD_NOUN,,KATAKANA,,,-,ワーカーズコレクティブ,,waakaazu korekutibu,spółdzielnia pracownicza,ang: workers' collective,DICTIONARY2_SOURCE,,GroupId: 2475770
 47507,"WORD_NOUN
@@ -199558,8 +199599,7 @@ reakcja rozszczepienia",,DICTIONARY2_SOURCE,,GroupId: 2690940
 47553,WORD_NOUN,,HIRAGANA,,,おろおろ声,おろおろごえ,,oro oro goe,"zdenerwowany głos
 łamiący się głos
 emocjonalny głos",,DICTIONARY2_SOURCE,,GroupId: 2574900
-47554,WORD_NOUN,,KATAKANA,,,-,セレクション・マッチ,,serekushon macchi,mecz eliminacyjny,ang: selection match,,,"GroupId: 2473350
-Translate: selection match"
+47554,WORD_NOUN,,KATAKANA,,,-,セレクション・マッチ,,serekushon macchi,mecz eliminacyjny,ang: selection match,DICTIONARY2_SOURCE,,GroupId: 2473350
 47555,WORD_NOUN,,KATAKANA,,,-,ワーカーズ・コレクティブ,,waakaazu korekutibu,spółdzielnia pracownicza,ang: workers' collective,DICTIONARY2_SOURCE,,GroupId: 2475770
 47556,WORD_NOUN,,KATAKANA,,,-,ブライダル・ブーケ,,buraidaru buuke,bukiet ślubny,ang: bridal bouquet,DICTIONARY2_SOURCE,,GroupId: 1113540
 47557,WORD_NOUN,,KATAKANA,,,-,ブライダル・マーケット,,buraidaru maaketto,rynek ślubny,ang: bridal market,DICTIONARY2_SOURCE,,GroupId: 1113550
@@ -201807,8 +201847,7 @@ oddawanie się czemuś
 skłonny do",zwykle ざんまい; sanskryt,DICTIONARY2_SOURCE,DUPLICATE 48224,GroupId: 1301670
 48252,WORD_NOUN,,HIRAGANA,,,施し物,ほどこしもの,,hodokoshimono,jałmużna,,DICTIONARY2_SOURCE,,GroupId: 1310360
 48253,WORD_NOUN,,HIRAGANA_KATAKANA,,,性器ピアス,せいきピアス,,seiki piasu,"piercing genitaliów
-przekłuwanie genitaliów",,,,"GroupId: 2114320
-Translate: genital piercing"
+przekłuwanie genitaliów",,DICTIONARY2_SOURCE,,GroupId: 2114320
 48254,WORD_NOUN,,HIRAGANA,,,性器的性格,せいきてきせいかく,,seikiteki seikaku,charakter genitalny,psychoanaliza,DICTIONARY2_SOURCE,,GroupId: 2608530
 48255,"WORD_EXPRESSION
 WORD_NOUN",,HIRAGANA,,,多勢に無勢,たぜいにぶぜい,,tazei ni buzei,przewaga liczebna,np. w kontekście wojskowym,DICTIONARY2_SOURCE,,GroupId: 2141490
@@ -205623,9 +205662,9 @@ program środowiskowy",,DICTIONARY2_SOURCE,,GroupId: 1213300
 49206,WORD_NOUN,,HIRAGANA,,,肉眼,にくげん,,nikugen,fizyczne oko,buddyzm; zwykle にくげん,DICTIONARY2_SOURCE,DUPLICATE 18249,GroupId: 1463560
 49207,WORD_NOUN,,KATAKANA_HIRAGANA,,,ワイヤフレーム表現,ワイヤフレームひょうげん,,waiya fureemu hyougen,reprezentacja ramowa,informatyka,DICTIONARY2_SOURCE,,GroupId: 2340140
 49208,WORD_NOUN,,HIRAGANA,,,出汁,だし,,dashi,"dashi
-japoński bulion z ryb i wodorostów (wyjaśnienie)","jedzenie, gotowanie; pisanie zwykle z użyciem kana",DICTIONARY2_SOURCE,,GroupId: 1339160
+bulion z wodorostów i suszonego bonito (wyjaśnienie)","jedzenie, gotowanie; pisanie zwykle z użyciem kana",DICTIONARY2_SOURCE,,GroupId: 1339160
 49209,WORD_NOUN,,KATAKANA,,,-,ダシ,,dashi,"dashi
-japoński bulion z ryb i wodorostów (wyjaśnienie)","jedzenie, gotowanie; pisanie zwykle z użyciem kana",DICTIONARY2_SOURCE,,GroupId: 1339160
+bulion z wodorostów i suszonego bonito (wyjaśnienie)","jedzenie, gotowanie; pisanie zwykle z użyciem kana",DICTIONARY2_SOURCE,,GroupId: 1339160
 49210,WORD_NOUN,,KATAKANA,,,-,イッカク,,ikkaku,"filar (grupy, systemu itp.)
 członek (organizacji itp.)
 pierwszy róg (wyścigi konne)
@@ -216808,13 +216847,7 @@ największy rekord
 najwyższy poziom w historii",,DICTIONARY2_SOURCE,,GroupId: 2574680
 52581,WORD_ADJECTIVE_NO,,HIRAGANA,,,史上最悪,しじょうさいあく,,shijou saiaku,najgorszy w historii,,DICTIONARY2_SOURCE,,GroupId: 2658090
 52582,WORD_NOUN,,HIRAGANA,,,利落ち,りおち,,riochi,bez odsetek,,DICTIONARY2_SOURCE,,GroupId: 1758400
-52583,WORD_NOUN,,HIRAGANA,,,薔薇羽太,ばらはた,,barahata,wariola,"gatunek ryby promieniopłetwej z rodziny strzępielowatych, variola louti",,,"GroupId: 2242720
-Translate: yellow-edged lyretail (Variola louti)
-MiscInfo: uk
-Translate: lyretail grouper
-MiscInfo: uk
-Translate: coronation cod
-MiscInfo: uk"
+52583,WORD_NOUN,,HIRAGANA,,,薔薇羽太,ばらはた,,barahata,wariola,"pisanie zwykle z użyciem kana; gatunek ryby promieniopłetwej z rodziny strzępielowatych, Variola louti",DICTIONARY2_SOURCE,,GroupId: 2242720
 52584,WORD_NOUN,,KATAKANA,,,-,アーカイバー,,aakaibaa,archiwizator,informatyka; ang: archiver,DICTIONARY2_SOURCE,,GroupId: 1013370
 52585,WORD_NOUN,,HIRAGANA,,,助け舟,たすけぶね,,tasuke bune,"szalupa ratunkowa
 łódź ratunkowa
@@ -216853,13 +216886,7 @@ nieczuły
 bez serca
 okrutny
 serce z kamienia",wyrażenie idiomatyczne,DICTIONARY2_SOURCE,,GroupId: 1255090
-52597,WORD_NOUN,,KATAKANA,,,-,バラハタ,,barahata,wariola,"gatunek ryby promieniopłetwej z rodziny strzępielowatych, variola louti",,,"GroupId: 2242720
-Translate: yellow-edged lyretail (Variola louti)
-MiscInfo: uk
-Translate: lyretail grouper
-MiscInfo: uk
-Translate: coronation cod
-MiscInfo: uk"
+52597,WORD_NOUN,,KATAKANA,,,-,バラハタ,,barahata,wariola,"pisanie zwykle z użyciem kana; gatunek ryby promieniopłetwej z rodziny strzępielowatych, Variola louti",DICTIONARY2_SOURCE,,GroupId: 2242720
 52598,WORD_NOUN,,HIRAGANA,,,山人,さんじん,,sanjin,"człowiek z gór
 pustelnik
 słowo używane jako część pseudonimu artystów, pisarzy i etc",,DICTIONARY2_SOURCE,DUPLICATE 52553,GroupId: 1755100
@@ -225834,8 +225861,7 @@ sedno (np. sztuki, sztuk walki i etc)",,DICTIONARY2_SOURCE,,GroupId: 2042370
 Upaniszady (święte traktaty hinduskie)",,DICTIONARY2_SOURCE,,GroupId: 2136340
 55420,"WORD_VERB_RU
 WORD_EXPRESSION",,HIRAGANA,,,奥義を究める,おうぎをきわめる,,ougi o kiwameru,opanowanie tajników sztuki,,IGNORE_NO_JMEDICT,,
-55421,WORD_NOUN,,HIRAGANA,,,水圧機,すいあつき,,suiatsuki,maszyna hydrauliczna,,,,"GroupId: 1736900
-Translate: hydraulic machine"
+55421,WORD_NOUN,,HIRAGANA,,,水圧機,すいあつき,,suiatsuki,maszyna hydrauliczna,,DICTIONARY2_SOURCE,,GroupId: 1736900
 55422,WORD_NOUN,,HIRAGANA,,,水圧計,すいあつけい,,suiatsukei,wskaźnik ciśnienia wody,,DICTIONARY2_SOURCE,,GroupId: 1736890
 55423,WORD_NOUN,,HIRAGANA,,,糸竹,しちく,,shichiku,tradycyjny japoński instrument muzyczny,,DICTIONARY2_SOURCE,DUPLICATE 55424,GroupId: 1607410
 55424,WORD_NOUN,,HIRAGANA,,,糸竹,いとたけ,,itotake,muzyczna struna i bambus,,DICTIONARY2_SOURCE,DUPLICATE 55423,GroupId: 1825460
@@ -230265,9 +230291,7 @@ skrzat",ang: gnome,DICTIONARY2_SOURCE,DUPLICATE 304951,GroupId: 2055580
 56834,WORD_NOUN,,KATAKANA_HIRAGANA,,,ノモン投影,ノモンとうえい,,nomon touei,"rzut gnomoniczny
 odwzorowanie gnomoniczne",,DICTIONARY2_SOURCE,,GroupId: 2785030
 56835,WORD_NOUN,,KATAKANA,,,-,ノモン,,nomon,"gnomon (wskazówka zegara słonecznego)
-nieruchome ramię zegara słonecznego",ang: gnomon,,,"GroupId: 2785020
-Translate: gnomon
-Translate: stationary arm of sundial"
+nieruchome ramię zegara słonecznego (wyjaśnienie)",,DICTIONARY2_SOURCE,,GroupId: 2785020
 56836,"WORD_ADVERB_TO
 WORD_ADVERB",,HIRAGANA,,,-,するする,,suru suru,"płynnie
 gładko
@@ -230329,9 +230353,7 @@ starożytny znak pieczęci",,DICTIONARY2_SOURCE,DUPLICATE 324311,GroupId: 271476
 56861,WORD_NOUN,,KATAKANA_HIRAGANA,,,グノモン投影,グノモンとうえい,,gunomon touei,"rzut gnomoniczny
 odwzorowanie gnomoniczne",,DICTIONARY2_SOURCE,,GroupId: 2785030
 56862,WORD_NOUN,,KATAKANA,,,-,グノモン,,gunomon,"gnomon (wskazówka zegara słonecznego)
-nieruchome ramię zegara słonecznego",ang: gnomon,,,"GroupId: 2785020
-Translate: gnomon
-Translate: stationary arm of sundial"
+nieruchome ramię zegara słonecznego (wyjaśnienie)",,DICTIONARY2_SOURCE,,GroupId: 2785020
 56863,WORD_NOUN,,KATAKANA,,,-,キンレンカ,,kinrenka,nasturcja większa,"gatunek byliny z rodziny nasturcjowatych, Tropaeolum majus",DICTIONARY2_SOURCE,,GroupId: 2065650
 56864,WORD_NOUN,,KATAKANA,,,-,ノウゼンハレン,,nouzenharen,nasturcja większa,"pisanie zwykle z użyciem kana; gatunek byliny z rodziny nasturcjowatych, Tropaeolum majus",DICTIONARY2_SOURCE,,GroupId: 2476940
 56865,WORD_NOUN,,HIRAGANA,,,内大臣,ないだいじん,,naidaijin,"Lord strażnik Tajnej Pieczęci (1885-1945)
@@ -234628,10 +234650,8 @@ kamizelka ratowniczo-wyrównawcza",część ekwipunku płetwonurka umożliwiają
 cyngiel (np. broni)
 przyczyna (czegoś)
 bezpośrednia przyczyna",,DICTIONARY2_SOURCE,,GroupId: 1601570
-58231,WORD_INTERJECTION,,KATAKANA,,,-,アレルヤ,,areruya,alleluja,,,,"GroupId: 1096340
-Translate: hallelujah"
-58232,WORD_INTERJECTION,,KATAKANA,,,-,ハレルヤ,,hareruya,alleluja,,,,"GroupId: 1096340
-Translate: hallelujah"
+58231,WORD_INTERJECTION,,KATAKANA,,,-,アレルヤ,,areruya,alleluja,chrześcijaństwo,DICTIONARY2_SOURCE,,GroupId: 1096340
+58232,WORD_INTERJECTION,,KATAKANA,,,-,ハレルヤ,,hareruya,alleluja,chrześcijaństwo,DICTIONARY2_SOURCE,,GroupId: 1096340
 58233,WORD_NOUN,,HIRAGANA_KATAKANA,,,押ボタン,おしボタン,,oshi botan,"klawisz
 przycisk
 guzik",,DICTIONARY2_SOURCE,,GroupId: 1180150
@@ -235263,8 +235283,8 @@ młody przestępca ubrany na czarno podczas festiwalu Nebuta w Aomori",potocznie
 Chūshingura","przedstawienie lub opowiadanie oparte na historii czterdziestu siedmiu roninach (zwłaszcza Kanadehon Chushingura, epickie kukiełkowe przedstawienie po raz pierwszy pokazane w 1748 roku)",DICTIONARY2_SOURCE,,GroupId: 1426160
 58455,WORD_NOUN,,KATAKANA,,,-,ジンジャーブレッド,,jinjaabureddo,"piernik
 pierniczek",ang: gingerbread,DICTIONARY2_SOURCE,,GroupId: 2797440
-58456,WORD_NOUN,,KATAKANA,,,-,ヘクセンハウス,,hekusenhausu,dom z piernika,niem: hexenhaus,,,"GroupId: 2797450
-Translate: gingerbread house"
+58456,WORD_NOUN,,KATAKANA,,,-,ヘクセンハウス,,hekusenhausu,"dom z piernika
+piernikowa chatka",niem: Hexenhaus,DICTIONARY2_SOURCE,,GroupId: 2797450
 58457,WORD_NOUN,,KATAKANA,,,-,パンデピス,,pan depisu,"pain d'épices
 pain d'épice
 piernik (wyjaśnienie)",słowo pochodzenia francuskiego,DICTIONARY2_SOURCE,,GroupId: 2797430
@@ -235473,8 +235493,7 @@ WORD_ADJECTIVE_NA",,HIRAGANA,,,処世達者,しょせいたっしゃ,,shosei tas
 znać sekret sukcesu w życiu",,DICTIONARY2_SOURCE,,GroupId: 2063620
 58518,WORD_NOUN,,HIRAGANA,,,処世術,しょせいじゅつ,,shoseijutsu,"mądrość życiowa
 sekret sukcesu w życiu",,DICTIONARY2_SOURCE,,GroupId: 1342460
-58519,WORD_NOUN,,HIRAGANA,,,窓辺,まどべ,,madobe,przy oknie,,,,"GroupId: 1401450
-Translate: by the window"
+58519,WORD_NOUN,,HIRAGANA,,,窓辺,まどべ,,madobe,przy oknie,,DICTIONARY2_SOURCE,,GroupId: 1401450
 58520,WORD_NOUN,,HIRAGANA,,,朝焼け,あさやけ,,asayake,"poranny blask
 kolory wschodu słońca",,DICTIONARY2_SOURCE,,GroupId: 1428380
 58521,WORD_NOUN,,HIRAGANA,,,朝焼,あさやけ,,asayake,"poranny blask
@@ -238906,8 +238925,8 @@ zjadliwy werbalny atak",,DICTIONARY2_SOURCE,,GroupId: 1591300
 59570,WORD_NOUN,,HIRAGANA,,,観応,かんのう,,kannou,"epoka Kannō (północnego dworu, 1350.2.27-1352.9.27)
 epoka Kan'ō",,DICTIONARY2_SOURCE,DUPLICATE 40099,GroupId: 2092500
 59571,WORD_ADJECTIVE_F,,KATAKANA,,,-,アングリー,,angurii,"zły
-rozzłoszczony",ang: angry,,,"GroupId: 2435660
-Translate: angry"
+rozzłoszczony
+wściekły",ang: angry,DICTIONARY2_SOURCE,,GroupId: 2435660
 59572,WORD_NOUN,,HIRAGANA,,,怒面,どめん,,domen,"rozzłoszczona twarz
 groźna twarz",,DICTIONARY2_SOURCE,,GroupId: 2061330
 59573,"WORD_VERB_U
@@ -248454,8 +248473,7 @@ być w depresji",wyrażenie idiomatyczne,DICTIONARY2_SOURCE,,GroupId: 2140980
 62482,WORD_NOUN,,HIRAGANA,,,ぼうえんきょう座,ぼうえんきょうざ,,bouenkyou za,gwiazdozbiór Lunety,"mało wyraźny gwiazdozbiór nieba południowego, leżący między Strzelcem a Koroną Południową",,,"GroupId: 2717710
 Translate: Telescopium (constellation)
 Translate: the Telescope"
-62483,WORD_NOUN,,HIRAGANA,,,絵馬堂,えまどう,,emadou,"budynek świątyni, gdzie zawieszone są tabliczki z wotywnymi obrazkami",,,,"GroupId: 2244710
-Translate: shrine building where votive picture tablets are hung"
+62483,WORD_NOUN,,HIRAGANA,,,絵馬堂,えまどう,,emadou,"budynek świątyni, gdzie zawieszone są tabliczki z wotywnymi obrazkami",,DICTIONARY2_SOURCE,,GroupId: 2244710
 62484,WORD_NOUN,,HIRAGANA,,,絵馬殿,えまでん,,emaden,"budynek świątyni, gdzie zawieszone są tabliczki z wotywnymi obrazkami",rzadko używane określenie,DICTIONARY2_SOURCE,,GroupId: 2244720
 62485,WORD_NOUN,,HIRAGANA,,,情実人事,じょうじつじんじ,,joujitsu jinji,"zmienianie pracowników przez kumoterstwo
 zmiany personalne poprzez faworyzowanie innych",,DICTIONARY2_SOURCE,,GroupId: 2063630
@@ -251391,9 +251409,7 @@ maska przeciwgazowa",,DICTIONARY2_SOURCE,,GroupId: 1520550
 respirator (oczyszczająca powietrze)",,DICTIONARY2_SOURCE,,GroupId: 2789070
 63459,WORD_NOUN,,HIRAGANA,,,三段目格,さんだんめかく,,sandan mekaku,sędzia sędziujący w trzeciej najniższej dywizji w sumo,sumo,DICTIONARY2_SOURCE,,GroupId: 2022340
 63460,WORD_NOUN,,HIRAGANA,,,伝言板,でんごんばん,,dengonban,tablica ogłoszeń,,DICTIONARY2_SOURCE,,GroupId: 1442000
-63461,WORD_NOUN,,HIRAGANA_KATAKANA,,,伝言ゲーム,でんごんゲーム,,dengon geemu,głuchy telefon (zabawa),,,,"GroupId: 2109210
-Translate: Chinese whispers
-Translate: telephone (game)"
+63461,WORD_NOUN,,HIRAGANA_KATAKANA,,,伝言ゲーム,でんごんゲーム,,dengon geemu,głuchy telefon,zabawa,DICTIONARY2_SOURCE,,GroupId: 2109210
 63462,WORD_NOUN,,HIRAGANA,,,原子力発電,げんしりょくはつでん,,genshiryoku hatsuden,"produkowanie energii atomowej
 wytwarzanie energii jądrowej
 produkowanie elektryczności z energii atomowej",,DICTIONARY2_SOURCE,,GroupId: 1261770
@@ -254299,8 +254315,7 @@ mineralny nawóz",,DICTIONARY2_SOURCE,,GroupId: 2507010
 hoker
 stołek barowy",,DICTIONARY2_SOURCE,,GroupId: 1664420
 64397,WORD_NOUN,,HIRAGANA,,,鮟鱇鍋,あんこうなべ,,ankou nabe,???,"jedzenie, gotowanie",DICTIONARY2_SOURCE,,GroupId: 2775090
-64398,WORD_NOUN,,HIRAGANA,,,あんこ型,あんこがた,,anko gata,zawodnik sumo z dużym brzuchem,,,,"GroupId: 2035180
-Translate: sumo wrestler with a big belly"
+64398,WORD_NOUN,,HIRAGANA,,,あんこ型,あんこがた,,anko gata,zawodnik sumo z dużym brzuchem,sumo,DICTIONARY2_SOURCE,,GroupId: 2035180
 64399,"WORD_ADVERB
 WORD_ADVERB_TO
 WORD_NOUN",,KATAKANA,,,-,チカチカ,,chika chika,"migotanie
@@ -254425,12 +254440,9 @@ Translate: efficient cause"
 hoker
 stołek barowy",,DICTIONARY2_SOURCE,,GroupId: 1664420
 64440,WORD_NOUN,,KATAKANA,,,Ｒｈ,アールエイチ,,aaru eichi,układ grupowy Rh,medycyna; układ grupowy krwi u człowieka,DICTIONARY2_SOURCE,DUPLICATE 58086,GroupId: 1958460
-64441,WORD_NOUN,,HIRAGANA,,,あんこ形,あんこがた,,anko gata,zawodnik sumo z dużym brzuchem,,,,"GroupId: 2035180
-Translate: sumo wrestler with a big belly"
-64442,WORD_NOUN,,HIRAGANA,,,鮟鱇形,あんこがた,,anko gata,zawodnik sumo z dużym brzuchem,,,DUPLICATE 64443,"GroupId: 2035180
-Translate: sumo wrestler with a big belly"
-64443,WORD_NOUN,,HIRAGANA,,,鮟鱇形,あんこうがた,,ankou gata,zawodnik sumo z dużym brzuchem,,,DUPLICATE 64442,"GroupId: 2035180
-Translate: sumo wrestler with a big belly"
+64441,WORD_NOUN,,HIRAGANA,,,あんこ形,あんこがた,,anko gata,zawodnik sumo z dużym brzuchem,sumo,DICTIONARY2_SOURCE,,GroupId: 2035180
+64442,WORD_NOUN,,HIRAGANA,,,鮟鱇形,あんこがた,,anko gata,zawodnik sumo z dużym brzuchem,sumo,DICTIONARY2_SOURCE,DUPLICATE 64443,GroupId: 2035180
+64443,WORD_NOUN,,HIRAGANA,,,鮟鱇形,あんこうがた,,ankou gata,zawodnik sumo z dużym brzuchem,sumo,DICTIONARY2_SOURCE,DUPLICATE 64442,GroupId: 2035180
 64444,WORD_NOUN,,HIRAGANA,,,山風,さんぷう,,sanpuu,"górski wiatr
 wiatr górski",,DICTIONARY2_SOURCE,DUPLICATE 64410,GroupId: 1650090
 64445,WORD_NOUN,,KATAKANA,,,-,フヨウ,,fuyou,"ketmia Zmienna (kwiat, Hibiscus Mutabilis)
@@ -255608,10 +255620,7 @@ bezduszny",,DICTIONARY2_SOURCE,,GroupId: 1593160
 zimny
 bezlitosny
 okrutny
-bezwzględny",,,,"GroupId: 2109950
-Translate: cold-hearted
-Translate: merciless
-Translate: ruthless"
+bezwzględny",rzadko używane określenie,DICTIONARY2_SOURCE,,GroupId: 2109950
 64802,WORD_NOUN,,HIRAGANA,,,非人道的兵器,ひじんどうてきへいき,,hijindouteki heiki,"niehumanitarna broń
 broń przeciwko ludzkości",,DICTIONARY2_SOURCE,,GroupId: 2628050
 64803,WORD_NOUN,,HIRAGANA,,,非人道兵器,ひじんどうへいき,,hijindou heiki,"nieludzka broń
@@ -255948,7 +255957,7 @@ sprzedawanie nielegalnymi kanałami",,DICTIONARY2_SOURCE,,GroupId: 1181110
 64897,WORD_NOUN,,HIRAGANA,,,王制,おうせい,,ousei,system monarchiczny,,DICTIONARY2_SOURCE,,GroupId: 1181600
 64898,WORD_NOUN,,HIRAGANA,,,敬愛,けいあい,,keiai,"szacunek i uczucie
 miłość i szacunek",,DICTIONARY2_SOURCE,,GroupId: 1250710
-64899,WORD_NOUN,,HIRAGANA,,,原付,げんつき,,gentsuki,"dwukołowy pojazd silnikowy (o pojemności skokowej mniejszej niż 50 cm3)
+64899,WORD_NOUN,,HIRAGANA,,,原付,げんつき,,gentsuki,"motocykl o małej mocy
 skuter
 motorower",skrót,DICTIONARY2_SOURCE,,GroupId: 1262320
 64900,WORD_ADJECTIVE_I,,HIRAGANA,,,誇らしい,ほこらしい,,hokorashii,"dumny
@@ -256032,7 +256041,7 @@ rozgrzewanie (np. silnika)",,DICTIONARY2_SOURCE,,GroupId: 2211870
 nagrzewanie",np. silnika,DICTIONARY2_SOURCE,,GroupId: 2056080
 64936,WORD_NOUN,,HIRAGANA,,,角氷,かくごおり,,kakugoori,kostka lodu,ang: ice cube,DICTIONARY2_SOURCE,DUPLICATE 290786,GroupId: 2076910
 64937,WORD_NOUN,,KATAKANA,,,-,アイスキューブ,,aisu kyuubu,kostka lodu,ang: ice cube,DICTIONARY2_SOURCE,,GroupId: 1958510
-64938,WORD_NOUN,,HIRAGANA,,,原付き,げんつき,,gentsuki,"dwukołowy pojazd silnikowy (o pojemności skokowej mniejszej niż 50 cm3)
+64938,WORD_NOUN,,HIRAGANA,,,原付き,げんつき,,gentsuki,"motocykl o małej mocy
 skuter
 motorower",skrót,DICTIONARY2_SOURCE,,GroupId: 1262320
 64939,WORD_NOUN,,HIRAGANA,,,三箇日,さんがにち,,san ga nichi,pierwsze trzy dni nowego roku,1-3 stycznia,DICTIONARY2_SOURCE,,GroupId: 1299930
@@ -261202,8 +261211,7 @@ król (???) (shogi; skrót)",,DICTIONARY2_SOURCE,DUPLICATE 5393,GroupId: 1921990
 66540,WORD_NOUN,,HIRAGANA,,,圧延工場,あつえんこうじょう,,atsuen koujou,walcownia,,DICTIONARY2_SOURCE,,GroupId: 1152960
 66541,WORD_NOUN,,HIRAGANA,,,圧延鋼,あつえんこう,,atsuenkou,stal walcowana,,DICTIONARY2_SOURCE,,GroupId: 1152970
 66542,WORD_NOUN,,HIRAGANA,,,圧延機,あつえんき,,atsuenki,maszyna do walcowania,,DICTIONARY2_SOURCE,,GroupId: 1152950
-66543,WORD_NOUN,,HIRAGANA,,,遺留分,いりゅうぶん,,iryuubun,zachowek,"forma ochrony interesów osób najbliższych spadkodawcy, którym przysługuje roszczenie względem spadkobierców, powołanych do dziedziczenia o zapłatę określonej sumy pieniężnej zwanej zachowkiem",,,"GroupId: 1669240
-Translate: heir's distributive share"
+66543,WORD_NOUN,,HIRAGANA,,,遺留分,いりゅうぶん,,iryuubun,zachowek,"forma ochrony interesów osób najbliższych spadkodawcy, którym przysługuje roszczenie względem spadkobierców, powołanych do dziedziczenia o zapłatę określonej sumy pieniężnej zwanej zachowkiem",DICTIONARY2_SOURCE,,GroupId: 1669240
 66544,"WORD_VERB_U
 WORD_EXPRESSION",,HIRAGANA,,,太鼓判を押す,たいこばんをおす,,taikoban o osu,dać pieczęć zatwierdzenia,,DICTIONARY2_SOURCE,,GroupId: 2402130
 66545,WORD_NOUN,,HIRAGANA,,,武術太極拳,ぶじゅつたいきょくけん,,bujutsu taikyokuken,"wushu
@@ -269386,8 +269394,8 @@ rurociąg wodny",,DICTIONARY2_SOURCE,,GroupId: 1945240
 trudne czasy
 okres, w którym ktoś ma nieszczęście i popadł w zapomnienie",,DICTIONARY2_SOURCE,,GroupId: 2052800
 69219,"WORD_VERB_U
-WORD_EXPRESSION",,HIRAGANA,,,不遇を託つ,ふぐうをかこつ,,fuguu o kakotsu,narzekać na swój trudny los,,,,"GroupId: 1905850
-Translate: to complain about one's hard lot"
+WORD_EXPRESSION",,HIRAGANA,,,不遇を託つ,ふぐうをかこつ,,fuguu o kakotsu,"narzekać na swój trudny los
+narzekać na swój ciężki los",,DICTIONARY2_SOURCE,,GroupId: 1905850
 69220,WORD_NOUN,,HIRAGANA_KATAKANA,,,卵胞ホルモン,らんぽうホルモン,,ranpou horumon,estrogen,,DICTIONARY2_SOURCE,DUPLICATE 69221,GroupId: 2509430
 69221,WORD_NOUN,,HIRAGANA_KATAKANA,,,卵胞ホルモン,らんほうホルモン,,ranhou horumon,estrogen,,DICTIONARY2_SOURCE,DUPLICATE 69220,GroupId: 2509430
 69222,"WORD_VERB_U
@@ -269908,8 +269916,7 @@ HSV-1 (herpes simplex virus 1)",,DICTIONARY2_SOURCE,,GroupId: 2207310
 69380,WORD_NOUN,,HIRAGANA,,,風景画家,ふうけいがか,,fuukei gaka,"pejzażysta
 malarz pejzażysta
 artysta pejzażysta",,DICTIONARY2_SOURCE,,GroupId: 2629490
-69381,WORD_NOUN,,HIRAGANA,,,風景画書式,ふうけいがしょしき,,fuukei gashoshiki,format poziomy,,,,"GroupId: 2385510
-Translate: landscape format"
+69381,WORD_NOUN,,HIRAGANA,,,風景画書式,ふうけいがしょしき,,fuukei gashoshiki,format poziomy,informatyka,DICTIONARY2_SOURCE,,GroupId: 2385510
 69382,WORD_VERB_RU,,HIRAGANA,,,履き替える,はきかえる,,haki kaeru,"przebierać się (dolną część ubrania: np. buty, kapcie, spodnie, spódnicę i etc)
 założyć złą parę butów",,DICTIONARY2_SOURCE,,GroupId: 1549780
 69383,WORD_NOUN,,HIRAGANA,,,定時性,ていじせい,,teijisei,"punktualność
@@ -271666,8 +271673,7 @@ przez kilka lat
 w ciągu kilku lat",,DICTIONARY2_SOURCE,,GroupId: 2416120
 69979,WORD_NOUN,,HIRAGANA,,,密雲,みつうん,,mitsuun,"gęste chmury
 zachmurzenie",,DICTIONARY2_SOURCE,,GroupId: 1731570
-69980,WORD_NOUN,,KATAKANA,,,-,コンビクトシクリッド,,konbikuto shikuriddo,pielęgnica zebra,"amatitlania nigrofasciata, gatunek słodkowodnej ryby z rodziny pielęgnicowatych",,,"GroupId: 2828016
-Translate: convict cichlid (Amatitlania nigrofasciata)"
+69980,WORD_NOUN,,KATAKANA,,,-,コンビクトシクリッド,,konbikuto shikuriddo,pielęgnica zebra,"gatunek słodkowodnej ryby z rodziny pielęgnicowatych, Amatitlania nigrofasciata",DICTIONARY2_SOURCE,,GroupId: 2828016
 69981,"WORD_EXPRESSION
 WORD_ADVERB",,HIRAGANA,,,これと言って,これといって,,kore to itte,"nie warto wspominać
 nic specjalnego
@@ -271742,8 +271748,7 @@ wskazuje rozczarowanie, że nie zrobiło się tego, co chciano lub co zamierzał
 70010,WORD_VERB_U,,HIRAGANA,,,しまい込む,しまいこむ,,shimai komu,"odłożyć
 schować
 gromadzić",,DICTIONARY2_SOURCE,,GroupId: 1305370
-70011,WORD_NOUN,,KATAKANA,,,-,コンビクト・シクリッド,,konbikuto shikuriddo,pielęgnica zebra,"amatitlania nigrofasciata, gatunek słodkowodnej ryby z rodziny pielęgnicowatych",,,"GroupId: 2828016
-Translate: convict cichlid (Amatitlania nigrofasciata)"
+70011,WORD_NOUN,,KATAKANA,,,-,コンビクト・シクリッド,,konbikuto shikuriddo,pielęgnica zebra,"gatunek słodkowodnej ryby z rodziny pielęgnicowatych, Amatitlania nigrofasciata",DICTIONARY2_SOURCE,,GroupId: 2828016
 70012,"WORD_EXPRESSION
 WORD_ADVERB",,HIRAGANA,,,此れと言って,これといって,,kore to itte,"nie warto wspominać
 nic specjalnego
@@ -272158,8 +272163,7 @@ otwarta postawa",ang: open stance,DICTIONARY2_SOURCE,,GroupId: 1033140
 70192,WORD_NOUN,,KATAKANA,,,-,サインボール,,sain booru,"piłka z autografem
 podpisana piłka",ang: sign ball,DICTIONARY2_SOURCE,,GroupId: 1056270
 70193,WORD_NOUN,,KATAKANA,,,-,カードサービス,,kaado saabisu,usługi kartą,"informatyka; np. płacenie kartą, ang: card services",DICTIONARY2_SOURCE,,GroupId: 2290700
-70194,WORD_NOUN,,KATAKANA,,,-,フルスピード,,furu supiido,pełna prędkość,ang: full speed,,,"GroupId: 2074350
-Translate: full speed"
+70194,WORD_NOUN,,KATAKANA,,,-,フルスピード,,furu supiido,pełna prędkość,ang: full speed,DICTIONARY2_SOURCE,,GroupId: 2074350
 70195,WORD_NOUN,,KATAKANA,,,-,ソフトハウス,,sofuto hausu,producent oprogramowania,informatyka; ang: software house,DICTIONARY2_SOURCE,,GroupId: 2306490
 70196,WORD_NOUN,,KATAKANA,,,-,プレーンソーダ,,pureen sooda,czysta soda,ang: plain soda,DICTIONARY2_SOURCE,,GroupId: 1116560
 70197,WORD_NOUN,,KATAKANA,,,-,ハイメモリエリア,,hai memori eria,"pamięć wysoka
@@ -272276,8 +272280,7 @@ otwarta postawa",ang: open stance,DICTIONARY2_SOURCE,,GroupId: 1033140
 70246,WORD_NOUN,,KATAKANA,,,-,サイン・ボール,,sain booru,"piłka z autografem
 podpisana piłka",ang: sign ball,DICTIONARY2_SOURCE,,GroupId: 1056270
 70247,WORD_NOUN,,KATAKANA,,,-,カード・サービス,,kaado saabisu,usługi kartą,"informatyka; np. płacenie kartą, ang: card services",DICTIONARY2_SOURCE,,GroupId: 2290700
-70248,WORD_NOUN,,KATAKANA,,,-,フル・スピード,,furu supiido,pełna prędkość,ang: full speed,,,"GroupId: 2074350
-Translate: full speed"
+70248,WORD_NOUN,,KATAKANA,,,-,フル・スピード,,furu supiido,pełna prędkość,ang: full speed,DICTIONARY2_SOURCE,,GroupId: 2074350
 70249,WORD_NOUN,,KATAKANA,,,-,ソフト・ハウス,,sofuto hausu,producent oprogramowania,informatyka; ang: software house,DICTIONARY2_SOURCE,,GroupId: 2306490
 70250,WORD_NOUN,,KATAKANA,,,-,プレーン・ソーダ,,pureen sooda,czysta soda,ang: plain soda,DICTIONARY2_SOURCE,,GroupId: 1116560
 70251,WORD_NOUN,,KATAKANA,,,-,ハイ・メモリ・エリア,,hai memori eria,"pamięć wysoka
@@ -272898,8 +272901,7 @@ małpia twarz",,DICTIONARY2_SOURCE,,GroupId: 2826206
 70521,WORD_NOUN,,HIRAGANA,,,曲調,きょくちょう,,kyokuchou,melodia,,DICTIONARY2_SOURCE,,GroupId: 1240000
 70522,WORD_NOUN,,KATAKANA,,,-,アカデミックパッケージ,,akademikku pakkeeji,pakiet akademicki,informatyka; ang: academic package,DICTIONARY2_SOURCE,,GroupId: 2278680
 70523,WORD_NOUN,,KATAKANA,,,-,ウエディング,,uedingu,ślub,ang: wedding,DICTIONARY2_SOURCE,,GroupId: 1025800
-70524,WORD_NOUN,,KATAKANA,,,-,テレホンショッピング,,terehon shoppingu,zakupy przez telefon,ang: phone shopping,,,"GroupId: 1987260
-Translate: phone shopping"
+70524,WORD_NOUN,,KATAKANA,,,-,テレホンショッピング,,terehon shoppingu,zakupy przez telefon,ang: phone shopping,DICTIONARY2_SOURCE,,GroupId: 1987260
 70525,WORD_NOUN,,KATAKANA,,,-,スライディングシステム,,suraidingu shisutemu,"system poślizgu
 system przesuwny",ang: sliding system,DICTIONARY2_SOURCE,,GroupId: 2473710
 70526,WORD_NOUN,,KATAKANA,,,-,コンストラクションマネージメント,,konsutorakushon maneejimento,"kierownictwo budowy
@@ -273053,8 +273055,7 @@ odpoczynek",archaizm; honoryfikatywnie,DICTIONARY2_SOURCE,,GroupId: 2828362
 70569,WORD_NOUN,,KATAKANA,,,-,アカデミック・パッケージ,,akademikku pakkeeji,pakiet akademicki,informatyka; ang: academic package,DICTIONARY2_SOURCE,,GroupId: 2278680
 70570,WORD_NOUN,,KATAKANA,,,-,ウェディング,,wedingu,ślub,ang: wedding,DICTIONARY2_SOURCE,,GroupId: 1025800
 70571,WORD_NOUN,,HIRAGANA,,,複合媒体,ふくごうばいたい,,fukugou baitai,multimedia,,DICTIONARY2_SOURCE,,GroupId: 1501340
-70572,WORD_NOUN,,KATAKANA,,,-,テレホン・ショッピング,,terehon shoppingu,zakupy przez telefon,ang: phone shopping,,,"GroupId: 1987260
-Translate: phone shopping"
+70572,WORD_NOUN,,KATAKANA,,,-,テレホン・ショッピング,,terehon shoppingu,zakupy przez telefon,ang: phone shopping,DICTIONARY2_SOURCE,,GroupId: 1987260
 70573,WORD_NOUN,,KATAKANA,,,-,スライディング・システム,,suraidingu shisutemu,"system poślizgu
 system przesuwny",ang: sliding system,DICTIONARY2_SOURCE,,GroupId: 2473710
 70574,WORD_NOUN,,KATAKANA,,,-,コンストラクション・マネージメント,,konsutorakushon maneejimento,"kierownictwo budowy
@@ -277938,11 +277939,7 @@ agregacja nazwisk, adresów itp.
 łączenie powiązanych rekordów",,DICTIONARY2_SOURCE,,GroupId: 2580820
 72713,WORD_NOUN,,KATAKANA,,,-,レードーム,,reedoomu,"kopuła
 osłona w kształcie kopuły",ang: radome,DICTIONARY2_SOURCE,,GroupId: 2509200
-72714,WORD_NOUN,,HIRAGANA,,,泡吹虫,あわふきむし,,awafukimushi,pienik ślinianka,robak z rodziny Krasankowatych (Cercopidae),,,"GroupId: 2231400
-Translate: froghopper (any insect of family Cercopidea)
-MiscInfo: uk
-Translate: spittlebug
-MiscInfo: uk"
+72714,WORD_NOUN,,HIRAGANA,,,泡吹虫,あわふきむし,,awafukimushi,pienik ślinianka,pisanie zwykle z użyciem kana; robak z rodziny Krasankowatych (Cercopidae),DICTIONARY2_SOURCE,,GroupId: 2231400
 72715,WORD_NOUN,,HIRAGANA,,,藻草,もぐさ,,mogusa,"hydrofit
 roślina wodna
 wodorosty
@@ -278026,11 +278023,7 @@ określenie, pochodzące od słowa haja, czyli skromność, tradycyjnie oznacza 
 72745,WORD_NOUN,,HIRAGANA,,,名寄,なよせ,,nayose,"zestawianie rachunków prowadzonych przez tę samą osobę (przez instytucje finansowe)
 agregacja nazwisk, adresów itp.
 łączenie powiązanych rekordów",,DICTIONARY2_SOURCE,,GroupId: 2580820
-72746,WORD_NOUN,,KATAKANA,,,-,アワフキムシ,,awafukimushi,pienik ślinianka,robak z rodziny Krasankowatych (Cercopidae),,,"GroupId: 2231400
-Translate: froghopper (any insect of family Cercopidea)
-MiscInfo: uk
-Translate: spittlebug
-MiscInfo: uk"
+72746,WORD_NOUN,,KATAKANA,,,-,アワフキムシ,,awafukimushi,pienik ślinianka,pisanie zwykle z użyciem kana; robak z rodziny Krasankowatych (Cercopidae),DICTIONARY2_SOURCE,,GroupId: 2231400
 72747,WORD_NOUN,,HIRAGANA,,,蕁麻,いらくさ,,irakusa,Urtica thunbergiana,pisanie zwykle z użyciem kana; gatunek pokrzywy,DICTIONARY2_SOURCE,"DUPLICATE 72748
 DUPLICATE 72749",GroupId: 1306600
 72748,WORD_NOUN,,HIRAGANA,,,蕁麻,じんま,,jinma,Urtica thunbergiana,pisanie zwykle z użyciem kana; gatunek pokrzywy,DICTIONARY2_SOURCE,"DUPLICATE 72747
@@ -280087,7 +280080,7 @@ ewaporymetr",urządzenie do pomiaru szybkości parowania wody z powierzchni grun
 73559,WORD_NOUN,,KATAKANA_HIRAGANA,,,イノシン酸,イノシンさん,,inoshin san,kwas inozynowy,chemia,DICTIONARY2_SOURCE,,GroupId: 1021600
 73560,WORD_NOUN,,HIRAGANA,,,親展書,しんてんしょ,,shintensho,"poufny list
 poufny dokument",,DICTIONARY2_SOURCE,,GroupId: 1884110
-73561,WORD_NOUN,,HIRAGANA,,,親展書留郵便,しんてんかきとめゆうびん,,shinten kakitome yuubin,list polecony do odbiorcy osobiście,informatyka,DICTIONARY2_SOURCE,,GroupId: 2367070
+73561,WORD_NOUN,,HIRAGANA,,,親展書留郵便,しんてんかきとめゆうびん,,shinten kakitome yuubin,list polecony do odbiorcy osobiście,,DICTIONARY2_SOURCE,,GroupId: 2367070
 73562,WORD_VERB_RU,,HIRAGANA,,,高じる,こうじる,,koujiru,"rosnąć
 rosnąć intensywnie
 pogarszać
@@ -280940,8 +280933,7 @@ odpłacić się
 wyrównać stare rachunki",,DICTIONARY2_SOURCE,,GroupId: 2409980
 73922,WORD_NOUN,,KATAKANA,,,-,スチールサッシュ,,suchiiru sasshu,stalowa rama okienna,ang: steel sash,DICTIONARY2_SOURCE,,GroupId: 1070150
 73923,WORD_NOUN,,HIRAGANA,,,祝勝,しゅくしょう,,shukushou,świętowanie zwycięstwa,,DICTIONARY2_SOURCE,,GroupId: 1771010
-73924,WORD_NOUN,,KATAKANA,,,-,コネクションプロビジョニング,,konekushon purobijoningu,???,ang: connection provisioning,,,"GroupId: 2296280
-Translate: connection provisioning"
+73924,WORD_NOUN,,KATAKANA,,,-,コネクションプロビジョニング,,konekushon purobijoningu,dostarczenie połączenia,informatyka; ang: connection provisioning,DICTIONARY2_SOURCE,,GroupId: 2296280
 73925,WORD_NOUN,,KATAKANA,,,-,ベースジャンプ,,beesu janpu,BASE jumping,"skoki spadochronowe z wysokich miejsc, np. z budynków, mostów, urwisk",DICTIONARY2_SOURCE,,GroupId: 2172130
 73926,WORD_NOUN,,KATAKANA,,,-,データベースソフトウェア,,deetabeesu sofutowea,oprogramowanie bazodanowe,informatyka; ang: database software,DICTIONARY2_SOURCE,,GroupId: 2309870
 73927,WORD_NOUN,,KATAKANA,,,-,トレーニングウィザード,,toreeningu wizaado,???,ang: training wizard,DICTIONARY2_SOURCE,,GroupId: 1982420
@@ -281006,8 +280998,7 @@ przesłane słowa
 pretekst (archaizm)
 wymówka (archaizm)",,DICTIONARY2_SOURCE,DUPLICATE 69844,GroupId: 1593320
 73958,WORD_NOUN,,KATAKANA,,,-,スチール・サッシュ,,suchiiru sasshu,stalowa rama okienna,ang: steel sash,DICTIONARY2_SOURCE,,GroupId: 1070150
-73959,WORD_NOUN,,KATAKANA,,,-,コネクション・プロビジョニング,,konekushon purobijoningu,???,ang: connection provisioning,,,"GroupId: 2296280
-Translate: connection provisioning"
+73959,WORD_NOUN,,KATAKANA,,,-,コネクション・プロビジョニング,,konekushon purobijoningu,dostarczenie połączenia,informatyka; ang: connection provisioning,DICTIONARY2_SOURCE,,GroupId: 2296280
 73960,WORD_NOUN,,KATAKANA,,,-,ベースジャンピング,,beesu janpingu,BASE jumping,"skoki spadochronowe z wysokich miejsc, np. z budynków, mostów, urwisk",DICTIONARY2_SOURCE,,GroupId: 2172130
 73961,WORD_NOUN,,KATAKANA,,,-,ベース・ジャンプ,,beesu janpu,BASE jumping,"skoki spadochronowe z wysokich miejsc, np. z budynków, mostów, urwisk",DICTIONARY2_SOURCE,,GroupId: 2172130
 73962,WORD_NOUN,,KATAKANA,,,-,ベース・ジャンピング,,beesu janpingu,BASE jumping,"skoki spadochronowe z wysokich miejsc, np. z budynków, mostów, urwisk",DICTIONARY2_SOURCE,,GroupId: 2172130
@@ -284913,13 +284904,7 @@ legwan lądowy
 konolof","gatunek dużej jaszczurki z rodziny legwanowatych, Conolophus subcristatus",,,"GroupId: 2637800
 Translate: Galapagos land iguana (Conolophus subcristatus)
 MiscInfo: uk"
-75267,WORD_NOUN,,HIRAGANA,,,依蘭苔,えいらんたい,,eirantai,płucnica islandzka,"gatunek grzybów należący do rodziny tarczownicowatych, Cetraria islandica, mało znane słowo",,,"GroupId: 2217780
-Translate: Iceland moss (Cetraria islandica)
-MiscInfo: uk
-MiscInfo: obsc
-Translate: Iceland lichen
-MiscInfo: uk
-MiscInfo: obsc"
+75267,WORD_NOUN,,HIRAGANA,,,依蘭苔,えいらんたい,,eirantai,płucnica islandzka,"rzadko używane określenie; pisanie zwykle z użyciem kana; gatunek grzybów należący do rodziny tarczownicowatych, Cetraria islandica",DICTIONARY2_SOURCE,,GroupId: 2217780
 75268,WORD_NOUN,,HIRAGANA,,,指示詞,しじし,,shijishi,"zaimek wskazujący
 określnik wskazujący",lingwistyka,DICTIONARY2_SOURCE,,GroupId: 1309810
 75269,WORD_NOUN,,HIRAGANA,,,君子豹変,くんしひょうへん,,kunshi hyouhen,"mądry łatwo dopasowuje się do zmienionych warunków
@@ -285002,13 +284987,7 @@ legwan lądowy
 konolof","gatunek dużej jaszczurki z rodziny legwanowatych, Conolophus subcristatus",,,"GroupId: 2637800
 Translate: Galapagos land iguana (Conolophus subcristatus)
 MiscInfo: uk"
-75297,WORD_NOUN,,KATAKANA,,,-,エイランタイ,,eirantai,płucnica islandzka,"gatunek grzybów należący do rodziny tarczownicowatych, Cetraria islandica, mało znane słowo",,,"GroupId: 2217780
-Translate: Iceland moss (Cetraria islandica)
-MiscInfo: uk
-MiscInfo: obsc
-Translate: Iceland lichen
-MiscInfo: uk
-MiscInfo: obsc"
+75297,WORD_NOUN,,KATAKANA,,,-,エイランタイ,,eirantai,płucnica islandzka,"rzadko używane określenie; pisanie zwykle z użyciem kana; gatunek grzybów należący do rodziny tarczownicowatych, Cetraria islandica",DICTIONARY2_SOURCE,,GroupId: 2217780
 75298,WORD_NOUN,,HIRAGANA,,,原子雲,げんしうん,,genshiun,"atomowa chmura
 chmura atomowa",,DICTIONARY2_SOURCE,DUPLICATE 75278,GroupId: 1261580
 75299,WORD_NOUN,,KATAKANA,,,-,ショット・グラス,,shotto gurasu,kieliszek do shotów,ang: shot glass,DICTIONARY2_SOURCE,,GroupId: 2496120
@@ -286470,8 +286449,7 @@ WORD_ADJECTIVE_NO",,HIRAGANA,,,藩中,はんちゅう,,hanchuu,w obrębie (feuda
 Translate: form feed
 Translate: FF"
 75810,WORD_NOUN,,HIRAGANA,,,雑記,ざっき,,zakki,różne notatki,,DICTIONARY2_SOURCE,,GroupId: 1299320
-75811,WORD_NOUN,,KATAKANA,,,-,パッケージツアー,,pakkeeji tsuaa,wycieczka zorganizowana,ang: package tour,,,"GroupId: 1101720
-Translate: package tour"
+75811,WORD_NOUN,,KATAKANA,,,-,パッケージツアー,,pakkeeji tsuaa,wycieczka zorganizowana,ang: package tour,DICTIONARY2_SOURCE,,GroupId: 1101720
 75812,WORD_NOUN,,HIRAGANA,,,発疹,はっしん,,hasshin,wysypka,medycyna,DICTIONARY2_SOURCE,DUPLICATE 75834,GroupId: 1477600
 75813,WORD_NOUN,,HIRAGANA,,,雑記帳,ざっきちょう,,zakkichou,"notatnik
 zeszyt ćwiczeń",,DICTIONARY2_SOURCE,,GroupId: 1299330
@@ -286520,8 +286498,7 @@ bezkonkurencyjny",,DICTIONARY2_SOURCE,DUPLICATE 75795,GroupId: 2714850
 Translate: ascomycete
 Translate: sac fungus"
 75832,WORD_NOUN,,KATAKANA,,,-,コーク・ハイ,,kooku hai,Coke highball,napój alkoholowy,DICTIONARY2_SOURCE,,GroupId: 1048790
-75833,WORD_NOUN,,KATAKANA,,,-,パッケージ・ツアー,,pakkeeji tsuaa,wycieczka zorganizowana,ang: package tour,,,"GroupId: 1101720
-Translate: package tour"
+75833,WORD_NOUN,,KATAKANA,,,-,パッケージ・ツアー,,pakkeeji tsuaa,wycieczka zorganizowana,ang: package tour,DICTIONARY2_SOURCE,,GroupId: 1101720
 75834,WORD_NOUN,,HIRAGANA,,,発疹,ほっしん,,hosshin,wysypka,medycyna,DICTIONARY2_SOURCE,DUPLICATE 75812,GroupId: 1477600
 75835,WORD_NOUN,,HIRAGANA,,,子のう菌門,しのうきんもん,,shinou kinmon,"workowce
 woreczniaki
@@ -287576,11 +287553,13 @@ Translate: Pure Land teachings"
 niższej rangi wasal szoguna (okres Edo)",termin historyczny,DICTIONARY2_SOURCE,,GroupId: 1694460
 76271,WORD_NOUN,,HIRAGANA,,,士農工商,しのうこうしょう,,shi nou kou shou,"hierarchia samurajów, rolników, rzemieślników i kupców w społeczeństwie Edo",termin historyczny; słowo składające się z czterech znaków,DICTIONARY2_SOURCE,,GroupId: 1307490
 76272,WORD_NOUN,,HIRAGANA,,,地頭,じとう,,jitou,"władca dworu
-zarządca nieruchomości",,DICTIONARY2_SOURCE,DUPLICATE 76273,GroupId: 1421390
+zarządca nieruchomości",,DICTIONARY2_SOURCE,"DUPLICATE 76273
+DUPLICATE 328677",GroupId: 1421390
 76273,WORD_NOUN,,HIRAGANA,,,地頭,じあたま,,jiatama,"głowa bez peruki
 głowa z naturalnymi włosami
 inteligencja
-rozumienie",,DICTIONARY2_SOURCE,DUPLICATE 76272,GroupId: 2572920
+rozumienie",,DICTIONARY2_SOURCE,"DUPLICATE 76272
+DUPLICATE 328677",GroupId: 2572920
 76274,WORD_NOUN,,HIRAGANA,,,捕失,ほしつ,,hoshitsu,"błąd łapacza
 błąd chwytacza",,DICTIONARY2_SOURCE,,GroupId: 1908400
 76275,"WORD_NOUN
@@ -291922,9 +291901,7 @@ zostawienie czegoś
 zapomnienie o czymś",,DICTIONARY2_SOURCE,DUPLICATE 7073,GroupId: 1519230
 78068,WORD_NOUN,,KATAKANA,,,-,シークレットウィンドウ,,shiikuretto windou,"okno incognito
 zakładka incognito
-tryb incognito","np. w przeglądarce internetowej, ang: secret window",,,"GroupId: 2827205
-Translate: incognito window
-Translate: incognito tab"
+tryb incognito","informatyka; np. w przeglądarce internetowej, ang: secret window",DICTIONARY2_SOURCE,,GroupId: 2827205
 78069,WORD_NOUN,,KATAKANA,,,-,アクティブディレクトリ,,akutibu direkutori,Active Directory,"informatyka; usługa katalogowa dla systemów Windows, będąca implementacją protokołu LDAP",DICTIONARY2_SOURCE,,GroupId: 2279380
 78070,WORD_NOUN,,KATAKANA,,,-,プレッシャーグループ,,puresshaa guruupu,grupa nacisku,ang: pressure group,DICTIONARY2_SOURCE,,GroupId: 1116870
 78071,WORD_VERB_U,,HIRAGANA,,,臥す,がす,,gasu,"położyć się (do łóżka)
@@ -292017,9 +291994,7 @@ zostawienie czegoś
 zapomnienie o czymś",,DICTIONARY2_SOURCE,DUPLICATE 207193,GroupId: 1519230
 78107,WORD_NOUN,,KATAKANA,,,-,シークレット・ウィンドウ,,shiikuretto windou,"okno incognito
 zakładka incognito
-tryb incognito","np. w przeglądarce internetowej, ang: secret window",,,"GroupId: 2827205
-Translate: incognito window
-Translate: incognito tab"
+tryb incognito","informatyka; np. w przeglądarce internetowej, ang: secret window",DICTIONARY2_SOURCE,,GroupId: 2827205
 78108,WORD_NOUN,,KATAKANA,,,-,アクティブ・ディレクトリ,,akutibu direkutori,Active Directory,"informatyka; usługa katalogowa dla systemów Windows, będąca implementacją protokołu LDAP",DICTIONARY2_SOURCE,,GroupId: 2279380
 78109,WORD_NOUN,,KATAKANA,,,-,プレッシャー・グループ,,puresshaa guruupu,grupa nacisku,ang: pressure group,DICTIONARY2_SOURCE,,GroupId: 1116870
 78110,WORD_VERB_U,,HIRAGANA,,,臥す,こやす,,koyasu,"położyć się
@@ -293416,9 +293391,7 @@ pączek z rzadkiego ciasta (w przeciwieństwie do ciasta drożdżowego) (wyjaśn
 78738,WORD_NOUN,,KATAKANA,,,-,クリニカルパス,,kurinikaru pasu,"ścieżka kliniczna
 ???",medycyna; ang: clinical path,DICTIONARY2_SOURCE,,GroupId: 2735880
 78739,WORD_NOUN,,KATAKANA,,,-,レモンスカッシュ,,remon sukasshu,koncentrat cytrynowy,ang: lemon squash,DICTIONARY2_SOURCE,,GroupId: 1146040
-78740,WORD_NOUN,,KATAKANA,,,-,ロマ,,roma,Romowie,ang: Roma,,DUPLICATE 21119,"GroupId: 2448940
-Translate: Roma (people)
-Translate: Romani"
+78740,WORD_NOUN,,KATAKANA,,,-,ロマ,,roma,Romowie,"grupa etniczna, ang: Roma",DICTIONARY2_SOURCE,DUPLICATE 21119,GroupId: 2448940
 78741,WORD_NOUN,,HIRAGANA,,,先史,せんし,,senshi,prehistoria,,DICTIONARY2_SOURCE,,GroupId: 1953180
 78742,WORD_NOUN,,HIRAGANA,,,広聴,こうちょう,,kouchou,"konsultacje publiczne
 informacja publiczna",,DICTIONARY2_SOURCE,,GroupId: 2537990
@@ -295843,13 +295816,7 @@ zakłopotany uśmiech
 zawstydzający uśmiech",,DICTIONARY2_SOURCE,,GroupId: 2532160
 79691,WORD_NOUN,,HIRAGANA,,,隠遁生活,いんとんせいかつ,,inton seikatsu,"samotne życie
 życie z dala od świata
-prowadzenie odosobnionego życia",,,,"GroupId: 2041880
-Translate: a reclusive life
-MiscInfo: yoji
-Translate: living secluded from the world
-MiscInfo: yoji
-Translate: leading a sequestered life
-MiscInfo: yoji"
+prowadzenie odosobnionego życia",,DICTIONARY2_SOURCE,,GroupId: 2041880
 79692,WORD_NOUN,,HIRAGANA,,,隠遁術,いんとんじゅつ,,intonjutsu,sztuka ucieczki wojowników ninja,sztuki walki,DICTIONARY2_SOURCE,,GroupId: 2026300
 79693,WORD_NOUN,,HIRAGANA,,,応用科学大学,おうようかがくだいがく,,ouyou kagaku daigaku,uniwersytet nauk stosowanych,np. holenderskie Hogeschool i niemieckie Fachhochschule,DICTIONARY2_SOURCE,,GroupId: 2542650
 79694,WORD_NOUN,,HIRAGANA,,,必置規制,ひっちきせい,,hicchi kisei,"przepisy rządowe dotyczące struktury, personelu itp. organów lokalnych",np. policji,DICTIONARY2_SOURCE,,GroupId: 2764340
@@ -301036,8 +301003,7 @@ wydatki na jedzenie
 ceny żywności",,DICTIONARY2_SOURCE,,GroupId: 2274930
 81988,WORD_NOUN,,KATAKANA,,,-,サミズダート,,samizudaato,wydawnictwa podziemne,"wydawnictwa wydawane w krajach, w których obowiązywała cenzura; ros: samizdat",DICTIONARY2_SOURCE,,GroupId: 1057780
 81989,WORD_NOUN,,KATAKANA,,,-,ジェネレーションギャップ,,jenereeshon gyappu,"różnica pokoleń
-konflikt pokoleń",ang: generation gap,,,"GroupId: 1064370
-Translate: generation gap"
+konflikt pokoleń",ang: generation gap,DICTIONARY2_SOURCE,,GroupId: 1064370
 81990,WORD_NOUN,,KATAKANA,,,-,リカレントニューラルネットワーク,,rikarento nyuuraru nettowaaku,rekurencyjna sieć neuronowa,ang: recurrent neural network,DICTIONARY2_SOURCE,,GroupId: 1141120
 81991,WORD_NOUN,,KATAKANA,,,-,パーソナルエリアネットワーク,,paason arueria nettowaaku,Personal Area Network,"informatyka; rodzaj sieci komputerowej, która łączy ze sobą komputer, akcesoria i inne urządzenia ze sobą w celu osobistego użytku w małej prywatnej przestrzeni",DICTIONARY2_SOURCE,,GroupId: 2319570
 81992,WORD_NOUN,,KATAKANA,,,-,ソ,,so,"so (5-ta nuta w skali durowej)
@@ -301190,8 +301156,7 @@ chwastówka zwyczajna","pisanie zwykle z użyciem kana; gatunek małego, krótko
 chwastówka zwyczajna","pisanie zwykle z użyciem kana; gatunek małego, krótkoskrzydłego ptaka z rodziny chwastówkowatych, wcześniej zaliczany do pokrzewkowatych, Cisticola juncidis",DICTIONARY2_SOURCE,,GroupId: 1842210
 82043,WORD_NOUN,,KATAKANA,,,-,ライズボール,,raizubooru,riseball,sport; w softball'u,DICTIONARY2_SOURCE,,GroupId: 2797760
 82044,WORD_NOUN,,KATAKANA,,,-,ジェネレーション・ギャップ,,jenereeshon gyappu,"różnica pokoleń
-konflikt pokoleń",ang: generation gap,,,"GroupId: 1064370
-Translate: generation gap"
+konflikt pokoleń",ang: generation gap,DICTIONARY2_SOURCE,,GroupId: 1064370
 82045,WORD_NOUN,,KATAKANA,,,-,リカレント・ニューラル・ネットワーク,,rikarento nyuuraru nettowaaku,rekurencyjna sieć neuronowa,ang: recurrent neural network,DICTIONARY2_SOURCE,,GroupId: 1141120
 82046,WORD_NOUN,,KATAKANA,,,-,パーソナル・エリア・ネットワーク,,paason arueria nettowaaku,Personal Area Network,"informatyka; rodzaj sieci komputerowej, która łączy ze sobą komputer, akcesoria i inne urządzenia ze sobą w celu osobistego użytku w małej prywatnej przestrzeni",DICTIONARY2_SOURCE,,GroupId: 2319570
 82047,WORD_NOUN,,HIRAGANA,,,枹,ばち,,bachi,"piórko do gry (np. do shamisen, biwa i etc, szczególnie 撥)
@@ -302025,9 +301990,7 @@ poród, w wyniku którego rodzą się bliźnięta, trojaczki itp.",,DICTIONARY2_
 82413,WORD_NOUN,,HIRAGANA,,,疣,いぼ,,ibo,"brodawka
 kurzajka",pisanie zwykle z użyciem kana,DICTIONARY2_SOURCE,,GroupId: 1569520
 82414,WORD_NOUN,,HIRAGANA,,,疣贅,ゆうぜい,,yuuzei,"brodawka
-kurzajka",,,,"GroupId: 2455150
-Translate: wart
-Translate: verruca"
+kurzajka",,DICTIONARY2_SOURCE,,GroupId: 2455150
 82415,WORD_NOUN,,HIRAGANA,,,乳頭状粘膜,にゅうとうじょうねんまく,,nyuutoujou nenmaku,???,rzadko używane określenie,DICTIONARY2_SOURCE,,GroupId: 2724120
 82416,WORD_NOUN,,HIRAGANA,,,押紙,おうし,,oushi,"papier na którym naklejane są pytania i komentarze (archaizm)
 papierowy podkład
@@ -305466,8 +305429,7 @@ grzbiet (np. górski)",,DICTIONARY2_SOURCE,,GroupId: 2558030
 83899,WORD_NOUN,,KATAKANA,,,-,オートスクロール,,ooto sukurooru,automatyczny scroll (przewijanie),informatyka; ang: auto scroll,DICTIONARY2_SOURCE,,GroupId: 2288440
 83900,WORD_NOUN,,KATAKANA,,,-,エアカーテン,,ea kaaten,"kurtyna powietrzna
 zasłona powietrzna",ang: air curtain,DICTIONARY2_SOURCE,,GroupId: 1027130
-83901,WORD_NOUN,,KATAKANA,,,-,コールマネー,,kooru manee,pożyczka z banku zwrotna na żądanie,ang: call money,,,"GroupId: 1049590
-Translate: call money"
+83901,WORD_NOUN,,KATAKANA,,,-,コールマネー,,kooru manee,pożyczka z banku zwrotna na żądanie,ang: call money,DICTIONARY2_SOURCE,,GroupId: 1049590
 83902,WORD_NOUN,,KATAKANA,,,-,エスクローサービス,,esukuroo saabisu,"usługa depozytu
 usługa przechowania",ang: escrow service,DICTIONARY2_SOURCE,,GroupId: 2285960
 83903,WORD_NOUN,,KATAKANA,,,-,マクロデータ,,makuro deeta,dane makro,informatyka; ang: macro data,DICTIONARY2_SOURCE,,GroupId: 2331690
@@ -305608,8 +305570,7 @@ nietrzymanie moczu",medycyna,DICTIONARY2_SOURCE,,GroupId: 2682280
 83956,WORD_NOUN,,KATAKANA,,,-,オート・スクロール,,ooto sukurooru,automatyczny scroll (przewijanie),informatyka; ang: auto scroll,DICTIONARY2_SOURCE,,GroupId: 2288440
 83957,WORD_NOUN,,KATAKANA,,,-,エア・カーテン,,ea kaaten,"kurtyna powietrzna
 zasłona powietrzna",ang: air curtain,DICTIONARY2_SOURCE,,GroupId: 1027130
-83958,WORD_NOUN,,KATAKANA,,,-,コール・マネー,,kooru manee,pożyczka z banku zwrotna na żądanie,ang: call money,,,"GroupId: 1049590
-Translate: call money"
+83958,WORD_NOUN,,KATAKANA,,,-,コール・マネー,,kooru manee,pożyczka z banku zwrotna na żądanie,ang: call money,DICTIONARY2_SOURCE,,GroupId: 1049590
 83959,WORD_NOUN,,KATAKANA,,,-,エスクロー・サービス,,esukuroo saabisu,"usługa depozytu
 usługa przechowania",ang: escrow service,DICTIONARY2_SOURCE,,GroupId: 2285960
 83960,WORD_NOUN,,KATAKANA,,,-,マクロ・データ,,makuro deeta,dane makro,informatyka; ang: macro data,DICTIONARY2_SOURCE,,GroupId: 2331690
@@ -310980,10 +310941,11 @@ uwodzicielski
 piękny (archaizm; pierwotne znaczenie)
 pełen wdzięku (archaizm; pierwotne znaczenie)
 pełen gracji (archaizm; pierwotne znaczenie)",,DICTIONARY2_SOURCE,,GroupId: 1984850
-86259,WORD_NOUN,,HIRAGANA,,,お祭り,おまつり,,omatsuri,"festiwal
-uroczystość
-karnawał
-matsuri",uprzejmie,DICTIONARY2_SOURCE,,GroupId: 1604135
+86259,WORD_NOUN,,HIRAGANA,,,お祭り,おまつり,,omatsuri,"festiwal (uprzejmie)
+uroczystość (uprzejmie)
+karnawał (uprzejmie)
+matsuri (uprzejmie)
+splątanie dwóch żyłek wędkarskich (wędkarstwo)",,DICTIONARY2_SOURCE,,GroupId: 1604135
 86260,WORD_NOUN,,HIRAGANA,,,画意,がい,,gai,"znaczenie rysunku
 sens rysunku",,DICTIONARY2_SOURCE,,GroupId: 1197070
 86261,WORD_NOUN,,KATAKANA,,,-,ポークカツ,,pooku katsu,"kotlet wieprzowy
@@ -311004,8 +310966,7 @@ hamulec bezpieczeństwa
 hamulec obsługiwany ręcznie",ang: hand brake,DICTIONARY2_SOURCE,,GroupId: 2469490
 86269,WORD_NOUN,,KATAKANA,,,-,ブルーブック,,buruu bukku,???,ang: blue book,DICTIONARY2_SOURCE,,GroupId: 1114430
 86270,WORD_NOUN,,KATAKANA,,,-,ミドルレンジモデル,,midoru renji moderu,"model z środkowego przedziału
-model ze średniej półki cenowej",ang: middle range model,,,"GroupId: 2333020
-Translate: middle range model"
+model ze średniej półki cenowej",informatyka; ang: middle range model,DICTIONARY2_SOURCE,,GroupId: 2333020
 86271,WORD_NOUN,,KATAKANA,,,-,マスタブートレコード,,masuta buuto rekoodo,główny rekord rozruchowy,"informatyka; ang: master boot record, MBR",DICTIONARY2_SOURCE,,GroupId: 2331990
 86272,WORD_NOUN,,HIRAGANA,,,被虐,ひぎゃく,,higyaku,cierpienie,jako rezultat maltretowania,DICTIONARY2_SOURCE,,GroupId: 2537550
 86273,WORD_NOUN,,HIRAGANA,,,傾れ,なだれ,,nadare,"zbocze
@@ -311151,8 +311112,7 @@ hamulec bezpieczeństwa
 hamulec obsługiwany ręcznie",ang: hand brake,DICTIONARY2_SOURCE,,GroupId: 2469490
 86334,WORD_NOUN,,KATAKANA,,,-,ブルー・ブック,,buruu bukku,???,ang: blue book,DICTIONARY2_SOURCE,,GroupId: 1114430
 86335,WORD_NOUN,,KATAKANA,,,-,ミドル・レンジ・モデル,,midoru renji moderu,"model z środkowego przedziału
-model ze średniej półki cenowej",ang: middle range model,,,"GroupId: 2333020
-Translate: middle range model"
+model ze średniej półki cenowej",informatyka; ang: middle range model,DICTIONARY2_SOURCE,,GroupId: 2333020
 86336,WORD_NOUN,,KATAKANA,,,-,マスタ・ブート・レコード,,masuta buuto rekoodo,główny rekord rozruchowy,"informatyka; ang: master boot record, MBR",DICTIONARY2_SOURCE,,GroupId: 2331990
 86337,WORD_NOUN,,KATAKANA,,,-,カレント・イングリッシュ,,karento ingurisshu,"obecny język angielski
 współczesny język angielski",ang: current English,DICTIONARY2_SOURCE,,GroupId: 1039240
@@ -314626,9 +314586,7 @@ piękne słowa",,DICTIONARY2_SOURCE,,GroupId: 1725100
 WORD_ADJECTIVE_NO",,HIRAGANA,,,赤茶,あかちゃ,,akacha,rudobrązowy,,DICTIONARY2_SOURCE,,GroupId: 2429330
 87797,WORD_NOUN,,KATAKANA,,,-,インターネットポリス,,intaanetto porisu,policja internetowa,ang: Internet police,DICTIONARY2_SOURCE,,GroupId: 2796810
 87798,WORD_NOUN,,KATAKANA,,,-,インテリジェントマルチプレクサ,,interijento maruchipurekusa,"inteligentny mux
-inteligentny multiplekser","ang: intelligent mux, intelligent multiplexer",,,"GroupId: 2283760
-Translate: intelligent mux
-Translate: intelligent multiplexer"
+inteligentny multiplekser","informatyka; ang: intelligent mux, intelligent multiplexer",DICTIONARY2_SOURCE,,GroupId: 2283760
 87799,WORD_NOUN,,KATAKANA,,,-,エンディングノート,,endingu nooto,broszura stanowiąca nieformalny testament życia,"zawierająca życzenia dotyczące hospitalizacji lub pogrzebu, a także ewentualnie historię życia, wiadomości dla bliskich itp.; ang: ending note",DICTIONARY2_SOURCE,,GroupId: 2607470
 87800,WORD_NOUN,,KATAKANA,,,-,オーケストラボックス,,ookesutora bokkusu,"miejsce np. w teatrze, gdzie znajduje się orkiestra",ang: orchestra box,DICTIONARY2_SOURCE,,GroupId: 1031620
 87801,WORD_NOUN,,KATAKANA,,,-,インナーキャビネット,,innaa kyabinetto,gremium wewnętrzne,ang: inner cabinet,DICTIONARY2_SOURCE,,GroupId: 2183150
@@ -314734,9 +314692,7 @@ WORD_ADJECTIVE_NO",,KATAKANA,,,-,ノー・フロスト,,noo furosuto,samo rozmra
 życie po przejściu na emeryturę",ang: second life,DICTIONARY2_SOURCE,DUPLICATE 287849,GroupId: 2159010
 87852,WORD_NOUN,,KATAKANA,,,-,インターネット・ポリス,,intaanetto porisu,policja internetowa,ang: Internet police,DICTIONARY2_SOURCE,,GroupId: 2796810
 87853,WORD_NOUN,,KATAKANA,,,-,インテリジェント・マルチプレクサ,,interijento maruchipurekusa,"inteligentny mux
-inteligentny multiplekser","ang: intelligent mux, intelligent multiplexer",,,"GroupId: 2283760
-Translate: intelligent mux
-Translate: intelligent multiplexer"
+inteligentny multiplekser","informatyka; ang: intelligent mux, intelligent multiplexer",DICTIONARY2_SOURCE,,GroupId: 2283760
 87854,WORD_NOUN,,KATAKANA,,,-,エンディング・ノート,,endingu nooto,broszura stanowiąca nieformalny testament życia,"zawierająca życzenia dotyczące hospitalizacji lub pogrzebu, a także ewentualnie historię życia, wiadomości dla bliskich itp.; ang: ending note",DICTIONARY2_SOURCE,,GroupId: 2607470
 87855,WORD_NOUN,,KATAKANA,,,-,オーケストラ・ボックス,,ookesutora bokkusu,"miejsce np. w teatrze, gdzie znajduje się orkiestra",ang: orchestra box,DICTIONARY2_SOURCE,,GroupId: 1031620
 87856,WORD_NOUN,,KATAKANA,,,-,インナー・キャビネット,,innaa kyabinetto,gremium wewnętrzne,ang: inner cabinet,DICTIONARY2_SOURCE,,GroupId: 2183150
@@ -315043,9 +314999,7 @@ MiscInfo: uk
 Translate: please come (to our shop)
 MiscInfo: uk"
 88002,WORD_NOUN,,HIRAGANA,,,文学界,ぶんがくかい,,bungakukai,"świat literacki
-krąg literacki",,,,"GroupId: 1723250
-Translate: the literary world
-Translate: literary circles"
+krąg literacki",,DICTIONARY2_SOURCE,,GroupId: 1723250
 88003,"WORD_NOUN
 WORD_ADJECTIVE_NO",,HIRAGANA,,,早耳,はやみみ,,hayamimi,"mający bardzo dobry słuch
 bystrouchy",,DICTIONARY2_SOURCE,,GroupId: 1400250
@@ -318914,8 +318868,7 @@ narrator",skrót; potocznie,DICTIONARY2_SOURCE,,GroupId: 2154510
 89776,WORD_NOUN,,KATAKANA,,,-,マフ,,mafu,mufka,ang: muff,DICTIONARY2_SOURCE,,GroupId: 1129180
 89777,WORD_NOUN,,KATAKANA,,,-,ルームミラー,,ruumu miraa,"lusterko w środku samochodu
 lusterko wsteczne
-lusterko wewnętrzne",ang: room mirror,,,"GroupId: 2062210
-Translate: rear-view mirror"
+lusterko wewnętrzne",ang: room mirror,DICTIONARY2_SOURCE,,GroupId: 2062210
 89778,WORD_VERB_RU,,HIRAGANA,,,し始める,しはじめる,,shi hajimeru,"zacząć
 zaczynać
 rozpocząć
@@ -319191,8 +319144,7 @@ stomatodynia","medycyna; zaburzenie czynnościowe, które charakteryzuje się pi
 89901,WORD_NOUN,,KATAKANA,,,-,デュアル・ホーミング,,dyuaru hoomingu,???,informatyka; ang: dual homing,DICTIONARY2_SOURCE,,GroupId: 2313210
 89902,WORD_NOUN,,KATAKANA,,,-,ルーム・ミラー,,ruumu miraa,"lusterko w środku samochodu
 lusterko wsteczne
-lusterko wewnętrzne",ang: room mirror,,,"GroupId: 2062210
-Translate: rear-view mirror"
+lusterko wewnętrzne",ang: room mirror,DICTIONARY2_SOURCE,,GroupId: 2062210
 89903,WORD_VERB_RU,,HIRAGANA,,,為始める,しはじめる,,shi hajimeru,"zacząć
 zaczynać
 rozpocząć
@@ -321058,9 +321010,8 @@ klasyfikacja taksonomiczna",biologia,DICTIONARY2_SOURCE,,GroupId: 2603340
 90761,WORD_NOUN,,KATAKANA,,,-,チェーンプリンタ,,cheen purinta,drukarka łańcuchowa,ang: chain printer,DICTIONARY2_SOURCE,,GroupId: 2308100
 90762,WORD_NOUN,,KATAKANA,,,-,ライトノベル,,raito noberu,"lekka powieść
 fikcja młodzieżowa
-literatura młodzieżowa",ang: light novel,,,"GroupId: 2244180
-Translate: light novel
-Translate: young-adult illustrated fiction"
+literatura młodzieżowa
+powieść dla młodzieży, zazwyczaj ilustrowana w stylu mangowym (wyjaśnienie)",ang: light novel; słowo pochodzenia angielskiego,DICTIONARY2_SOURCE,,GroupId: 2244180
 90763,"WORD_ADJECTIVE_NA
 WORD_NOUN",,HIRAGANA,,,力任せ,ちからまかせ,,chikara makase,"z całej swojej siły
 z całej swojej mocy",zwykle przysłówkowo jako 〜に,DICTIONARY2_SOURCE,,GroupId: 1555180
@@ -321161,9 +321112,8 @@ dżokej z największą liczbą wygranych wyścigów w sezonie",wyścigi konne; a
 90807,WORD_NOUN,,KATAKANA,,,-,チェーン・プリンタ,,cheen purinta,drukarka łańcuchowa,ang: chain printer,DICTIONARY2_SOURCE,,GroupId: 2308100
 90808,WORD_NOUN,,KATAKANA,,,-,ライト・ノベル,,raito noberu,"lekka powieść
 fikcja młodzieżowa
-literatura młodzieżowa",ang: light novel,,,"GroupId: 2244180
-Translate: light novel
-Translate: young-adult illustrated fiction"
+literatura młodzieżowa
+powieść dla młodzieży, zazwyczaj ilustrowana w stylu mangowym (wyjaśnienie)",ang: light novel; słowo pochodzenia angielskiego,DICTIONARY2_SOURCE,,GroupId: 2244180
 90809,"WORD_ADJECTIVE_NA
 WORD_NOUN",,HIRAGANA,,,力まかせ,ちからまかせ,,chikara makase,"z całej swojej siły
 z całej swojej mocy",zwykle przysłówkowo jako 〜に,DICTIONARY2_SOURCE,,GroupId: 1555180
@@ -323327,8 +323277,7 @@ chłodnica (samochód)",,DICTIONARY2_SOURCE,,GroupId: 1556880
 91832,WORD_NOUN,,KATAKANA,,,-,マルチキャストバックボーン,,maruchikyasuto bakkuboon,"MBone
 magistrala multiemisyjna","informatyka; rozsyłanie po całym świecie cyfrowych multimediów, które są nadawane na żywo za pośrednictwem Internetu, ang: multicast backbone",DICTIONARY2_SOURCE,,GroupId: 2332190
 91833,WORD_NOUN,,KATAKANA,,,-,ミュージカルコメディー,,myuujikaru komedii,komedia muzyczna,ang: musical comedy,DICTIONARY2_SOURCE,,GroupId: 1131640
-91834,WORD_NOUN,,KATAKANA,,,-,プライスリーダーシップ,,puraisu riidaashippu,przywództwo cenowe,ang: price leadership,,,"GroupId: 1115370
-Translate: price leadership"
+91834,WORD_NOUN,,KATAKANA,,,-,プライスリーダーシップ,,puraisu riidaashippu,przywództwo cenowe,ang: price leadership,DICTIONARY2_SOURCE,,GroupId: 1115370
 91835,WORD_NOUN,,HIRAGANA,,,定跡,じょうせき,,jouseki,standardowy ruch,shogi,DICTIONARY2_SOURCE,,GroupId: 1777310
 91836,WORD_NOUN,,HIRAGANA,,,粗利,あらり,,arari,"zysk brutto
 marża brutto",skrót,DICTIONARY2_SOURCE,,GroupId: 1397130
@@ -323436,8 +323385,7 @@ Translate: bench press"
 91884,WORD_NOUN,,KATAKANA,,,-,マルチキャスト・バックボーン,,maruchikyasuto bakkuboon,"MBone
 magistrala multiemisyjna","informatyka; rozsyłanie po całym świecie cyfrowych multimediów, które są nadawane na żywo za pośrednictwem Internetu, ang: multicast backbone",DICTIONARY2_SOURCE,,GroupId: 2332190
 91885,WORD_NOUN,,KATAKANA,,,-,ミュージカル・コメディー,,myuujikaru komedii,komedia muzyczna,ang: musical comedy,DICTIONARY2_SOURCE,,GroupId: 1131640
-91886,WORD_NOUN,,KATAKANA,,,-,プライス・リーダーシップ,,puraisu riidaashippu,przywództwo cenowe,ang: price leadership,,,"GroupId: 1115370
-Translate: price leadership"
+91886,WORD_NOUN,,KATAKANA,,,-,プライス・リーダーシップ,,puraisu riidaashippu,przywództwo cenowe,ang: price leadership,DICTIONARY2_SOURCE,,GroupId: 1115370
 91887,WORD_NOUN,,HIRAGANA,,,荒利,あらり,,arari,"zysk brutto
 marża brutto",skrót,DICTIONARY2_SOURCE,,GroupId: 1397130
 91888,WORD_NOUN,,KATAKANA,,,-,チーズフォンデュー,,chiizu fondyuu,serowe fondue,"jedzenie, gotowanie; ang: cheese fondue",DICTIONARY2_SOURCE,,GroupId: 2501630
@@ -324090,8 +324038,7 @@ szmata (poniżająco; wulgarnie; szczególnie メス豚)",,DICTIONARY2_SOURCE,DU
 92195,WORD_NOUN,,KATAKANA,,,-,コロケーションサービス,,korokeeshon saabisu,usługa kolokacji,informatyka; ang: colocation service,DICTIONARY2_SOURCE,,GroupId: 2297070
 92196,WORD_NOUN,,KATAKANA,,,-,セルバッファ,,seru baffa,bufor komórkowy,informatyka; ang: cell buffer,DICTIONARY2_SOURCE,,GroupId: 2305460
 92197,WORD_NOUN,,KATAKANA,,,-,ナイルティラピア,,nairu tirapia,tilapia nilowa,"gatunek słodkowodnej ryby z rodziny pielęgnicowatych, Oreochromis niloticus ang: nile tilapia",DICTIONARY2_SOURCE,,GroupId: 2668290
-92198,WORD_NOUN,,KATAKANA,,,-,ハイファッション,,hai fasshon,wykwintne krawiectwo,ang: high fashion,,,"GroupId: 1095410
-Translate: high fashion"
+92198,WORD_NOUN,,KATAKANA,,,-,ハイファッション,,hai fasshon,wykwintne krawiectwo,ang: high fashion,DICTIONARY2_SOURCE,,GroupId: 1095410
 92199,WORD_NOUN,,KATAKANA,,,-,ユニットバス,,yunitto basu,"wanna modułowa
 prefabrykowana wanna",ang: unit bath,DICTIONARY2_SOURCE,,GroupId: 2619340
 92200,WORD_NOUN,,KATAKANA,,,ビッグ３,ビッグスリー,,biggu surii,Wielka Trójka,"np. producentów samochodów, sieci telewizyjnych i etc, ang: Big Three",DICTIONARY2_SOURCE,DUPLICATE 92260,GroupId: 2654560
@@ -324218,8 +324165,7 @@ głos z ciężkim akcentem",,DICTIONARY2_SOURCE,,GroupId: 1649540
 92255,WORD_NOUN,,KATAKANA,,,-,コロケーション・サービス,,korokeeshon saabisu,usługa kolokacji,informatyka; ang: colocation service,DICTIONARY2_SOURCE,,GroupId: 2297070
 92256,WORD_NOUN,,KATAKANA,,,-,セル・バッファ,,seru baffa,bufor komórkowy,informatyka; ang: cell buffer,DICTIONARY2_SOURCE,,GroupId: 2305460
 92257,WORD_NOUN,,KATAKANA,,,-,ナイル・ティラピア,,nairu tirapia,tilapia nilowa,"gatunek słodkowodnej ryby z rodziny pielęgnicowatych, Oreochromis niloticus ang: nile tilapia",DICTIONARY2_SOURCE,,GroupId: 2668290
-92258,WORD_NOUN,,KATAKANA,,,-,ハイ・ファッション,,hai fasshon,wykwintne krawiectwo,ang: high fashion,,,"GroupId: 1095410
-Translate: high fashion"
+92258,WORD_NOUN,,KATAKANA,,,-,ハイ・ファッション,,hai fasshon,wykwintne krawiectwo,ang: high fashion,DICTIONARY2_SOURCE,,GroupId: 1095410
 92259,WORD_NOUN,,KATAKANA,,,-,ユニット・バス,,yunitto basu,"wanna modułowa
 prefabrykowana wanna",ang: unit bath,DICTIONARY2_SOURCE,,GroupId: 2619340
 92260,WORD_NOUN,,KATAKANA,,,ビッグ３,ビッグ・スリー,,biggu surii,Wielka Trójka,"np. producentów samochodów, sieci telewizyjnych i etc, ang: Big Three",DICTIONARY2_SOURCE,DUPLICATE 92200,GroupId: 2654560
@@ -330994,8 +330940,7 @@ dziewczyna ze zdjęcia",ang: image girl,DICTIONARY2_SOURCE,,GroupId: 2726600
 94447,WORD_NOUN,,KATAKANA,,,-,シフトレジスタ,,shifuto rejisuta,rejestr przesuwny,informatyka; ang: shift register,DICTIONARY2_SOURCE,,GroupId: 2301330
 94448,WORD_NOUN,,KATAKANA,,,-,メリヤスシャツ,,meriyasu shatsu,podkoszulek,ang: shirt; hisz: medias; por: meias,DICTIONARY2_SOURCE,,GroupId: 1629230
 94449,WORD_NOUN,,KATAKANA,,,-,プレーセラピー,,puree serapii,terapia zabawą,ang: play therapy,DICTIONARY2_SOURCE,,GroupId: 2492960
-94450,WORD_NOUN,,KATAKANA,,,-,パブリックアクセプタンス,,paburikku akuseputansu,publiczna akceptacja,ang: public acceptance,,,"GroupId: 1102290
-Translate: public acceptance"
+94450,WORD_NOUN,,KATAKANA,,,-,パブリックアクセプタンス,,paburikku akuseputansu,publiczna akceptacja,ang: public acceptance,DICTIONARY2_SOURCE,,GroupId: 1102290
 94451,WORD_NOUN,,KATAKANA,,,-,ピローマネー,,piroo manee,"pieniądze pod poduszką
 napiwek pozostawiony pod poduszką dla pokojówki",ang: pillow money,DICTIONARY2_SOURCE,,GroupId: 2557270
 94452,WORD_NOUN,,KATAKANA,,,-,スクリプトヘッダー,,sukuriputo heddaa,nagłówek skryptu,ang: script header,DICTIONARY2_SOURCE,,GroupId: 2078500
@@ -331095,8 +331040,7 @@ dziewczyna ze zdjęcia",ang: image girl,DICTIONARY2_SOURCE,,GroupId: 2726600
 94495,WORD_NOUN,,KATAKANA,,,-,シフト・レジスター,,shifuto rejisutaa,rejestr przesuwny,informatyka; ang: shift register,DICTIONARY2_SOURCE,,GroupId: 2301330
 94496,WORD_NOUN,,KATAKANA,,,-,メリヤス・シャツ,,meriyasu shatsu,podkoszulek,ang: shirt; hisz: medias; por: meias,DICTIONARY2_SOURCE,,GroupId: 1629230
 94497,WORD_NOUN,,KATAKANA,,,-,プレー・セラピー,,puree serapii,terapia zabawą,ang: play therapy,DICTIONARY2_SOURCE,,GroupId: 2492960
-94498,WORD_NOUN,,KATAKANA,,,-,パブリック・アクセプタンス,,paburikku akuseputansu,publiczna akceptacja,ang: public acceptance,,,"GroupId: 1102290
-Translate: public acceptance"
+94498,WORD_NOUN,,KATAKANA,,,-,パブリック・アクセプタンス,,paburikku akuseputansu,publiczna akceptacja,ang: public acceptance,DICTIONARY2_SOURCE,,GroupId: 1102290
 94499,WORD_NOUN,,KATAKANA,,,-,ピロー・マネー,,piroo manee,"pieniądze pod poduszką
 napiwek pozostawiony pod poduszką dla pokojówki",ang: pillow money,DICTIONARY2_SOURCE,,GroupId: 2557270
 94500,WORD_NOUN,,KATAKANA,,,-,スクリプトヘッダ,,sukuriputo hedda,nagłówek skryptu,ang: script header,DICTIONARY2_SOURCE,,GroupId: 2078500
@@ -331573,8 +331517,7 @@ publiczny timeline",informatyka; ang: public timeline,DICTIONARY2_SOURCE,,GroupI
 94695,WORD_NOUN,,KATAKANA,,,-,フルボッコ,,furu bokko,"całkowite pobić kogoś
 być całkowicie powalonym
 zostać całkowicie powalonym",slang,DICTIONARY2_SOURCE,,GroupId: 2751640
-94696,WORD_NOUN,,KATAKANA,,,-,マネージドフロート,,maneejido furooto,sterowany kurs płynny,"ekonomia, ang: managed float",,,"GroupId: 2489150
-Translate: managed float"
+94696,WORD_NOUN,,KATAKANA,,,-,マネージドフロート,,maneejido furooto,sterowany kurs płynny,"ekonomia, ang: managed float",DICTIONARY2_SOURCE,,GroupId: 2489150
 94697,WORD_NOUN,,KATAKANA,,,-,フォッサマグナ,,fossa maguna,fossa magna,słowo pochodzenia łacińskiego,DICTIONARY2_SOURCE,,GroupId: 1110540
 94698,WORD_NOUN,,HIRAGANA,,,七十二候,しちじゅうにこう,,shichi juu ni kou,72 mikro pory roku roku opierających się na 24 sezonach słonecznych podzielonych przez 3,,DICTIONARY2_SOURCE,,GroupId: 2203660
 94699,WORD_NOUN,,HIRAGANA,,,活け造り,いけづくり,,ike dukuri,"sashimi przygotowane z żywej ryby, ułożone w jej oryginalnym kształcie
@@ -331649,8 +331592,7 @@ publiczny timeline",informatyka; ang: public timeline,DICTIONARY2_SOURCE,,GroupI
 sprawność
 zręczność
 umiejętność",,DICTIONARY2_SOURCE,,GroupId: 1860360
-94739,WORD_NOUN,,KATAKANA,,,-,マネージド・フロート,,maneejido furooto,sterowany kurs płynny,"ekonomia, ang: managed float",,,"GroupId: 2489150
-Translate: managed float"
+94739,WORD_NOUN,,KATAKANA,,,-,マネージド・フロート,,maneejido furooto,sterowany kurs płynny,"ekonomia, ang: managed float",DICTIONARY2_SOURCE,,GroupId: 2489150
 94740,WORD_NOUN,,KATAKANA,,,-,フォッサ・マグナ,,fossa maguna,fossa magna,słowo pochodzenia łacińskiego,DICTIONARY2_SOURCE,,GroupId: 1110540
 94741,WORD_NOUN,,HIRAGANA,,,活け作り,いけづくり,,ike dukuri,"sashimi przygotowane z żywej ryby, ułożone w jej oryginalnym kształcie
 świeże sashimi",,DICTIONARY2_SOURCE,,GroupId: 1829920
@@ -332604,8 +332546,7 @@ nieodwołalność",w chińskiej poezji,DICTIONARY2_SOURCE,,GroupId: 2612770
 95185,WORD_NOUN,,HIRAGANA,,,飛行家,ひこうか,,hikouka,"lotnik
 pilot",,DICTIONARY2_SOURCE,,GroupId: 1485460
 95186,WORD_NOUN,,KATAKANA,,,-,アーバンビレッジ,,aaban birejji,miejska wieś,ang: urban village,DICTIONARY2_SOURCE,,GroupId: 2430800
-95187,WORD_NOUN,,KATAKANA,,,-,ライターケース,,raitaa keesu,etui na zapalniczkę,ang: (cigarette) lighter case,,,"GroupId: 2522770
-Translate: (cigarette) lighter case"
+95187,WORD_NOUN,,KATAKANA,,,-,ライターケース,,raitaa keesu,etui na zapalniczkę,ang: lighter case,DICTIONARY2_SOURCE,,GroupId: 2522770
 95188,WORD_NOUN,,KATAKANA,,,-,シリアルトラックボール,,shiriaru torakkubooru,serial trackball,informatyka,DICTIONARY2_SOURCE,,GroupId: 2301580
 95189,WORD_NOUN,,KATAKANA,,,-,ソウルジャズ,,souru jazu,jazz soulowy,ang: soul jazz,DICTIONARY2_SOURCE,,GroupId: 2497130
 95190,WORD_NOUN,,KATAKANA,,,-,ファイルモデル,,fairu moderu,model plikowy,informatyka; ang: file model,DICTIONARY2_SOURCE,,GroupId: 2323510
@@ -332739,8 +332680,7 @@ wiele ciekawych opowiadań
 książka zawierająca wiele ciekawych historii
 książka zawierająca wiele ciekawych opowiadań",,DICTIONARY2_SOURCE,,GroupId: 2186560
 95241,WORD_NOUN,,KATAKANA,,,-,アーバン・ビレッジ,,aaban birejji,miejska wieś,ang: urban village,DICTIONARY2_SOURCE,,GroupId: 2430800
-95242,WORD_NOUN,,KATAKANA,,,-,ライター・ケース,,raitaa keesu,etui na zapalniczkę,ang: (cigarette) lighter case,,,"GroupId: 2522770
-Translate: (cigarette) lighter case"
+95242,WORD_NOUN,,KATAKANA,,,-,ライター・ケース,,raitaa keesu,etui na zapalniczkę,ang: lighter case,DICTIONARY2_SOURCE,,GroupId: 2522770
 95243,WORD_NOUN,,KATAKANA,,,-,シリアル・トラックボール,,shiriaru torakkubooru,serial trackball,informatyka,DICTIONARY2_SOURCE,,GroupId: 2301580
 95244,WORD_NOUN,,KATAKANA,,,-,ソウル・ジャズ,,souru jazu,jazz soulowy,ang: soul jazz,DICTIONARY2_SOURCE,,GroupId: 2497130
 95245,WORD_NOUN,,KATAKANA,,,-,ファイル・モデル,,fairu moderu,model plikowy,informatyka; ang: file model,DICTIONARY2_SOURCE,,GroupId: 2323510
@@ -335589,8 +335529,7 @@ zawsze naprzód",ang: ever onward,DICTIONARY2_SOURCE,,GroupId: 1029460
 96465,WORD_NOUN,,KATAKANA,,,-,パラダイムシフト,,paradaimu shifuto,"zmiana paradygmatu
 zmiana poglądów",ang: paradigm shift,DICTIONARY2_SOURCE,,GroupId: 1102520
 96466,WORD_NOUN,,KATAKANA,,,-,ダメージジーンズ,,dameeji jiinzu,"pocięte jeansy
-rozdarte jeansy",ang: damage jeans,,,"GroupId: 2113870
-Translate: pre-ripped jeans"
+rozdarte jeansy",ang: damage jeans,DICTIONARY2_SOURCE,,GroupId: 2113870
 96467,WORD_NOUN,,KATAKANA,,,-,ストップビット,,sutoppu bitto,bit stopu,informatyka; ang: stop bit,DICTIONARY2_SOURCE,,GroupId: 1071120
 96468,WORD_NOUN,,KATAKANA,,,-,ファストセレクト,,fasuto serekuto,szybki wybór,informatyka; ang: fast select,DICTIONARY2_SOURCE,,GroupId: 2324090
 96469,WORD_NOUN,,KATAKANA,,,-,メディカルチェック,,medikaru chekku,badanie lekarskie,ang: medical checkup; ang: medical check,DICTIONARY2_SOURCE,,GroupId: 2448450
@@ -335693,8 +335632,7 @@ zawsze naprzód",ang: ever onward,DICTIONARY2_SOURCE,,GroupId: 1029460
 96510,WORD_NOUN,,KATAKANA,,,-,パラダイム・シフト,,paradaimu shifuto,"zmiana paradygmatu
 zmiana poglądów",ang: paradigm shift,DICTIONARY2_SOURCE,,GroupId: 1102520
 96511,WORD_NOUN,,KATAKANA,,,-,ダメージ・ジーンズ,,dameeji jiinzu,"pocięte jeansy
-rozdarte jeansy",ang: damage jeans,,,"GroupId: 2113870
-Translate: pre-ripped jeans"
+rozdarte jeansy",ang: damage jeans,DICTIONARY2_SOURCE,,GroupId: 2113870
 96512,WORD_NOUN,,KATAKANA,,,-,ストップ・ビット,,sutoppu bitto,bit stopu,informatyka; ang: stop bit,DICTIONARY2_SOURCE,,GroupId: 1071120
 96513,WORD_NOUN,,KATAKANA,,,-,ファスト・セレクト,,fasuto serekuto,szybki wybór,informatyka; ang: fast select,DICTIONARY2_SOURCE,,GroupId: 2324090
 96514,WORD_NOUN,,KATAKANA,,,-,メディカル・チェック,,medikaru chekku,badanie lekarskie,ang: medical checkup; ang: medical check,DICTIONARY2_SOURCE,,GroupId: 2448450
@@ -340705,8 +340643,7 @@ cieniowania na rysunkach",ang: screentone,DICTIONARY2_SOURCE,,GroupId: 1068560
 98590,WORD_NOUN,,HIRAGANA,,,女性語,じょせいご,,joseigo,"kobiecy język
 język używany przez kobiety
 kobiece wyrażenie",,DICTIONARY2_SOURCE,,GroupId: 2147240
-98591,WORD_NOUN,,HIRAGANA,,,外務審議官,がいむしんぎかん,,gaimu shingikan,wiceminister spraw zagranicznych,,,,"GroupId: 2830353
-Translate: deputy foreign minister"
+98591,WORD_NOUN,,HIRAGANA,,,外務審議官,がいむしんぎかん,,gaimu shingikan,wiceminister spraw zagranicznych,,DICTIONARY2_SOURCE,,GroupId: 2830353
 98592,WORD_NOUN,,HIRAGANA,,,割り付け,わりつけ,,wari tsuke,"przydział
 przypisanie
 przyznanie
