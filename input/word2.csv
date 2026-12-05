@@ -1,4 +1,4 @@
-HEADER,1.10,2026-12-04,,,,,,,,
+HEADER,1.10,2026-12-05,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -64853,7 +64853,7 @@ BEGIN,1354970,,,,,,,,,
 KANJI,1354970,乗り切る,,"news2
 nf28
 spec1",,,,,,
-KANJI,1354970,乗りきる,,,,,,,,
+KANJI,1354970,乗りきる,search-only kanji form,,,,,,,
 READING,1354970,HIRAGANA,のりきる,nori kiru,-,,,"news2
 nf28
 spec1",,
@@ -314344,8 +314344,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-04,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-04,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-05,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-05,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -329285,7 +329285,6 @@ SENSE_COMMON,1603930,,,"Godan verb with 'ru' ending
 intransitive verb",,,,,,
 SENSE_ENG,1603930,"to associate with
 to mingle with
-to interest
 to join",usu. 交じる,,,,,,,
 SENSE_POL,1603930,"przyłączyć się
 zmieszać się
@@ -344998,6 +344997,7 @@ KANJI,1569920,眼蓋,search-only kanji form,,,,,,,
 READING,1569920,HIRAGANA,まぶた,mabuta,-,,,"ichi1
 news2
 nf44",,
+READING,1569920,KATAKANA,マブタ,mabuta,-,,search-only kana form,,,
 SENSE_COMMON,1569920,,,noun (common) (futsuumeishi),,,word usually written using kana alone,,,
 SENSE_ENG,1569920,eyelid,,,,,,,,
 SENSE_POL,1569920,"powieka
@@ -398810,7 +398810,7 @@ nf01",,,,,,
 READING,1497610,HIRAGANA,ちち,chichi,-,,,"ichi1
 news1
 nf01",,
-SENSE_COMMON,1497610,,,noun (common) (futsuumeishi),see|-|1514990|-|母|はは|母(はは),,humble (kenjougo) language,,,
+SENSE_COMMON,1497610,,,noun (common) (futsuumeishi),see|-|1514990|1|母|はは|母(はは)[1],,humble (kenjougo) language,,,
 SENSE_ENG,1497610,father,,,,,,,,
 SENSE_POL,1497610,ojciec,"własna rodzina, formalnie, pokornie, とと i ちゃん używane przez dzieci",,,,,,,
 SENSE_COMMON,1497610,,,noun (common) (futsuumeishi),,,,,,
@@ -540060,6 +540060,7 @@ news2
 nf47",,,,,,
 KANJI,1598000,謹む,,ichi2,,,,,,
 KANJI,1598000,虔む,,,,,,,,
+KANJI,1598000,慎しむ,search-only kanji form,,,,,,,
 READING,1598000,HIRAGANA,つつしむ,tsutsushimu,-,,,"ichi1
 ichi2
 news2
@@ -584838,6 +584839,16 @@ nf01",,
 SENSE_COMMON,1514990,,,noun (common) (futsuumeishi),see|-|1497610|1|父|-|父[1],,humble (kenjougo) language,,,
 SENSE_ENG,1514990,mother,,,,,,,,
 SENSE_POL,1514990,matka,własna rodzina,,,,,,,
+SENSE_COMMON,1514990,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1514990,"mother (of an animal)
+dam",,,,,,,,
+SENSE_POL,1514990,"matka (zwierzęcia)
+samica",,,,,,,,
+SENSE_COMMON,1514990,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1514990,"source
+origin",,,,,,,,
+SENSE_POL,1514990,"źródło
+pochodzenie",,,,,,,,
 END,1514990,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -609739,10 +609750,12 @@ SENSE_POL,1361330,"posypywać
 rzucić (kostką)",,,,,,,,
 SENSE_COMMON,1361330,,,"Godan verb with 'ru' ending
 transitive verb",,,,,,
-SENSE_ENG,1361330,"to cast (actor)
-to allocate (work)",,,,,,,,
+SENSE_ENG,1361330,"to cast (e.g. an actor)
+to allocate (work)
+to assign (e.g. a task)",,,,,,,,
 SENSE_POL,1361330,"obsadzić (aktora)
-przydzielić (pracę)",,,,,,,,
+przydzielić (pracę)
+przydzielić (np. zadanie)",,,,,,,,
 SENSE_COMMON,1361330,,,"Godan verb with 'ru' ending
 transitive verb",,,,,,
 SENSE_ENG,1361330,"to turn down (someone)
@@ -609765,8 +609778,10 @@ zrezygnować
 zaprzestać",,,,,,,,
 SENSE_COMMON,1361330,,,"Godan verb with 'ru' ending
 transitive verb",see|-|1361150|-|振り仮名|-|振り仮名,,,,,
-SENSE_ENG,1361330,to add kana indicating a reading of a word,,,,,,,,
-SENSE_POL,1361330,dopisywać czytanie do znaku kanji,,,,,,,,
+SENSE_ENG,1361330,"to add kana indicating a reading of a word
+to add furigana to",,,,,,,,
+SENSE_POL,1361330,"dopisywać czytanie do znaku kanji
+dodawać furigana do",,,,,,,,
 SENSE_COMMON,1361330,,,"Godan verb with 'ru' ending
 transitive verb",,,,,,
 SENSE_ENG,1361330,"to slightly change headings
@@ -609787,8 +609802,8 @@ SENSE_ENG,1361330,to carry with great vigor (e.g. a portable shrine),,,,,,,,
 SENSE_POL,1361330,nosić z wielkim zapałem,np. przenośną kapliczkę,,,,,,,
 SENSE_COMMON,1361330,,,"Godan verb with 'ru' ending
 transitive verb",,,,,,
-SENSE_ENG,1361330,"to bring up a topic
-to lead to a topic",,,,,,,,
+SENSE_ENG,1361330,"to bring up (a topic)
+to lead to (a topic)",,,,,,,,
 SENSE_POL,1361330,"poruszyć jakiś temat
 doprowadzić do tematu",,,,,,,,
 SENSE_COMMON,1361330,,,"Godan verb with 'ru' ending
@@ -609798,9 +609813,14 @@ to substitute",,,,,,,,
 SENSE_POL,1361330,"zastąpić
 zastępować",,,,,,,,
 SENSE_COMMON,1361330,,,"Godan verb with 'ru' ending
-transitive verb",,,,,,
-SENSE_ENG,1361330,to set up a joke for someone else,,,,,,,,
-SENSE_POL,1361330,przygotować żart dla kogoś,,,,,,,,
+transitive verb","see|-|1524860|2|-|まくら|まくら[2]
+see|-|1548720|-|落語|-|落語",,,,,
+SENSE_ENG,1361330,to tell (the introduction a rakugo),,,,,,,,
+SENSE_POL,1361330,mówić wprowadzenie do rakugo,,,,,,,,
+SENSE_COMMON,1361330,,,"Godan verb with 'ru' ending
+transitive verb",,music,,,,
+SENSE_ENG,1361330,to conduct (an orchestra or a piece),,,,,,,,
+SENSE_POL,1361330,dyrygować,orkiestrą lub utworem,,,,,,,
 END,1361330,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -613579,16 +613599,22 @@ END,2201620,,,,,,,,,
 BEGIN,1447030,,,,,,,,,
 KANJI,1447030,投げ捨てる,,"news2
 nf32",,,,,,
-KANJI,1447030,投げ棄てる,,,,,,,,
-KANJI,1447030,投捨てる,,,,,,,,
+KANJI,1447030,投げ棄てる,search-only kanji form,,,,,,,
+KANJI,1447030,投捨てる,search-only kanji form,,,,,,,
 READING,1447030,HIRAGANA,なげすてる,nage suteru,-,,,"news2
 nf32",,
 SENSE_COMMON,1447030,,,"Ichidan verb
 transitive verb",,,,,,
-SENSE_ENG,1447030,to throw away,,,,,,,,
+SENSE_ENG,1447030,"to throw away
+to toss away",,,,,,,,
 SENSE_POL,1447030,"wyrzucać
 wyrzucić
+odrzucić
 pozbywać się",,,,,,,,
+SENSE_COMMON,1447030,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1447030,to abandon (e.g. unfinished work),,,,,,,,
+SENSE_POL,1447030,porzucić,np. niedokończone dzieło,,,,,,,
 END,1447030,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -618363,7 +618389,7 @@ BEGIN,1429700,,,,,,,,,
 KANJI,1429700,飛ぶ,,ichi1,,,,,,
 KANJI,1429700,跳ぶ,,"news1
 nf21",,,,,,
-KANJI,1429700,翔ぶ,word containing out-dated kanji or kanji usage,,,,,,,
+KANJI,1429700,翔ぶ,rarely used kanji form,,,,,,,
 READING,1429700,HIRAGANA,とぶ,tobu,-,,,"ichi1
 news1
 nf21",,
@@ -618449,6 +618475,10 @@ to jump (e.g. of a conversation)",,,,,,,,
 SENSE_POL,1429700,"brakować (np. strony, ściegu i etc)
 pomijać
 przeskakiwać (np. w rozmowie)",,,,,,,,
+SENSE_COMMON,1429700,,,"Godan verb with 'bu' ending
+intransitive verb",,photography,,,,
+SENSE_ENG,1429700,to be blown out (of highlights),,,,,,,,
+SENSE_POL,1429700,zostać prześwietlony,w jasnych obszarach,,,,,,,
 END,1429700,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -639486,6 +639516,14 @@ flame
 blaze",,,,,,,,
 SENSE_POL,1193610,"ogień
 płomień",,,,,,,,
+SENSE_COMMON,1193610,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1193610,heat (for cooking),,,,,,,,
+SENSE_POL,1193610,ciepło,do gotowania,,,,,,,
+SENSE_COMMON,1193610,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1193610,"burning passion
+intense emotion",,,,,,,,
+SENSE_POL,1193610,"płonąca pasja
+głębokie emocje",,,,,,,,
 END,1193610,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -674173,13 +674211,22 @@ END,1863960,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1623520,,,,,,,,,
-KANJI,1623520,第三,,,,,,,,
+KANJI,1623520,第三,,spec1,,,,,,
 KANJI,1623520,第３,,,,,,,,
 READING,1623520,HIRAGANA,だいさん,daisan,-,,,,,
 SENSE_COMMON,1623520,,,"noun (common) (futsuumeishi)
 nouns which may take the genitive case particle 'no'",,,,,,
-SENSE_ENG,1623520,third,,,,,,,,
-SENSE_POL,1623520,trzeci,,,,,,,,
+SENSE_ENG,1623520,third (ordinal number),,,,,,,,
+SENSE_POL,1623520,trzeci,liczebnik porządkowy,,,,,,,
+SENSE_COMMON,1623520,,,"nouns which may take the genitive case particle 'no'
+noun (common) (futsuumeishi)",,,,,,
+SENSE_ENG,1623520,"third (e.g. party)
+outside (e.g. viewpoint)",,,,,,,,
+SENSE_POL,1623520,"trzeca (np. strona)
+zewnętrzny (np. punkt widzenia)",,,,,,,,
+SENSE_COMMON,1623520,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1623520,third verse of a linked-verse sequence (in a renga or renku),,,,,,,,
+SENSE_POL,1623520,trzeci wers sekwencji połączonych wierszy,w renga lub renku,,,,,,,
 END,1623520,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -676642,19 +676689,19 @@ END,1473960,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2524270,,,,,,,,,
-READING,2524270,HIRAGANA,こと,koto,-,,,,,
+READING,2524270,HIRAGANA,こと,koto,-,,,spec1,,
 SENSE_COMMON,2524270,,,particle,,,,,,
-SENSE_ENG,2524270,particle indicating a command,particle always used at sentence-end,,,,,,,
-SENSE_POL,2524270,partykuła wskazująca na polecenie,partykuła zawsze używana na końcu zdania,,,,,,,
+SENSE_ENG,2524270,particle indicating a command,at sentence end,,,,,,,
+SENSE_POL,2524270,partykuła wskazująca na polecenie,na końcu zdania,,,,,,,
 SENSE_COMMON,2524270,,,particle,,,female term or language,,,
-SENSE_ENG,2524270,particle indicating mild enthusiasm,often as ことね,,,,,,,
-SENSE_POL,2524270,partykuła wskazująca na łagodny entuzjazm,często jako ことね,,,,,,,
+SENSE_ENG,2524270,particle indicating mild enthusiasm,oft. as ～ね,,,,,,,
+SENSE_POL,2524270,partykuła wskazująca na łagodny entuzjazm,często jako ～ね,,,,,,,
 SENSE_COMMON,2524270,,,particle,,,,,,
 SENSE_ENG,2524270,particle indicating a gentle interrogative,,,,,,,,
 SENSE_POL,2524270,partykuła wskazująca na łagodną formę pytającą,,,,,,,,
 SENSE_COMMON,2524270,,,particle,,,,,,
-SENSE_ENG,2524270,particle used to soften a judgment or conclusion,at sentence end as ことよ,,,,,,,
-SENSE_POL,2524270,partykuła używana do złagodzenia osądu lub wniosku,w zdaniach na końcu jako ことよ,,,,,,,
+SENSE_ENG,2524270,particle used to soften a judgment or conclusion,"at sentence end, as ～よ",,,,,,,
+SENSE_POL,2524270,partykuła używana do złagodzenia osądu lub wniosku,na końca zdania jako ～よ,,,,,,,
 END,2524270,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -747489,6 +747536,16 @@ to be bright",,,,,,,,
 SENSE_POL,1272820,"świecić
 błyszczeć
 być jasny",,,,,,,,
+SENSE_COMMON,1272820,,,"Godan verb with 'ru' ending
+intransitive verb",,,,,,
+SENSE_ENG,1272820,"to stand out (for one's talent, skill, etc.)
+to be brilliant
+to attract notice
+to excel",,,,,,,,
+SENSE_POL,1272820,"wyróżniać się (swoim talentem, umiejętnościami itp.)
+być genialnym
+przyciągać uwagę
+wyróżniać się",,,,,,,,
 END,1272820,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -832159,7 +832216,7 @@ BEGIN,1510790,,,,,,,,,
 KANJI,1510790,変わる,,"ichi1
 news1
 nf03",,,,,,
-KANJI,1510790,変る,,,,,,,,
+KANJI,1510790,変る,search-only kanji form,,,,,,,
 READING,1510790,HIRAGANA,かわる,kawaru,-,,,"ichi1
 news1
 nf03",,
@@ -832174,16 +832231,25 @@ być przekształcony
 być zmieniony",,,,,,,,
 SENSE_COMMON,1510790,,,"Godan verb with 'ru' ending
 intransitive verb",,,,,,
-SENSE_ENG,1510790,to move to,,,,,,,,
-SENSE_POL,1510790,przesuwać się,,,,,,,,
+SENSE_ENG,1510790,"to pass (e.g. of a year)
+to move (to a new season, era, etc.)",,,,,,,,
+SENSE_POL,1510790,"upłynąć (np. rok)
+przejść (do nowej pory roku, epoki itp.)",,,,,,,,
 SENSE_COMMON,1510790,,,"Godan verb with 'ru' ending
 intransitive verb","see|-|1510690|-|変わった|-|変わった
 see|-|2517580|-|変わっている|-|変わっている",,,,,
 SENSE_ENG,1510790,"to be different
 to be uncommon
-to be unusual","usu. as 変わった, 変わっている",,,,,,,
-SENSE_POL,1510790,"być różny
-być niezwykły","zwykle jako 変わった, 変わっている",,,,,,,
+to be unusual
+to be strange",usu. as 変わった or 変わっている,,,,,,,
+SENSE_POL,1510790,"być różnym
+być niezwykłym
+być dziwnym",zwykle jako 変わった lub 変わっている,,,,,,,
+SENSE_COMMON,1510790,,,"Godan verb with 'ru' ending
+intransitive verb",,sumo,,,,
+SENSE_ENG,1510790,"to sidestep (one's opponent)
+to dodge",,,,,,,,
+SENSE_POL,1510790,uniknąć (przeciwnika),,,,,,,,
 END,1510790,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -928573,16 +928639,15 @@ END,2046300,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1980930,,,,,,,,,
-KANJI,1980930,持て持て,,,,,,,,
+KANJI,1980930,持て持て,rarely used kanji form,,,,,,,
+READING,1980930,KATAKANA,モテモテ,mote mote,NO_KANJI,,,spec2,,
 READING,1980930,HIRAGANA,もてもて,mote mote,-,,,,,
-READING,1980930,KATAKANA,モテモテ,mote mote,NO_KANJI,,,,,
-SENSE_COMMON,1980930,,,adjectival nouns or quasi-adjectives (keiyodoshi),see|-|2640260|-|-|モテる|モテる,,word usually written using kana alone,,,
-SENSE_ENG,1980930,"sexy
-popular
-well-liked",,,,,,,,
-SENSE_POL,1980930,"seksowny
-popularny
-powszechnie lubiany",,,,,,,,
+SENSE_COMMON,1980930,,,adjectival nouns or quasi-adjectives (keiyodoshi),see|-|2640260|-|-|モテる|モテる,,"word usually written using kana alone
+colloquial",,,
+SENSE_ENG,1980930,"extremely popular
+much sought after (esp. romantically)",,,,,,,,
+SENSE_POL,1980930,"niezwykle popularny
+bardzo pożądany (zwłaszcza w kontekście romantycznym)",,,,,,,,
 END,1980930,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -951624,8 +951689,8 @@ END,1560720,,,,,,,,,
 BEGIN,1708190,,,,,,,,,
 KANJI,1708190,ひな壇,,,,,,,,
 KANJI,1708190,雛壇,,,,,,,,
-KANJI,1708190,ひな段,,,,,,,,
-KANJI,1708190,雛段,,,,,,,,
+KANJI,1708190,ひな段,rarely used kanji form,,,,,,,
+KANJI,1708190,雛段,rarely used kanji form,,,,,,,
 READING,1708190,HIRAGANA,ひなだん,hina dan,-,,,,,
 SENSE_COMMON,1708190,,,noun (common) (futsuumeishi),see|-|1373450|-|雛人形|-|雛人形,,,,,
 SENSE_ENG,1708190,tiered doll stand (for hina dolls),,,,,,,,
@@ -951635,6 +951700,9 @@ SENSE_ENG,1708190,"tiered platform
 tiered gallery",,,,,,,,
 SENSE_POL,1708190,"wielopoziomowa platforma
 wielopoziomowa galeria",,,,,,,,
+SENSE_COMMON,1708190,,,noun (common) (futsuumeishi),,kabuki,,,,
+SENSE_ENG,1708190,tiered platform for the musicians,,,,,,,,
+SENSE_POL,1708190,wielopoziomowa platforma dla muzyków,,,,,,,,
 END,1708190,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -964770,7 +964838,7 @@ END,1944410,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1949300,,,,,,,,,
 KANJI,1949300,絡める,,,,,,,,
-KANJI,1949300,搦める,,,,,,,,
+KANJI,1949300,搦める,rarely used kanji form,,,,,,,
 READING,1949300,HIRAGANA,からめる,karameru,-,,,,,
 SENSE_COMMON,1949300,,,"Ichidan verb
 transitive verb",,,,,,
@@ -964781,12 +964849,19 @@ SENSE_POL,1949300,"splatać
 oplątywać",,,,,,,,
 SENSE_COMMON,1949300,,,"Ichidan verb
 transitive verb",,,,,,
-SENSE_ENG,1949300,to coordinate (with),,,,,,,,
-SENSE_POL,1949300,koordynować (z),,,,,,,,
+SENSE_ENG,1949300,"to coordinate (something) with
+to link",,,,,,,,
+SENSE_POL,1949300,"koordynować z
+wiązać z
+łączyć z",,,,,,,,
 SENSE_COMMON,1949300,,,"Ichidan verb
 transitive verb",,,,,,
-SENSE_ENG,1949300,to arrest,esp. 搦める,,,,,,,
-SENSE_POL,1949300,aresztować,szczególnie 搦める,,,,,,,
+SENSE_ENG,1949300,to arrest,esp. 搦める if in kanji,,,,,,,
+SENSE_POL,1949300,aresztować,szczególnie 搦める jeśli pisane w kanji,,,,,,,
+SENSE_COMMON,1949300,,,"Ichidan verb
+transitive verb",,"food, cooking",,,,
+SENSE_ENG,1949300,"to coat (with sauce, syrup, etc.)",,,,,,,,
+SENSE_POL,1949300,posmarować,"np. sosem, syropem itp.",,,,,,,
 END,1949300,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -976704,9 +976779,11 @@ KANJI,2832864,其の人,search-only kanji form,,,,,,,
 READING,2832864,HIRAGANA,そのひと,sono hito,-,,,,,
 SENSE_COMMON,2832864,,,"expressions (phrases, clauses, etc.)
 noun (common) (futsuumeishi)",,,,,,
-SENSE_ENG,2832864,the person in question,,,,,,,,
-SENSE_POL,2832864,"osoba wspomniana
-osoba, o której mowa",,,,,,,,
+SENSE_ENG,2832864,"the very person
+the person himself",,,,,,,,
+SENSE_POL,2832864,"właśnie ta osoba
+dokładnie ta osoba
+ta sama osoba",,,,,,,,
 SENSE_COMMON,2832864,,,"expressions (phrases, clauses, etc.)
 noun (common) (futsuumeishi)",,,,,,
 SENSE_ENG,2832864,"prominent figure
@@ -1056113,7 +1056190,7 @@ SENSE_POL,1175600,"okrągły
 kolisty
 kulisty",,,,,,,,
 SENSE_COMMON,1175600,,,adjectival nouns or quasi-adjectives (keiyodoshi),,,word usually written using kana alone,,,
-SENSE_ENG,1175600,"mellow (flavour, voice, etc.)
+SENSE_ENG,1175600,"mellow (flavor, voice, etc.)
 mild
 smooth",,,,,,,,
 SENSE_POL,1175600,"łagodny (smak, głos)
@@ -1106398,6 +1106475,11 @@ SENSE_POL,1172690,"zarządzanie
 kierowanie
 administrowanie
 operowanie",,,,,,,,
+SENSE_COMMON,1172690,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1172690,"management team
+organizers",,,,,,,,
+SENSE_POL,1172690,"zespół zarządzający
+organizatorzy",,,,,,,,
 END,1172690,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1313631,6 +1313713,8 @@ KANJI,1915350,埒が明かない,,,,,,,,
 KANJI,1915350,らちが明かない,search-only kanji form,,,,,,,
 KANJI,1915350,埒があかん,search-only kanji form,,,,,,,
 KANJI,1915350,ラチが明かない,search-only kanji form,,,,,,,
+KANJI,1915350,埒のあかない,search-only kanji form,,,,,,,
+KANJI,1915350,埒の明かない,search-only kanji form,,,,,,,
 KANJI,1915350,埒が明かん,search-only kanji form,,,,,,,
 KANJI,1915350,埒があかぬ,search-only kanji form,,,,,,,
 KANJI,1915350,埒が明かぬ,search-only kanji form,,,,,,,
@@ -1313643,6 +1313727,7 @@ READING,1915350,HIRAGANA,らちがあかない,rachi ga akanai,-,,,,,
 READING,1915350,KATAKANA_HIRAGANA,ラチがあかない,rachi ga akanai,-,,search-only kana form,,,
 READING,1915350,KATAKANA_HIRAGANA,ラチがあかん,rachi ga akan,-,,search-only kana form,,,
 READING,1915350,HIRAGANA,らちがあかん,rachi ga akan,-,,search-only kana form,,,
+READING,1915350,HIRAGANA,らちのあかない,rachi no akanai,-,,search-only kana form,,,
 READING,1915350,HIRAGANA,らちがあかぬ,rachi ga akanu,-,,search-only kana form,,,
 READING,1915350,KATAKANA_HIRAGANA,ラチがあかぬ,rachi ga akanu,-,,search-only kana form,,,
 SENSE_COMMON,1915350,,,"expressions (phrases, clauses, etc.)
@@ -1468612,6 +1468697,7 @@ END,2840307,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2183560,,,,,,,,,
 KANJI,2183560,糸を引く,,,,,,,,
+KANJI,2183560,糸をひく,search-only kanji form,,,,,,,
 READING,2183560,HIRAGANA,いとをひく,ito o hiku,-,,,,,
 SENSE_COMMON,2183560,,,"expressions (phrases, clauses, etc.)
 Godan verb with 'ku' ending",,,,,,
@@ -1548399,12 +1548485,12 @@ BEGIN,1581330,,,,,,,,,
 KANJI,1581330,足跡,,"ichi1
 news1
 nf10",,,,,,
-KANJI,1581330,足あと,,spec1,,,,,,
+KANJI,1581330,足あと,search-only kanji form,,,,,,,
 READING,1581330,HIRAGANA,あしあと,ashi ato,-,,,"ichi1
 news1
 nf10
 spec1",,
-READING,1581330,HIRAGANA,そくせき,sokuseki,-,足跡,,,,
+READING,1581330,HIRAGANA,そくせき,sokuseki,-,,,,,
 SENSE_COMMON,1581330,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1581330,footprints,,,,,,,,
 SENSE_POL,1581330,"ślad
@@ -1552417,6 +1552503,13 @@ SENSE_COMMON,1470530,,,noun (common) (futsuumeishi),,,colloquial,,,
 SENSE_ENG,1470530,"brains
 brain tissue",,,,,,,,
 SENSE_POL,1470530,tkanka mózgowa,,,,,,,,
+SENSE_COMMON,1470530,,,noun (common) (futsuumeishi),,,colloquial,,,
+SENSE_ENG,1470530,"mental capacity
+intelligence
+brains",,,,,,,,
+SENSE_POL,1470530,"zdolności umysłowe
+inteligencja
+umysł",,,,,,,,
 END,1470530,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1578726,8 +1578819,7 @@ SENSE_ENG,2779850,"swishing
 whooshing",,,,,,,,
 SENSE_POL,2779850,świst,,,,,,,,
 SENSE_COMMON,2779850,,,"adverb (fukushi)
-noun or participle which takes the aux. verb suru
-intransitive verb",,,colloquial,,,
+noun or participle which takes the aux. verb suru",,,colloquial,,,
 SENSE_ENG,2779850,"looking sleek and stylish
 having a trim figure or sharp features",,,,,,,,
 SENSE_POL,2779850,"wyglądający elegancko i stylowo
@@ -1586857,14 +1586949,13 @@ SENSE_COMMON,2009050,,,"adverb (fukushi)
 adverb taking the 'to' particle
 noun or participle which takes the aux. verb suru",,,onomatopoeic or mimetic word,,,
 SENSE_ENG,2009050,"briskly
-quickly
-promptly",,,,,,,,
-SENSE_POL,2009050,"dziarsko
-żwawo
-energicznie
-szybko
+efficiently
+promptly
+quickly",,,,,,,,
+SENSE_POL,2009050,"energicznie
+sprawnie
 rychło
-natychmiast",,,,,,,,
+szybko",,,,,,,,
 END,2009050,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1682902,7 +1682993,7 @@ END,1612640,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1612700,,,,,,,,,
 KANJI,1612700,その物,,ichi1,,,,,,
-KANJI,1612700,其の物,,,,,,,,
+KANJI,1612700,其の物,search-only kanji form,,,,,,,
 READING,1612700,HIRAGANA,そのもの,sono mono,-,,,ichi1,,
 SENSE_COMMON,1612700,,,"expressions (phrases, clauses, etc.)
 noun (common) (futsuumeishi)
@@ -1834785,6 +1834876,7 @@ END,2081290,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1698860,,,,,,,,,
 KANJI,1698860,手負い,,,,,,,,
+KANJI,1698860,手おい,search-only kanji form,,,,,,,
 READING,1698860,HIRAGANA,ておい,teoi,-,,,,,
 SENSE_COMMON,1698860,,,"nouns which may take the genitive case particle 'no'
 noun (common) (futsuumeishi)",,,,,,
@@ -1834793,6 +1834885,11 @@ injured",,,,,,,,
 SENSE_POL,1698860,"zranienie
 zraniony
 ranny",,,,,,,,
+SENSE_COMMON,1698860,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1698860,"wounded person
+wounded animal",,,,,,,,
+SENSE_POL,1698860,"ranna osoba
+ranne zwierzę",,,,,,,,
 END,1698860,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2093573,7 +2093670,7 @@ END,1467700,,,,,,,,,
 BEGIN,2768410,,,,,,,,,
 KANJI,2768410,待降節,,,,,,,,
 READING,2768410,HIRAGANA,たいこうせつ,taikousetsu,-,,,,,
-SENSE_COMMON,2768410,,,noun (common) (futsuumeishi),,,,,,
+SENSE_COMMON,2768410,,,noun (common) (futsuumeishi),,Christianity,,,,
 SENSE_ENG,2768410,Advent,,,,,,,,
 SENSE_POL,2768410,Adwent,,,,,,,,
 END,2768410,,,,,,,,,
@@ -2306155,10 +2306252,10 @@ BEGIN,2873629,,,,,,,,,
 KANJI,2873629,御供,,,,,,,,
 READING,2873629,HIRAGANA,ごくう,gokuu,-,,,,,
 READING,2873629,HIRAGANA,ごく,goku,-,,,,,
-SENSE_COMMON,2873629,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,2873629,"offering to a deity or Buddha
+SENSE_COMMON,2873629,,,noun (common) (futsuumeishi),see|-|1233840|-|供物|-|供物,,,,,
+SENSE_ENG,2873629,"offering (e.g. to the gods)
 votive offering",,,,,,,,
-SENSE_POL,2873629,"ofiara dla bóstwa lub Buddy
+SENSE_POL,2873629,"ofiara dla bóstwa
 ofiara wotywna",,,,,,,,
 END,2873629,,,,,,,,,
 ,,,,,,,,,,
