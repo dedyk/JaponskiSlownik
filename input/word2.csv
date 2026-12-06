@@ -1,4 +1,4 @@
-HEADER,1.10,2026-12-05,,,,,,,,
+HEADER,1.10,2026-12-06,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -60233,14 +60233,18 @@ READING,1847610,HIRAGANA,やきあげる,yaki ageru,-,,,"news2
 nf45",,
 SENSE_COMMON,1847610,,,"Ichidan verb
 transitive verb",,,,,,
-SENSE_ENG,1847610,"to burn
-to roast
-to grill
-to bake",,,,,,,,
-SENSE_POL,1847610,"palić
-piec
-opiekać
-smażyć",,,,,,,,
+SENSE_ENG,1847610,"to bake through
+to roast or grill until done",,,,,,,,
+SENSE_POL,1847610,"piec do końca
+piec lub grillować, aż będzie gotowe",,,,,,,,
+SENSE_COMMON,1847610,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1847610,"to fire (pottery, bricks, etc.)",,,,,,,,
+SENSE_POL,1847610,wypalać,"np. ceramikę, cegły itp.",,,,,,,
+SENSE_COMMON,1847610,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1847610,to burn up completely,,,,,,,,
+SENSE_POL,1847610,całkowicie spłonąć,,,,,,,,
 END,1847610,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -233288,7 +233292,7 @@ END,1181990,,,,,,,,,
 BEGIN,1383170,,,,,,,,,
 KANJI,1383170,責め立てる,,,,,,,,
 KANJI,1383170,責めたてる,,,,,,,,
-KANJI,1383170,責立てる,,,,,,,,
+KANJI,1383170,責立てる,search-only kanji form,,,,,,,
 READING,1383170,HIRAGANA,せめたてる,seme tateru,-,,,,,
 SENSE_COMMON,1383170,,,"Ichidan verb
 transitive verb",,,,,,
@@ -314344,8 +314348,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-05,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-05,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-06,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-06,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -674213,7 +674217,7 @@ END,1863960,,,,,,,,,
 BEGIN,1623520,,,,,,,,,
 KANJI,1623520,第三,,spec1,,,,,,
 KANJI,1623520,第３,,,,,,,,
-READING,1623520,HIRAGANA,だいさん,daisan,-,,,,,
+READING,1623520,HIRAGANA,だいさん,daisan,-,,,spec1,,
 SENSE_COMMON,1623520,,,"noun (common) (futsuumeishi)
 nouns which may take the genitive case particle 'no'",,,,,,
 SENSE_ENG,1623520,third (ordinal number),,,,,,,,
@@ -964894,6 +964898,12 @@ transitive verb",see|-|2568460|-|名を馳せる|-|名を馳せる,,,,,
 SENSE_ENG,1949560,to win (fame),,,,,,,,
 SENSE_POL,1949560,"wygrać (sławę)
 zdobyć (sławę)",,,,,,,,
+SENSE_COMMON,1949560,,,"Ichidan verb
+transitive verb",see|-|2099770|-|思いを馳せる|-|思いを馳せる,,,,,
+SENSE_ENG,1949560,"to direct (one’s thoughts or feelings) towards
+to turn (one's thoughts) to",,,,,,,,
+SENSE_POL,1949560,"skierować (swoje myśli lub uczucia) w stronę
+zwrócić (swoje myśli) ku",,,,,,,,
 END,1949560,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1250177,10 +1250187,16 @@ to be seared into",,,,,,,,
 SENSE_POL,1350560,być wypalony,,,,,,,,
 SENSE_COMMON,1350560,,,"Godan verb with 'ku' ending
 intransitive verb",,,,,,
+SENSE_ENG,1350560,"to fuse together
+to seize up (e.g. of an engine)",,,,,,,,
+SENSE_POL,1350560,"???
+zatrzeć się (np. silnik)",,,,,,,,
+SENSE_COMMON,1350560,,,"Godan verb with 'ku' ending
+intransitive verb",,,,,,
 SENSE_ENG,1350560,"to make a strong impression
 to be etched in (one's memory)",,,,,,,,
 SENSE_POL,1350560,"zrobić duże wrażenie
-być wyryte w (własnej pamięci)",,,,,,,,
+być wyryte we (własnej pamięci)",,,,,,,,
 END,1350560,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1488599,14 +1488615,15 @@ END,1944040,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1738620,,,,,,,,,
-KANJI,1738620,擂り餌,,,,,,,,
 KANJI,1738620,すり餌,,,,,,,,
-KANJI,1738620,スリ餌,,,,,,,,
+KANJI,1738620,擂り餌,rarely used kanji form,,,,,,,
+KANJI,1738620,スリ餌,search-only kanji form,,,,,,,
 READING,1738620,HIRAGANA,すりえ,suri e,-,,,,,
 SENSE_COMMON,1738620,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1738620,ground food,,,,,,,,
-SENSE_POL,1738620,"zmielone jedzenie
-posiekane jedzenie",,,,,,,,
+SENSE_ENG,1738620,"ground food (for birds)
+paste feed",,,,,,,,
+SENSE_POL,1738620,"zmielony pokarm (dla ptaków)
+pasza w postaci pasty",,,,,,,,
 END,1738620,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1983534,6 +1983551,18 @@ SENSE_ENG,1891920,"cesspool
 sink
 manure sink",,,,,,,,
 SENSE_POL,1891920,szambo,,,,,,,,
+SENSE_COMMON,1891920,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1891920,place for storing or collecting something,,,,,,,,
+SENSE_POL,1891920,miejsce do przechowywania lub gromadzenia czegoś,,,,,,,,
+SENSE_COMMON,1891920,,,noun (common) (futsuumeishi),,sports,,,,
+SENSE_ENG,1891920,build-up of power before a movement (e.g. a swing),,,,,,,,
+SENSE_POL,1891920,nagromadzenie siły przed wykonaniem ruchu,np. zamachu,,,,,,,
+SENSE_COMMON,1891920,,,noun (common) (futsuumeishi),,sports,,,,
+SENSE_ENG,1891920,holding up (e.g. the ball),,,,,,,,
+SENSE_POL,1891920,wstrzymywać,np. piłkę,,,,,,,
+SENSE_COMMON,1891920,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1891920,deliberate pause (before continuing to speak),,,,,,,,
+SENSE_POL,1891920,celowa przerwa,przed kontynuowaniem wypowiedzi,,,,,,,
 END,1891920,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2183849,6 +2183878,14 @@ deptać
 zadeptać
 nadepnąć
 zmiażdżyć pod stopami",,,,,,,,
+SENSE_COMMON,1450260,,,"Godan verb with 'ru' ending
+transitive verb",,,,,,
+SENSE_ENG,1450260,"to trample on (someone's rights, feelings, etc.)
+to trash
+to ride roughshod over",,,,,,,,
+SENSE_POL,1450260,"deptać (czyjeś prawa, uczucia itp.)
+niszczyć
+postępować bez skrupułów",,,,,,,,
 END,1450260,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
