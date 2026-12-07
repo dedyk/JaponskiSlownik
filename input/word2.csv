@@ -1,4 +1,4 @@
-HEADER,1.10,2026-12-06,,,,,,,,
+HEADER,1.10,2026-12-07,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -245664,6 +245664,16 @@ ingerencja
 interwencja
 wtrącanie się
 mieszanie się",,,,,,,,
+SENSE_COMMON,1212050,,,"noun (common) (futsuumeishi)
+noun or participle which takes the aux. verb suru
+intransitive verb",,physics,,,,
+SENSE_ENG,1212050,interference (between waves),,,,,,,,
+SENSE_POL,1212050,interferencja,między falami,,,,,,,
+SENSE_COMMON,1212050,,,"noun (common) (futsuumeishi)
+noun or participle which takes the aux. verb suru
+intransitive verb",,genetics,,,,
+SENSE_ENG,1212050,interference (during crossing over),,,,,,,,
+SENSE_POL,1212050,interferencja,podczas krzyżowania się chromosomów,,,,,,,
 END,1212050,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -304392,6 +304402,9 @@ przełożony
 trener
 przewodniczący
 szef",,,,,,,,
+SENSE_COMMON,1213720,,,noun (common) (futsuumeishi),,Christianity,obsolete term,,,
+SENSE_ENG,1213720,bishop (in prewar Japanese Anglican and Methodist churches),,,,,,,,
+SENSE_POL,1213720,biskup,w przedwojennych kościołach anglikańskich i metodystycznych w Japonii,,,,,,,
 END,1213720,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -314348,8 +314361,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-06,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-06,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-07,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-07,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -340055,13 +340068,13 @@ END,2840081,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1428290,,,,,,,,,
 KANJI,1428290,朝っぱら,,,,,,,,
-KANJI,1428290,朝っ腹,,,,,,,,
+KANJI,1428290,朝っ腹,rarely used kanji form,,,,,,,
 READING,1428290,HIRAGANA,あさっぱら,asappara,-,,,,,
-SENSE_COMMON,1428290,,,noun (common) (futsuumeishi),"see|-|2404280|-|朝っぱらから|あさっぱらから|朝っぱらから(あさっぱらから)
-see|-|2715320|1|朝腹|あさはら|朝腹(あさはら)[1]",,,,,
-SENSE_ENG,1428290,early morning,,,,,,,,
+SENSE_COMMON,1428290,,,noun (common) (futsuumeishi),"see|-|2404280|-|朝っぱらから|-|朝っぱらから
+see|-|2715320|1|朝腹|-|朝腹[1]",,colloquial,,,
+SENSE_ENG,1428290,early morning,usu. as ～から,,,,,,,
 SENSE_POL,1428290,"wczesny poranek
-wcześnie rano",,,,,,,,
+wcześnie rano",zwykle jako ～から,,,,,,,
 END,1428290,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -520359,6 +520372,14 @@ SENSE_ENG,2010940,"to etch (name, etc.)
 to carve (design)",,,,,,,,
 SENSE_POL,2010940,"wyryć (np. imię)
 drążyć (wzór)",,,,,,,,
+SENSE_COMMON,2010940,,,"Godan verb with 'mu' ending
+transitive verb",,,,,,
+SENSE_ENG,2010940,to chop finely and add (to food),,,,,,,,
+SENSE_POL,2010940,drobno posiekać i dodać,do potrawy,,,,,,,
+SENSE_COMMON,2010940,,,"Godan verb with 'mu' ending
+transitive verb",,,,,,
+SENSE_ENG,2010940,to imprint (on the mind),,,,,,,,
+SENSE_POL,2010940,wryć,w pamięć,,,,,,,
 END,2010940,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -586250,16 +586271,17 @@ END,1598680,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1605870,,,,,,,,,
 KANJI,1605870,良く,,spec1,,,,,,
-KANJI,1605870,善く,,,,,,,,
-KANJI,1605870,能く,,ichi2,,,,,,
-KANJI,1605870,好く,,,,,,,,
-KANJI,1605870,克く,,,,,,,,
+KANJI,1605870,善く,rarely used kanji form,,,,,,,
+KANJI,1605870,能く,rarely used kanji form,,,,,,,
+KANJI,1605870,好く,rarely used kanji form,,,,,,,
+KANJI,1605870,克く,rarely used kanji form,,,,,,,
 READING,1605870,HIRAGANA,よく,yoku,-,,,"ichi2
 spec1",,
 SENSE_COMMON,1605870,,,adverb (fukushi),see|-|1605820|1|良い|-|良い[1],,word usually written using kana alone,,,
 SENSE_ENG,1605870,"nicely
 properly
 well
+sufficiently
 skillfully
 skilfully",,,,,,,,
 SENSE_POL,1605870,"miło
@@ -586268,7 +586290,8 @@ właściwie
 dobrze
 zręcznie
 umiejętnie
-sprawnie",,,,,,,,
+sprawnie
+wystarczająco",,,,,,,,
 SENSE_COMMON,1605870,,,adverb (fukushi),,,word usually written using kana alone,,,
 SENSE_ENG,1605870,"frequently
 often",,,,,,,,
@@ -586280,9 +586303,23 @@ SENSE_POL,1605870,"cieszę się, że ty...
 dziękuję za ...",,,,,,,,
 SENSE_COMMON,1605870,,,adverb (fukushi),,,word usually written using kana alone,,,
 SENSE_ENG,1605870,"(you have) quite the nerve to
-I don't know how you can ...",,,,,,,,
+I don't know how you can ...
+how dare you ...",,,,,,,,
 SENSE_POL,1605870,"(masz) niezły tupet, żeby
-nie wiem jak możesz ...",,,,,,,,
+nie wiem jak możesz ...
+jak śmiesz ...",,,,,,,,
+SENSE_COMMON,1605870,,,adverb (fukushi),,,word usually written using kana alone,,,
+SENSE_ENG,1605870,"fully
+thoroughly
+carefully",,,,,,,,
+SENSE_POL,1605870,"w pełni
+dokładnie
+starannie",,,,,,,,
+SENSE_COMMON,1605870,,,adverb (fukushi),,,word usually written using kana alone,,,
+SENSE_ENG,1605870,"very much
+greatly",,,,,,,,
+SENSE_POL,1605870,"bardzo
+niezwykle",,,,,,,,
 END,1605870,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -649458,7 +649495,7 @@ BEGIN,2142950,,,,,,,,,
 KANJI,2142950,お薄,,,,,,,,
 KANJI,2142950,御薄,search-only kanji form,,,,,,,
 READING,2142950,HIRAGANA,おうす,ousu,-,,,,,
-SENSE_COMMON,2142950,,,noun (common) (futsuumeishi),see|-|1525220|-|抹茶|-|抹茶,,,,,
+SENSE_COMMON,2142950,,,noun (common) (futsuumeishi),see|-|1525220|1|抹茶|-|抹茶[1],,,,,
 SENSE_ENG,2142950,weak matcha,,,,,,,,
 SENSE_POL,2142950,słaba matcha,,,,,,,,
 END,2142950,,,,,,,,,
@@ -807474,13 +807511,20 @@ nf23",,,,,,
 READING,1416250,HIRAGANA,たつじん,tatsujin,-,,,"news1
 nf23",,
 SENSE_COMMON,1416250,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1416250,"master
-expert",,,,,,,,
+SENSE_ENG,1416250,"master (of a craft, discipline, etc.)
+expert
+adept",,,,,,,,
 SENSE_POL,1416250,"ekspert
 specjalista
 biegły
 mistrz
-majster",,,,,,,,
+majster","w jakiejś dziedzinie, dyscyplinie itp.",,,,,,,
+SENSE_COMMON,1416250,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1416250,"person of great insight
+wise person",,,,,,,,
+SENSE_POL,1416250,"osoba o wielkiej intuicji
+osoba o wielkiej przenikliwości
+mądra osoba",,,,,,,,
 END,1416250,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -845167,14 +845211,26 @@ READING,1551330,HIRAGANA,たちむかう,tachi mukau,-,,,"news2
 nf40",,
 SENSE_COMMON,1551330,,,"Godan verb with 'u' ending
 intransitive verb",,,,,,
-SENSE_ENG,1551330,"to fight against
+SENSE_ENG,1551330,"to fight (against)
 to oppose
-to face",,,,,,,,
+to stand up (to)",,,,,,,,
 SENSE_POL,1551330,"walczyć przeciwko
 zmierzyć się z
 sprzeciwić się
 przeciwstawić się
 stawiać czoła",,,,,,,,
+SENSE_COMMON,1551330,,,"Godan verb with 'u' ending
+intransitive verb",,,,,,
+SENSE_ENG,1551330,"to tackle (a difficulty) head-on
+to face (something)",,,,,,,,
+SENSE_POL,1551330,"zmierzyć się (z trudnością)
+stawić czoła (czemuś)",,,,,,,,
+SENSE_COMMON,1551330,,,"Godan verb with 'u' ending
+intransitive verb",,,,,,
+SENSE_ENG,1551330,"to stand facing
+to stand face to face (with)",,,,,,,,
+SENSE_POL,1551330,"stać twarzą do
+stać twarzą w twarz z",,,,,,,,
 END,1551330,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -849267,6 +849323,24 @@ SENSE_ENG,1382970,"to acquire
 to accumulate",,,,,,,,
 SENSE_POL,1382970,"nabywać
 gromadzić",,,,,,,,
+SENSE_COMMON,1382970,,,"Godan verb with 'mu' ending
+transitive verb",,,,,,
+SENSE_ENG,1382970,"to put up (a large sum of money)
+to offer",,,,,,,,
+SENSE_POL,1382970,"wyłożyć
+zaoferować",dużą sumę pieniędzy,,,,,,,
+SENSE_COMMON,1382970,,,"Godan verb with 'mu' ending
+transitive verb",,,,,,
+SENSE_ENG,1382970,"to fit (equipment)
+to install",,,,,,,,
+SENSE_POL,1382970,"dopasować
+zainstalować",sprzęt,,,,,,,
+SENSE_COMMON,1382970,,,"Godan verb with 'mu' ending
+intransitive verb",see|-|1382990|1|積もる|-|積もる[1],,dated term,,,
+SENSE_ENG,1382970,"to pile up (of snow)
+to accumulate",,,,,,,,
+SENSE_POL,1382970,"gromadzić się (śnieg)
+nagromadzać się",,,,,,,,
 END,1382970,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -857837,7 +857911,7 @@ SENSE_POL,1416240,"wykwalifikowany
 mądry
 biegły
 wprawny",,,,,,,,
-SENSE_COMMON,1416240,,,noun (common) (futsuumeishi),see|-|1416250|-|達人|-|達人,,,,,
+SENSE_COMMON,1416240,,,noun (common) (futsuumeishi),see|-|1416250|1|達人|-|達人[1],,,,,
 SENSE_ENG,1416240,"master
 expert",,,,,,,,
 SENSE_POL,1416240,"mistrz
@@ -858281,7 +858355,7 @@ BEGIN,1078020,,,,,,,,,
 READING,1078020,KATAKANA,チャレンジ,charenji,-,,,gai1,,
 SENSE_COMMON,1078020,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
-intransitive verb",see|-|1428240|-|挑戦|-|挑戦,,,,,
+intransitive verb",see|-|1428240|1|挑戦|-|挑戦[1],,,,,
 SENSE_ENG,1078020,"taking on (a challenge)
 attempt
 try
@@ -986198,6 +986272,19 @@ to be worried",,,,,,,,
 SENSE_POL,1244350,"cierpieć
 męczyć się
 martwić się",z powodu bólu lub braku czegoś,,,,,,,
+SENSE_COMMON,1244350,,,"Godan verb with 'mu' ending
+intransitive verb",,,,,,
+SENSE_ENG,1244350,"to have difficulty (understanding, answering, etc.)
+to be at a loss",,,,,,,,
+SENSE_POL,1244350,"mieć trudności (ze zrozumieniem, udzieleniem odpowiedzi itp.)
+nie wiedzieć, co zrobić
+być zagubionym",,,,,,,,
+SENSE_COMMON,1244350,,,"Godan verb with 'mu' ending
+intransitive verb",,,,,,
+SENSE_ENG,1244350,"to struggle (to accomplish something)
+to labour",,,,,,,,
+SENSE_POL,1244350,"walczyć (aby coś osiągnąć)
+ciężko pracować",,,,,,,,
 END,1244350,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1139937,7 +1140024,7 @@ END,5582840,,,,,,,,,
 BEGIN,2009220,,,,,,,,,
 KANJI,2009220,所か,rarely used kanji form,,,,,,,
 KANJI,2009220,処か,search-only kanji form,,,,,,,
-READING,2009220,HIRAGANA,どころか,dokoro ka,-,,,,,
+READING,2009220,HIRAGANA,どころか,dokoro ka,-,,,spec1,,
 SENSE_COMMON,2009220,,,particle,,,word usually written using kana alone,,,
 SENSE_ENG,2009220,"far from
 anything but
@@ -1195334,15 +1195421,17 @@ END,2390250,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1823160,,,,,,,,,
-KANJI,1823160,挽き茶,,,,,,,,
 KANJI,1823160,挽茶,,,,,,,,
-KANJI,1823160,碾茶,,,,,,,,
-KANJI,1823160,碾き茶,,,,,,,,
+KANJI,1823160,挽き茶,,,,,,,,
+KANJI,1823160,碾き茶,rarely used kanji form,,,,,,,
+KANJI,1823160,ひき茶,search-only kanji form,,,,,,,
+KANJI,1823160,碾茶,search-only kanji form,,,,,,,
 READING,1823160,HIRAGANA,ひきちゃ,hiki cha,-,,,,,
-READING,1823160,HIRAGANA,てんちゃ,ten cha,-,碾茶,,,,
-SENSE_COMMON,1823160,,,noun (common) (futsuumeishi),see|-|1525220|-|抹茶|-|抹茶,,,,,
-SENSE_ENG,1823160,powdered green tea (steamed and dried before being stone-ground),,,,,,,,
-SENSE_POL,1823160,sproszkowana zielona herbata,gotowana na parze i suszona przed zmieleniem,,,,,,,
+SENSE_COMMON,1823160,,,noun (common) (futsuumeishi),see|-|1525220|1|抹茶|-|抹茶[1],,,,,
+SENSE_ENG,1823160,"matcha
+powdered green tea",,,,,,,,
+SENSE_POL,1823160,"matcha
+sproszkowana zielona herbata","japońska, sproszkowana zielona herbata, używana w ceremonii picia herbaty oraz jako dodatek do potraw",,,,,,,
 END,1823160,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1285825,9 +1285914,17 @@ SENSE_COMMON,1290310,,,"Ichidan verb
 transitive verb",,,,,,
 SENSE_ENG,1290310,"to mix
 to stir
-to blend",,,,,,,,
+to blend
+to combine",,,,,,,,
 SENSE_POL,1290310,"mieszać
-miksować",,,,,,,,
+miksować
+łączyć",,,,,,,,
+SENSE_COMMON,1290310,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1290310,"to let (someone) join in
+to include (someone in a group)",esp. 交ぜる,,,,,,,
+SENSE_POL,1290310,"pozwolić (komuś) dołączyć
+włączyć (kogoś do grupy)",szczególnie 交ぜる,,,,,,,
 END,1290310,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1310205,7 +1310302,7 @@ END,2567280,,,,,,,,,
 BEGIN,1850310,,,,,,,,,
 KANJI,1850310,心置きなく,,,,,,,,
 KANJI,1850310,心おきなく,,,,,,,,
-KANJI,1850310,心置き無く,,,,,,,,
+KANJI,1850310,心置き無く,rarely used kanji form,,,,,,,
 READING,1850310,HIRAGANA,こころおきなく,kokoro oki naku,-,,,,,
 SENSE_COMMON,1850310,,,adverb (fukushi),,,,,,
 SENSE_ENG,1850310,"freely
@@ -1310215,6 +1310312,13 @@ SENSE_POL,1850310,"swobodnie
 bez przeszkód
 otwarcie
 bez powściągliwości",,,,,,,,
+SENSE_COMMON,1850310,,,adverb (fukushi),,,,,,
+SENSE_ENG,1850310,"without anxiety
+without worry
+at ease",,,,,,,,
+SENSE_POL,1850310,"bez niepokoju
+bez zmartwień
+w spokoju",,,,,,,,
 END,1850310,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1397905,7 +1398009,7 @@ KANJI,1391530,煎茶,,"news2
 nf45",,,,,,
 READING,1391530,HIRAGANA,せんちゃ,sencha,-,,,"news2
 nf45",,
-SENSE_COMMON,1391530,,,noun (common) (futsuumeishi),see|-|1525220|-|抹茶|-|抹茶,,,,,
+SENSE_COMMON,1391530,,,noun (common) (futsuumeishi),see|-|1525220|1|抹茶|-|抹茶[1],,,,,
 SENSE_ENG,1391530,"green tea
 green leaf tea
 non-powdered tea (as opposed to matcha)",,,,,,,,
@@ -1480982,6 +1481086,13 @@ attempt
 try",,,,,,,,
 SENSE_POL,1428240,"wyzwanie
 próba",,,,,,,,
+SENSE_COMMON,1428240,,,"noun (common) (futsuumeishi)
+noun or participle which takes the aux. verb suru
+intransitive verb",,,,,,
+SENSE_ENG,1428240,"trying (something new or unusual)
+having a go (at)",,,,,,,,
+SENSE_POL,1428240,"próbować (czegoś nowego lub niezwykłego)
+spróbować swoich sił (w czymś)",,,,,,,,
 END,1428240,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1599602,9 +1599713,15 @@ READING,1525220,HIRAGANA,まっちゃ,maccha,-,,,"news2
 nf34
 spec2",,
 SENSE_COMMON,1525220,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1525220,"matcha
+SENSE_ENG,1525220,"matcha (powder)
 powdered green tea",,,,,,,,
-SENSE_POL,1525220,matcha,"japońska, sproszkowana zielona herbata, używana w ceremonii picia herbaty oraz jako dodatek do potraw",,,,,,,
+SENSE_POL,1525220,"matcha
+sproszkowana zielona herbata","japońska, sproszkowana zielona herbata, używana w ceremonii picia herbaty oraz jako dodatek do potraw",,,,,,,
+SENSE_COMMON,1525220,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1525220,"matcha (drink)
+tea made with matcha powder",,,,,,,,
+SENSE_POL,1525220,"matcha (napój)
+herbata przygotowana z proszku matcha",,,,,,,,
 END,1525220,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1604446,7 +1604563,7 @@ BEGIN,1690520,,,,,,,,,
 KANJI,1690520,薄茶,,,,,,,,
 READING,1690520,HIRAGANA,うすちゃ,usucha,-,,,,,
 SENSE_COMMON,1690520,,,"noun (common) (futsuumeishi)
-nouns which may take the genitive case particle 'no'",see|-|1525220|-|抹茶|-|抹茶,,,,,
+nouns which may take the genitive case particle 'no'",see|-|1525220|1|抹茶|-|抹茶[1],,,,,
 SENSE_ENG,1690520,weak matcha,,,,,,,,
 SENSE_POL,1690520,słabe matcha,,,,,,,,
 SENSE_COMMON,1690520,,,"noun (common) (futsuumeishi)
@@ -1749922,7 +1750039,7 @@ KANJI,1306660,司教,,"news2
 nf25",,,,,,
 READING,1306660,HIRAGANA,しきょう,shikyou,-,,,"news2
 nf25",,
-SENSE_COMMON,1306660,,,noun (common) (futsuumeishi),see|-|1325280|-|主教|-|主教,,,,,
+SENSE_COMMON,1306660,,,noun (common) (futsuumeishi),see|-|1325280|-|主教|-|主教,Christianity,,,,
 SENSE_ENG,1306660,bishop (Catholic),,,,,,,,
 SENSE_POL,1306660,biskup,,,,,,,,
 END,1306660,,,,,,,,,
@@ -1766148,13 +1766265,22 @@ END,2447800,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1535520,,,,,,,,,
 KANJI,1535520,目星,,,,,,,,
-KANJI,1535520,目ぼし,,,,,,,,
+KANJI,1535520,目ぼし,search-only kanji form,,,,,,,
 READING,1535520,HIRAGANA,めぼし,meboshi,-,,,,,
 SENSE_COMMON,1535520,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1535520,"objective
+SENSE_ENG,1535520,"target
 aim
-mark",,,,,,,,
-SENSE_POL,1535520,cel,,,,,,,,
+rough idea
+guess",,,,,,,,
+SENSE_POL,1535520,"cel
+zamierzenie
+ogólny zarys
+przypuszczenie",,,,,,,,
+SENSE_COMMON,1535520,,,noun (common) (futsuumeishi),see|-|2492240|-|-|フリクテン|フリクテン,,,,,
+SENSE_ENG,1535520,"small white spot on the cornea
+phlycten",,,,,,,,
+SENSE_POL,1535520,"mała biała plamka na rogówce
+flikten",,,,,,,,
 END,1535520,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1796091,7 +1796217,7 @@ KANJI,1325280,主教,,"news2
 nf29",,,,,,
 READING,1325280,HIRAGANA,しゅきょう,shukyou,-,,,"news2
 nf29",,
-SENSE_COMMON,1325280,,,noun (common) (futsuumeishi),see|-|1306660|-|司教|-|司教,,,,,
+SENSE_COMMON,1325280,,,noun (common) (futsuumeishi),see|-|1306660|-|司教|-|司教,Christianity,,,,
 SENSE_ENG,1325280,"bishop (Orthodox, Anglican, etc.)",,,,,,,,
 SENSE_POL,1325280,biskup,"np. prawosławny, anglikański itp.",,,,,,,
 END,1325280,,,,,,,,,
@@ -1932387,6 +1932513,7 @@ END,2868974,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2869128,,,,,,,,,
 KANJI,2869128,麻辣湯,,,,,,,,
+KANJI,2869128,麻辣燙,rarely used kanji form,,,,,,,
 READING,2869128,KATAKANA,マーラータン,maaraatan,-,,,,,
 COMMON,2869128,-|-|chi|málàtàng,,,,,,,,
 SENSE_COMMON,2869128,,,noun (common) (futsuumeishi),see|-|2837364|-|麻辣|-|麻辣,"food, cooking",,,,
@@ -2005621,7 +2005748,7 @@ KANJI,2783660,交ず,,,,,,,,
 KANJI,2783660,雑ず,,,,,,,,
 READING,2783660,HIRAGANA,まず,mazu,-,,,,,
 SENSE_COMMON,2783660,,,"Nidan verb (lower class) with 'zu' ending (archaic)
-transitive verb",see|-|1290310|-|混ぜる|-|混ぜる,,archaic,,,
+transitive verb",see|-|1290310|1|混ぜる|-|混ぜる[1],,archaic,,,
 SENSE_ENG,2783660,"to mix
 to stir
 to blend",,,,,,,,
@@ -2103195,8 +2103322,9 @@ END,1762720,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2404280,,,,,,,,,
 KANJI,2404280,朝っぱらから,,,,,,,,
+KANJI,2404280,朝っ腹から,search-only kanji form,,,,,,,
 READING,2404280,HIRAGANA,あさっぱらから,asapparakara,-,,,,,
-SENSE_COMMON,2404280,,,"expressions (phrases, clauses, etc.)",,,,,,
+SENSE_COMMON,2404280,,,"expressions (phrases, clauses, etc.)",,,colloquial,,,
 SENSE_ENG,2404280,"very early in the morning
 so early in the morning
 at this ungodly hour",,,,,,,,
@@ -2281303,18 +2281431,30 @@ END,2806490,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2215160,,,,,,,,,
 KANJI,2215160,晴れやか,,,,,,,,
-KANJI,2215160,晴やか,,,,,,,,
+KANJI,2215160,晴やか,search-only kanji form,,,,,,,
 READING,2215160,HIRAGANA,はれやか,hareyaka,-,,,,,
 SENSE_COMMON,2215160,,,adjectival nouns or quasi-adjectives (keiyodoshi),,,,,,
-SENSE_ENG,2215160,"clear
+SENSE_ENG,2215160,"clear (e.g. sky)
 bright
-sunny",,,,,,,,
+sunny (e.g. day)",,,,,,,,
 SENSE_POL,2215160,"wyraźny
 czysty
 jasny
 bezchmurny
 słoneczny
-pogodny",,,,,,,,
+pogodny","np. niebo, dzień",,,,,,,
+SENSE_COMMON,2215160,,,adjectival nouns or quasi-adjectives (keiyodoshi),,,,,,
+SENSE_ENG,2215160,"cheerful
+radiant (e.g. expression)",,,,,,,,
+SENSE_POL,2215160,"wesoły
+promienny",np. wyraz twarzy,,,,,,,
+SENSE_COMMON,2215160,,,adjectival nouns or quasi-adjectives (keiyodoshi),,,,,,
+SENSE_ENG,2215160,"splendid
+festive
+resplendent",,,,,,,,
+SENSE_POL,2215160,"wspaniały
+uroczysty
+olśniewający",,,,,,,,
 END,2215160,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2295253,10 +2295393,11 @@ END,2013730,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2013760,,,,,,,,,
 KANJI,2013760,乗り乗り,rarely used kanji form,,,,,,,
+READING,2013760,KATAKANA,ノリノリ,nori nori,NO_KANJI,,,spec2,,
 READING,2013760,HIRAGANA,のりのり,nori nori,-,,,,,
-READING,2013760,KATAKANA,ノリノリ,nori nori,NO_KANJI,,,,,
 SENSE_COMMON,2013760,,,"adjectival nouns or quasi-adjectives (keiyodoshi)
-noun (common) (futsuumeishi)",,,word usually written using kana alone,,,
+noun (common) (futsuumeishi)",,,"word usually written using kana alone
+colloquial",,,
 SENSE_ENG,2013760,"in high spirits
 excited
 energetic",,,,,,,,
@@ -2295265,6 +2295406,13 @@ w świetnym nastroju
 w doskonałym nastroju
 podekscytowany
 pełen energii",,,,,,,,
+SENSE_COMMON,2013760,,,"adjectival nouns or quasi-adjectives (keiyodoshi)
+noun (common) (futsuumeishi)",,,"word usually written using kana alone
+colloquial",,,
+SENSE_ENG,2013760,"upbeat (music)
+rhythmic",,,,,,,,
+SENSE_POL,2013760,"energiczny
+rytmiczny",muzyka,,,,,,,
 END,2013760,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2309195,6 +2309343,7 @@ END,2873725,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2873730,,,,,,,,,
 KANJI,2873730,三番叟,,,,,,,,
+KANJI,2873730,三番三,,,,,,,,
 READING,2873730,HIRAGANA,さんばそう,sanbasou,-,,,,,
 SENSE_COMMON,2873730,,,noun (common) (futsuumeishi),,"noh
 kabuki",,,,
