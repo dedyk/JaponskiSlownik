@@ -1,4 +1,4 @@
-HEADER,1.10,2026-12-08,,,,,,,,
+HEADER,1.10,2026-12-09,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -314364,8 +314364,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-08,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-08,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-09,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-09,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -457364,7 +457364,7 @@ BEGIN,2483190,,,,,,,,,
 READING,2483190,KATAKANA,ジフェニル,jifeniru,-,,,,,
 READING,2483190,KATAKANA,ジフェニール,jifeniiru,-,,,,,
 SENSE_COMMON,2483190,,,"noun (common) (futsuumeishi)
-noun or verb acting prenominally",,,,,,
+noun or verb acting prenominally",see|-|2479250|-|-|ビフェニル|ビフェニル,chemistry,,,,
 SENSE_ENG,2483190,diphenyl,,,,,,,,
 SENSE_POL,2483190,bifenyl,"organiczny związek chemiczny z grupy aromatycznych związków policyklicznych, dimer benzenu, ang: diphenyl",,,,,,,
 END,2483190,,,,,,,,,
@@ -499652,7 +499652,8 @@ END,2479200,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2479250,,,,,,,,,
 READING,2479250,KATAKANA,ビフェニル,bifeniru,-,,,,,
-SENSE_COMMON,2479250,,,noun (common) (futsuumeishi),,,,,,
+READING,2479250,KATAKANA,ビフェニール,bifeniiru,-,,,,,
+SENSE_COMMON,2479250,,,noun (common) (futsuumeishi),,chemistry,,,,
 SENSE_ENG,2479250,biphenyl,,,,,,,,
 SENSE_POL,2479250,bifenyl,organiczny związek chemiczny,,,,,,,
 END,2479250,,,,,,,,,
@@ -579059,6 +579060,14 @@ nf02",,
 SENSE_COMMON,1505190,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1505190,literature,,,,,,,,
 SENSE_POL,1505190,literatura,,,,,,,,
+SENSE_COMMON,1505190,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1505190,literary studies,,,,,,,,
+SENSE_POL,1505190,literaturoznawstwo,,,,,,,,
+SENSE_COMMON,1505190,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1505190,"humanities
+letters",,,,,,,,
+SENSE_POL,1505190,"nauki humanistyczne
+nauki literackie",,,,,,,,
 END,1505190,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -714610,13 +714619,6 @@ what (a) ...!
 how ... would ...!","paired with adverbs such as なんて, どんなに, etc.; indicates exclamation",,,,,,,
 SENSE_POL,1928670,"jak ...!
 co ...!","w połączeniu z przysłówkami takimi jak なんて, どんなに itp.; wyraża okrzyk",,,,,,,
-SENSE_COMMON,1928670,,,"expressions (phrases, clauses, etc.)",,,,,,
-SENSE_ENG,1928670,"even if
-whether ... or ...
-no matter (whether)","as ～が or ～と, also repeatedly; indicates concessive condition",,,,,,,
-SENSE_POL,1928670,"nawet jeśli
-czy ... czy ...
-niezależnie od tego (czy)","jako ～が lub ～と, również wielokrotnie, wskazuje stan skłonny do ustępowania",,,,,,,
 SENSE_COMMON,1928670,,,interjection (kandoushi),,,colloquial,,,
 SENSE_ENG,1928670,"I bet
 yeah
@@ -938720,13 +938722,13 @@ END,2823210,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2736380,,,,,,,,,
 KANJI,2736380,河伯,,,,,,,,
-KANJI,2736380,河郎,,,,,,,,
-READING,2736380,HIRAGANA,かはく,kahaku,-,河伯,,,,
-READING,2736380,HIRAGANA,かわろう,kawarou,-,,,,,
-SENSE_COMMON,2736380,,,noun (common) (futsuumeishi),see|-|1193540|1|河童|-|河童[1],,,,,
-SENSE_ENG,2736380,kappa (mythical water-dwelling creature),,,,,,,,
-SENSE_POL,2736380,kappa,mityczne stworzenie zamieszkujące wodę,,,,,,,
-SENSE_COMMON,2736380,,かはく,noun (common) (futsuumeishi),,,,,,
+READING,2736380,HIRAGANA,かはく,kahaku,-,,,,,
+SENSE_COMMON,2736380,,,noun (common) (futsuumeishi),see|-|1193540|1|河童|-|河童[1],,archaic,,,
+SENSE_ENG,2736380,"kappa
+mythical water-dwelling creature|expl",,,,,,,,
+SENSE_POL,2736380,"kappa
+mityczne stworzenie zamieszkujące wodę|expl",,,,,,,,
+SENSE_COMMON,2736380,,,noun (common) (futsuumeishi),,,archaic,,,
 SENSE_ENG,2736380,river god,,,,,,,,
 SENSE_POL,2736380,bóg rzeki,,,,,,,,
 END,2736380,,,,,,,,,
@@ -1069698,12 +1069700,14 @@ BEGIN,1139060,,,,,,,,,
 READING,1139060,KATAKANA,ラストスパート,rasuto supaato,-,,,gai1,,
 READING,1139060,KATAKANA,ラスト・スパート,rasuto supaato,-,,,,,
 SENSE_COMMON,1139060,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1139060,"final push
+SENSE_ENG,1139060,"last spurt
+final push
 last stretch
 home stretch
 final spurt",,,,,,,,
 SENSE_POL,1139060,"ostatni zryw
 ostatni wysiłek
+ostatnia prosta
 ostatnie przyspieszenie
 ostatnia prosta przed metą
 ostatnia część wyścigu lub okresu czasu, w której daje się z siebie wszystko",ang: last spurt,,,,,,,
@@ -1385745,13 +1385749,11 @@ END,1780030,,,,,,,,,
 BEGIN,1219320,,,,,,,,,
 KANJI,1219320,奇遇,,,,,,,,
 READING,1219320,HIRAGANA,きぐう,kiguu,-,,,,,
-SENSE_COMMON,1219320,,,"adjectival nouns or quasi-adjectives (keiyodoshi)
-nouns which may take the genitive case particle 'no'
-noun (common) (futsuumeishi)",,,,,,
+SENSE_COMMON,1219320,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1219320,"unexpected meeting
-coincidence",,,,,,,,
+meeting by coincidence",,,,,,,,
 SENSE_POL,1219320,"nieoczekiwane spotkanie
-zbieg okoliczności",,,,,,,,
+spotkanie przez przypadek",,,,,,,,
 END,1219320,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1466934,7 +1466936,7 @@ END,2827303,,,,,,,,,
 BEGIN,2068710,,,,,,,,,
 KANJI,2068710,虚学,,,,,,,,
 READING,2068710,HIRAGANA,きょがく,kyogaku,-,,,,,
-SENSE_COMMON,2068710,,,noun (common) (futsuumeishi),see|-|1505190|-|文学|-|文学,,,,,
+SENSE_COMMON,2068710,,,noun (common) (futsuumeishi),see|-|1505190|1|文学|-|文学[1],,,,,
 SENSE_ENG,2068710,"the soft sciences (social science, humanities, etc.)",,,,,,,,
 SENSE_POL,2068710,nauki społeczne,,,,,,,,
 END,2068710,,,,,,,,,
@@ -1480023,17 +1480025,27 @@ nf40",,,,,,
 READING,1427870,HIRAGANA,はりきる,hari kiru,-,,,"ichi1
 news2
 nf40",,
-SENSE_COMMON,1427870,,,Godan verb with 'ru' ending,,,,,,
+SENSE_COMMON,1427870,,,"Godan verb with 'ru' ending
+intransitive verb",,,,,,
 SENSE_ENG,1427870,"to be in high spirits
-to be full of vigor (vigour)
+to be full of vigour
 to be enthusiastic
-to be eager
-to stretch to breaking point",,,,,,,,
+to be eager",,,,,,,,
 SENSE_POL,1427870,"być w świetnym nastroju
 tryskać energią
 być pełnym entuzjazmu
-z zapałem zabierać się do czegoś
+z zapałem zabierać się do czegoś",,,,,,,,
+SENSE_COMMON,1427870,,,"Godan verb with 'ru' ending
+intransitive verb",,,,,,
+SENSE_ENG,1427870,to be stretched taut,,,,,,,,
+SENSE_POL,1427870,"być rozciągniętym na siłę
 napinać się do granic możliwości",,,,,,,,
+SENSE_COMMON,1427870,,,"Godan verb with 'ru' ending
+intransitive verb",,,,,,
+SENSE_ENG,1427870,"to feel tense
+to be on edge",,,,,,,,
+SENSE_POL,1427870,"czuć się spiętym
+być na krawędzi",,,,,,,,
 END,1427870,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2176947,7 +2176959,7 @@ END,1396030,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1397560,,,,,,,,,
 KANJI,1397560,組み伏せる,,,,,,,,
-KANJI,1397560,組伏せる,,,,,,,,
+KANJI,1397560,組伏せる,search-only kanji form,,,,,,,
 READING,1397560,HIRAGANA,くみふせる,kumi fuseru,-,,,,,
 SENSE_COMMON,1397560,,,"Ichidan verb
 transitive verb",,,,,,
