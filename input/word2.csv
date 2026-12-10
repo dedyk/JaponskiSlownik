@@ -1,4 +1,4 @@
-HEADER,1.10,2026-12-09,,,,,,,,
+HEADER,1.10,2026-12-10,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -4878,6 +4878,14 @@ księgozbiór",,,,,,,,
 SENSE_COMMON,1505340,,,noun (common) (futsuumeishi),see|-|1505360|-|文庫本|ぶんこぼん|文庫本(ぶんこぼん),,abbreviation,,,
 SENSE_ENG,1505340,paperback book,,,,,,,,
 SENSE_POL,1505340,książka w miękkiej oprawie,,,,,,,,
+SENSE_COMMON,1505340,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1505340,"stationery box
+box for papers and writing implements",,,,,,,,
+SENSE_POL,1505340,"pudełko na artykuły papiernicze
+pudełko na dokumenty i przybory do pisania",,,,,,,,
+SENSE_COMMON,1505340,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1505340,book series in a uniform format (esp. inexpensive paperbacks),,,,,,,,
+SENSE_POL,1505340,seria książek w jednolitym formacie,zwłaszcza niedrogie wydania w miękkiej oprawie,,,,,,,
 END,1505340,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -142162,9 +142170,19 @@ nf10",,
 SENSE_COMMON,1451260,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
 transitive verb",,,,,,
-SENSE_ENG,1451260,"mobilization
-mobilisation",,,,,,,,
-SENSE_POL,1451260,mobilizacja,np. wojsk,,,,,,,
+SENSE_ENG,1451260,"mobilization (of troops, resources, etc.)
+mobilisation
+rallying (people)
+calling together",,,,,,,,
+SENSE_POL,1451260,"mobilizacja (wojsk, zasobów itp.)
+gromadzenie (ludzi)
+zwołanie",,,,,,,,
+SENSE_COMMON,1451260,,,"noun (common) (futsuumeishi)
+noun or participle which takes the aux. verb suru
+transitive verb",,,,,,
+SENSE_ENG,1451260,"drawing (an audience)
+attracting (spectators)",,,,,,,,
+SENSE_POL,1451260,przyciąganie,"publiczności, widzów",,,,,,,
 END,1451260,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -312828,6 +312846,14 @@ principle",,,,,,,,
 SENSE_POL,1522170,"standard
 norma
 podstawa",,,,,,,,
+SENSE_COMMON,1522170,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1522170,monetary standard,,,,,,,,
+SENSE_POL,1522170,standard monetarny,,,,,,,,
+SENSE_COMMON,1522170,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1522170,"former rank
+former position",,,,,,,,
+SENSE_POL,1522170,"poprzednia ranga
+poprzednie stanowisko",,,,,,,,
 END,1522170,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -314364,8 +314390,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-09,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-09,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-10,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-10,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -440579,8 +440605,7 @@ END,2485250,,,,,,,,,
 BEGIN,1000360,,,,,,,,,
 READING,1000360,HIRAGANA,あっさり,assari,-,,,ichi1,,
 READING,1000360,KATAKANA,アッサリ,assari,-,,,,,
-SENSE_COMMON,1000360,,,"adverb (fukushi)
-adverb taking the 'to' particle
+SENSE_COMMON,1000360,,,"adverb taking the 'to' particle
 noun or participle which takes the aux. verb suru",,,onomatopoeic or mimetic word,,,
 SENSE_ENG,1000360,"easily
 readily
@@ -440593,14 +440618,18 @@ bezproblemowo
 bez trudu
 żwawo
 stanowczo (odmówić)",,,,,,,,
-SENSE_COMMON,1000360,,,"adverb (fukushi)
-adverb taking the 'to' particle
+SENSE_COMMON,1000360,,,"adverb taking the 'to' particle
 noun or participle which takes the aux. verb suru",,,onomatopoeic or mimetic word,,,
 SENSE_ENG,1000360,"lightly (seasoned food, applied make-up, etc.)
 plainly
 simply",,,,,,,,
 SENSE_POL,1000360,"lekko (przyprawiając jedzenie, nakładając makijaż itp.)
 zwyczajnie",,,,,,,,
+SENSE_COMMON,1000360,,,"adverb taking the 'to' particle
+noun or participle which takes the aux. verb suru",,,onomatopoeic or mimetic word,,,
+SENSE_ENG,1000360,"unfussy
+not inclined to dwell on things",,,,,,,,
+SENSE_POL,1000360,???,,,,,,,,
 END,1000360,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -583091,8 +583120,6 @@ END,1013940,,,,,,,,,
 BEGIN,1013970,,,,,,,,,
 READING,1013970,KATAKANA,アイス,aisu,-,,,"gai1
 ichi1",,
-COMMON,1013970,"-|-|eng|ice
--|-|ger|Eis",,,,,,,,
 SENSE_COMMON,1013970,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1013970,ice,,,,,,,,
 SENSE_POL,1013970,lód,ang: ice,,,,,,,
@@ -596331,7 +596358,7 @@ BEGIN,2065060,,,,,,,,,
 READING,2065060,HIRAGANA,もたつく,motatsuku,-,,,,,
 READING,2065060,KATAKANA_HIRAGANA,モタつく,motatsuku,-,,,,,
 SENSE_COMMON,2065060,,,"Godan verb with 'ku' ending
-intransitive verb",see|-|1012600|-|-|もたもた|もたもた,,,,,
+intransitive verb",see|-|1012600|1|-|もたもた|もたもた[1],,,,,
 SENSE_ENG,2065060,"to be slow
 to not make progress
 to be inefficient",,,,,,,,
@@ -793675,10 +793702,10 @@ END,2840968,,,,,,,,,
 BEGIN,1421390,,,,,,,,,
 KANJI,1421390,地頭,,,,,,,,
 READING,1421390,HIRAGANA,じとう,jitou,-,,,,,
-SENSE_COMMON,1421390,,,noun (common) (futsuumeishi),,,,,,
+SENSE_COMMON,1421390,,,noun (common) (futsuumeishi),,,historical term,,,
 SENSE_ENG,1421390,lord of a manor,,,,,,,,
 SENSE_POL,1421390,władca dworu,,,,,,,,
-SENSE_COMMON,1421390,,,noun (common) (futsuumeishi),,,,,,
+SENSE_COMMON,1421390,,,noun (common) (futsuumeishi),,,historical term,,,
 SENSE_ENG,1421390,estate steward,,,,,,,,
 SENSE_POL,1421390,zarządca nieruchomości,,,,,,,,
 END,1421390,,,,,,,,,
@@ -868915,6 +868942,12 @@ SENSE_ENG,1285870,"to engrave
 to carve out",,,,,,,,
 SENSE_POL,1285870,"grawerować
 wyrzynać",,,,,,,,
+SENSE_COMMON,1285870,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1285870,"to fix firmly (in one's memory)
+to carve (e.g. words) into one's heart",,,,,,,,
+SENSE_POL,1285870,"utrwalić (w pamięci)
+wyryć (np. słowa) w sercu",,,,,,,,
 END,1285870,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1030480,6 +1030513,12 @@ SENSE_COMMON,1146110,,,noun (common) (futsuumeishi),see|-|1443380|-|電子レン
 SENSE_ENG,1146110,microwave oven,,,,,,,,
 SENSE_POL,1146110,"kuchenka mikrofalowa
 mikrofalówka",,,,,,,,
+SENSE_COMMON,1146110,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1146110,"range
+scope
+extent",,,,,,,,
+SENSE_POL,1146110,"zasięg
+zakres",,,,,,,,
 END,1146110,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1238397,12 +1238436,11 @@ SENSE_COMMON,1477560,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
 transitive verb
 intransitive verb",see|-|1329810|-|受信|-|受信,,,,,
-SENSE_ENG,1477560,"dispatch
-despatch
-transmission
-submission",,,,,,,,
-SENSE_POL,1477560,"wysyłanie
-przesyłanie
+SENSE_ENG,1477560,"transmitting (a signal, message)
+sending (a telegram)
+dispatching",,,,,,,,
+SENSE_POL,1477560,"przesyłanie (sygnału, wiadomości)
+wysyłanie (telegramu)
 transmisja",,,,,,,,
 SENSE_COMMON,1477560,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
@@ -1257168,10 +1257206,15 @@ SENSE_COMMON,1362160,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
 transitive verb
 nouns which may take the genitive case particle 'no'",,,,,,
-SENSE_ENG,1362160,"new building
+SENSE_ENG,1362160,"building (e.g. a new house)
 new construction",,,,,,,,
+SENSE_POL,1362160,"budowanie (np. nowego domu)
+nowa konstrukcja budowlana",,,,,,,,
+SENSE_COMMON,1362160,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1362160,"new building
+newly-built house",,,,,,,,
 SENSE_POL,1362160,"nowy budynek
-nowa konstrukcja",,,,,,,,
+nowo wybudowany dom",,,,,,,,
 END,1362160,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1260683,6 +1260726,12 @@ SENSE_POL,1012600,"niewydajny
 nieskuteczny
 wolny
 powolny",,,,,,,,
+SENSE_COMMON,1012600,,,noun (common) (futsuumeishi),,,"onomatopoeic or mimetic word
+rare term",,,
+SENSE_ENG,1012600,"delay
+lack of progress",,,,,,,,
+SENSE_POL,1012600,"opóźnienie
+brak postępów",,,,,,,,
 END,1012600,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1406708,11 +1406757,12 @@ END,2862920,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2862924,,,,,,,,,
-KANJI,2862924,悪口,,ichi1,,,,,,
-READING,2862924,HIRAGANA,あっこう,akkou,-,,,ichi1,,
+KANJI,2862924,悪口,,ichi2,,,,,,
+KANJI,2862924,惡口,search-only kanji form,,,,,,,
+READING,2862924,HIRAGANA,あっこう,akkou,-,,,ichi2,,
 SENSE_COMMON,2862924,,,"noun (common) (futsuumeishi)
 noun or participle which takes the aux. verb suru
-intransitive verb",,,dated term,,,
+intransitive verb",,,formal or literary term,,,
 SENSE_ENG,2862924,"(verbal) abuse
 name-calling
 abusive language
@@ -2126628,7 +2126678,7 @@ END,1463570,,,,,,,,,
 BEGIN,2872022,,,,,,,,,
 READING,2872022,KATAKANA,ドパガキ,dopagaki,-,,,,,
 SENSE_COMMON,2872022,,,noun (common) (futsuumeishi),,,"Internet slang
-derogatory
+jocular, humorous term
 abbreviation",,,
 SENSE_ENG,2872022,"iPad kid
 child with an extremely short attention span (due to overconsumption of short-form content)
