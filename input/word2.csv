@@ -1,4 +1,4 @@
-HEADER,1.10,2026-12-10,,,,,,,,
+HEADER,1.10,2026-12-11,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -314390,8 +314390,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-10,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-10,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-11,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-11,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -316654,16 +316654,15 @@ BEGIN,1588770,,,,,,,,,
 KANJI,1588770,延々,,"news2
 nf31
 spec1",,,,,,
-KANJI,1588770,延延,,,,,,,,
 KANJI,1588770,蜿蜒,rarely used kanji form,,,,,,,
 KANJI,1588770,蜿蜿,rarely used kanji form,,,,,,,
+KANJI,1588770,延延,search-only kanji form,,,,,,,
 KANJI,1588770,蜿々,search-only kanji form,,,,,,,
 KANJI,1588770,蜒々,search-only kanji form,,,,,,,
 READING,1588770,HIRAGANA,えんえん,en' en,-,,,"news2
 nf31
 spec1",,
-SENSE_COMMON,1588770,"延々
-延延",,"adverb taking the 'to' particle
+SENSE_COMMON,1588770,延々,,"adverb taking the 'to' particle
 'taru' adjective",,,,,,
 SENSE_ENG,1588770,"endlessly
 continuously
@@ -442980,6 +442979,11 @@ wielka ochota do zrobienia czegoś
 niecierpliwy
 chętny
 ochoczy",,,,,,,,
+SENSE_COMMON,1000980,,,"adverb (fukushi)
+adverb taking the 'to' particle
+noun or participle which takes the aux. verb suru",,,onomatopoeic or mimetic word,,,
+SENSE_ENG,1000980,itching and aching (e.g. of a wound),,,,,,,,
+SENSE_POL,1000980,swędzenie i ból,np. rany,,,,,,,
 END,1000980,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -540156,17 +540160,21 @@ END,1598000,,,,,,,,,
 BEGIN,1281700,,,,,,,,,
 KANJI,1281700,行き交う,,"news2
 nf43",,,,,,
-KANJI,1281700,行交う,,,,,,,,
 KANJI,1281700,行きかう,,,,,,,,
-READING,1281700,HIRAGANA,ゆきかう,yuki kau,-,,,,,
-READING,1281700,HIRAGANA,いきかう,iki kau,-,,,"news2
+KANJI,1281700,行交う,search-only kanji form,,,,,,,
+READING,1281700,HIRAGANA,ゆきかう,yuki kau,-,,,"news2
 nf43",,
+READING,1281700,HIRAGANA,いきかう,iki kau,-,,,,,
 SENSE_COMMON,1281700,,,"Godan verb with 'u' ending
 intransitive verb",,,,,,
 SENSE_ENG,1281700,"to come and go
 to go back and forth",,,,,,,,
 SENSE_POL,1281700,"przychodzić i odchodzić
 iść tam i z powrotem",,,,,,,,
+SENSE_COMMON,1281700,,,"Godan verb with 'u' ending
+intransitive verb",,,,,,
+SENSE_ENG,1281700,to visit each other,,,,,,,,
+SENSE_POL,1281700,odwiedzać się nawzajem,,,,,,,,
 END,1281700,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -778300,16 +778308,27 @@ odkurzać",,,,,,,,
 SENSE_COMMON,2829135,,,"Godan verb with 'ku' ending
 transitive verb",,,word usually written using kana alone,,,
 SENSE_ENG,2829135,"to slap
-to hit (with the palm)",,,,,,,,
+to hit (with the palm)
+to swat",,,,,,,,
 SENSE_POL,2829135,"policzkować
 uderzyć (dłonią)
+pacnąć
 klepnąć
 dać klapsa",,,,,,,,
 SENSE_COMMON,2829135,,,"Godan verb with 'ku' ending
 transitive verb",,,word usually written using kana alone,,,
-SENSE_ENG,2829135,to use up money,,,,,,,,
+SENSE_ENG,2829135,"to use up (money)
+to empty (one's pockets)
+to spend all of",,,,,,,,
 SENSE_POL,2829135,"wykorzystać pieniądze
-zużyć pieniądze",,,,,,,,
+zużyć pieniądze
+wydać pieniądze
+wydać wszystko
+opróżnić kieszenie",,,,,,,,
+SENSE_COMMON,2829135,,,"Godan verb with 'ku' ending
+transitive verb",,sumo,,,,
+SENSE_ENG,2829135,to slap down (an opponent),,,,,,,,
+SENSE_POL,2829135,???,przeciwnika,,,,,,,
 END,2829135,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -877383,7 +877402,7 @@ BEGIN,2037030,,,,,,,,,
 KANJI,2037030,交う,,,,,,,,
 READING,2037030,HIRAGANA,かう,kau,-,,,,,
 SENSE_COMMON,2037030,,,"suffix
-Godan verb with 'u' ending","see|-|1281700|-|行き交う|-|行き交う
+Godan verb with 'u' ending","see|-|1281700|1|行き交う|-|行き交う[1]
 see|-|1485310|-|飛び交う|-|飛び交う",,,,,
 SENSE_ENG,2037030,"to pass each other
 to brush past each other
@@ -1108044,7 +1108063,9 @@ END,1541390,,,,,,,,,
 BEGIN,1408720,,,,,,,,,
 KANJI,1408720,打ち切る,,"news1
 nf17",,,,,,
-KANJI,1408720,打切る,,,,,,,,
+KANJI,1408720,打切る,search-only kanji form,,,,,,,
+KANJI,1408720,打ちきる,search-only kanji form,,,,,,,
+KANJI,1408720,うち切る,search-only kanji form,,,,,,,
 READING,1408720,HIRAGANA,うちきる,uchi kiru,-,,,"news1
 nf17",,
 SENSE_COMMON,1408720,,,"Godan verb with 'ru' ending
@@ -1108060,6 +1108081,19 @@ zaniechać
 anulować
 zaprzestać
 kończyć",,,,,,,,
+SENSE_COMMON,1408720,,,"Godan verb with 'ru' ending
+transitive verb",,,,,,
+SENSE_ENG,1408720,"to cut through with a blow
+to chop off
+to sever",,,,,,,,
+SENSE_POL,1408720,"przeciąć jednym ciosem
+odciąć
+oddzielić",,,,,,,,
+SENSE_COMMON,1408720,,,"Godan verb with 'ru' ending
+transitive verb",,go (game),,,,
+SENSE_ENG,1408720,to play (a game) to the end,,,,,,,,
+SENSE_POL,1408720,"grać (w grę) do samego końca
+dograć do samego końca",,,,,,,,
 END,1408720,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1514332,13 +1514366,21 @@ READING,1696990,HIRAGANA,くみあげる,kumi ageru,-,,,"news2
 nf42",,
 SENSE_COMMON,1696990,,,"Ichidan verb
 transitive verb",,,,,,
-SENSE_ENG,1696990,"to compose
+SENSE_ENG,1696990,"to finish assembling
 to put together",,,,,,,,
-SENSE_POL,1696990,"tworzyć
-komponować
-złożyć
-łączyć
+SENSE_POL,1696990,"zakończyć montaż
+złożyć razem
 poskładać",,,,,,,,
+SENSE_COMMON,1696990,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1696990,"to build up (a tower, scaffolding, etc.)",,,,,,,,
+SENSE_POL,1696990,"budować
+wznosić","np. wieżę, rusztowanie itp.",,,,,,,
+SENSE_COMMON,1696990,,,"Ichidan verb
+transitive verb",,printing,,,,
+SENSE_ENG,1696990,to finish setting (type),,,,,,,,
+SENSE_POL,1696990,"zakończyć układ druku
+???",,,,,,,,
 END,1696990,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1755217,13 +1755259,21 @@ END,2831044,,,,,,,,,
 BEGIN,1358250,,,,,,,,,
 KANJI,1358250,食い入る,,"news2
 nf32",,,,,,
-KANJI,1358250,食入る,,,,,,,,
+KANJI,1358250,食入る,search-only kanji form,,,,,,,
 READING,1358250,HIRAGANA,くいいる,kui iru,-,,,"news2
 nf32",,
 SENSE_COMMON,1358250,,,"Godan verb with 'ru' ending
 intransitive verb",,,,,,
-SENSE_ENG,1358250,to eat into,,,,,,,,
-SENSE_POL,1358250,wżerać się w,,,,,,,,
+SENSE_ENG,1358250,"to eat into (e.g. a rope into one's arms)
+to wear into",,,,,,,,
+SENSE_POL,1358250,"wżerać się w
+wgryzać się",np. lina w ramiona,,,,,,,
+SENSE_COMMON,1358250,,,"Godan verb with 'ru' ending
+intransitive verb",see|-|2774690|-|食い入るように|-|食い入るように,,,,,
+SENSE_ENG,1358250,"to gaze intently (at)
+to stare",oft. as ～よう（に）,,,,,,,
+SENSE_POL,1358250,"wpatrywać się uważnie (w coś)
+gapić się",często jako ～よう（に）,,,,,,,
 END,1358250,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2079373,7 +2079423,7 @@ KANJI,2832435,組み上る,search-only kanji form,,,,,,,
 KANJI,2832435,くみ上がる,search-only kanji form,,,,,,,
 READING,2832435,HIRAGANA,くみあがる,kumi agaru,-,,,,,
 SENSE_COMMON,2832435,,,"Godan verb with 'ru' ending
-intransitive verb",see|-|1696990|-|組み上げる|くみあげる|組み上げる(くみあげる),,,,,
+intransitive verb",see|-|1696990|1|組み上げる|くみあげる|組み上げる(くみあげる)[1],,,,,
 SENSE_ENG,2832435,"to be set up (completely)
 to be put together
 to be composed (e.g. type)",,,,,,,,
