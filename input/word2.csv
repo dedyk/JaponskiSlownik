@@ -1,4 +1,4 @@
-HEADER,1.10,2026-12-11,,,,,,,,
+HEADER,1.10,2026-12-12,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -17794,6 +17794,12 @@ drums
 drum kit",,,,,,,,
 SENSE_POL,1088890,"bęben
 perkusja",ang: drum,,,,,,,
+SENSE_COMMON,1088890,,,noun (common) (futsuumeishi),,mechanical engineering,,,,
+SENSE_ENG,1088890,drum (cylindrical machine part),,,,,,,,
+SENSE_POL,1088890,bęben,cylindryczna część maszyny,,,,,,,
+SENSE_COMMON,1088890,,,noun (common) (futsuumeishi),,architecture,,,,
+SENSE_ENG,1088890,drum (wall supporting a dome),,,,,,,,
+SENSE_POL,1088890,bęben,ściana podtrzymująca kopułę,,,,,,,
 END,1088890,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -314390,8 +314396,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-11,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-11,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-12,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-12,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1019423,7 +1019429,7 @@ END,1128500,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1128750,,,,,,,,,
 READING,1128750,KATAKANA,マニア,mania,-,,,gai1,,
-READING,1128750,KATAKANA,マニヤ,maniya,-,,,,,
+READING,1128750,KATAKANA,マニヤ,maniya,-,,rarely used kana form,,,
 SENSE_COMMON,1128750,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1128750,enthusiast,,,,,,,,
 SENSE_POL,1128750,"entuzjasta
@@ -1506156,7 +1506162,8 @@ END,1446920,,,,,,,,,
 BEGIN,1447020,,,,,,,,,
 KANJI,1447020,投げ込む,,"news1
 nf21",,,,,,
-KANJI,1447020,投げこむ,,,,,,,,
+KANJI,1447020,投げこむ,search-only kanji form,,,,,,,
+KANJI,1447020,投込む,search-only kanji form,,,,,,,
 READING,1447020,HIRAGANA,なげこむ,nage komu,-,,,"news1
 nf21",,
 SENSE_COMMON,1447020,,,"Godan verb with 'mu' ending
@@ -1506164,6 +1506171,10 @@ transitive verb",,,,,,
 SENSE_ENG,1447020,to throw into,,,,,,,,
 SENSE_POL,1447020,"rzucać do
 wrzucić do",,,,,,,,
+SENSE_COMMON,1447020,,,"Godan verb with 'mu' ending
+transitive verb",,baseball,,,,
+SENSE_ENG,1447020,to throw a large number of pitches (in practice),,,,,,,,
+SENSE_POL,1447020,wykonać dużą liczbę rzutów,podczas treningu,,,,,,,
 END,1447020,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1660759,11 +1660770,12 @@ BEGIN,1719180,,,,,,,,,
 KANJI,1719180,狂言回し,,,,,,,,
 KANJI,1719180,狂言廻し,,,,,,,,
 READING,1719180,HIRAGANA,きょうげんまわし,kyougen mawashi,-,,,,,
+SENSE_COMMON,1719180,,,noun (common) (futsuumeishi),,kabuki,,,,
+SENSE_ENG,1719180,supporting character who moves the plot along,,,,,,,,
+SENSE_POL,1719180,"postać drugoplanowa, która napędza akcję",,,,,,,,
 SENSE_COMMON,1719180,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1719180,"supporting, but indispensable role
-major supporting role",,,,,,,,
-SENSE_POL,1719180,"drugoplanowa, ale niezbędna rola
-główna rola drugoplanowa",,,,,,,,
+SENSE_ENG,1719180,person who directs events behind the scenes,,,,,,,,
+SENSE_POL,1719180,"osoba, która kieruje wydarzeniami za kulisami",,,,,,,,
 END,1719180,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2127617,10 +2127629,26 @@ READING,1494360,HIRAGANA,ふえて,fuete,-,,,"news2
 nf43",,
 SENSE_COMMON,1494360,,,"adjectival nouns or quasi-adjectives (keiyodoshi)
 noun (common) (futsuumeishi)",,,,,,
-SENSE_ENG,1494360,"weak point
-unskillfulness",,,,,,,,
-SENSE_POL,1494360,"słaby punkt
-brak umiejętności",,,,,,,,
+SENSE_ENG,1494360,"unskillful
+unskilled
+inexpert
+poor
+weak
+bad (at)",,,,,,,,
+SENSE_POL,1494360,"nieumiejętny
+niewykwalifikowany
+niedoświadczony
+słaby
+niewystarczający
+kiepski (w czymś)",,,,,,,,
+SENSE_COMMON,1494360,,,"adjectival nouns or quasi-adjectives (keiyodoshi)
+noun (common) (futsuumeishi)",,,,,,
+SENSE_ENG,1494360,"disliked
+not to one's liking
+distasteful",,,,,,,,
+SENSE_POL,1494360,"nielubiany
+nie w czyimś guście
+nieprzyjemny",,,,,,,,
 END,1494360,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2297143,8 +2297171,8 @@ KANJI,2873514,突ん,,,,,,,,
 READING,2873514,HIRAGANA_EXCEPTION,つっ,tsu,-,突っ,,,,
 READING,2873514,HIRAGANA,つん,tsun,-,突ん,,,,
 SENSE_COMMON,2873514,,,prefix,see|-|1456950|1|突っ走る|-|突っ走る[1],,,,,
-SENSE_ENG,2873514,adds force or emphasis to a following verb|expl,,,,,,,,
-SENSE_POL,2873514,nadaje siłę lub podkreśla znaczenie następującego po nim czasownika|expl,,,,,,,,
+SENSE_ENG,2873514,adds force or emphasis to the following verb,,,,,,,,
+SENSE_POL,2873514,nadaje siłę lub podkreśla znaczenie następującego po nim czasownika,,,,,,,,
 END,2873514,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
