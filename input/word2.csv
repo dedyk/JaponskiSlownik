@@ -1,4 +1,4 @@
-HEADER,1.10,2026-12-13,,,,,,,,
+HEADER,1.10,2026-12-14,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -314404,8 +314404,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-13,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-13,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-14,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-14,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -559359,11 +559359,10 @@ SENSE_COMMON,1116100,,"プリプリ
 ぷりぷり","adverb (fukushi)
 adverb taking the 'to' particle
 noun or participle which takes the aux. verb suru",,,onomatopoeic or mimetic word,,,
-SENSE_ENG,1116100,"plump
-tender",,,,,,,,
-SENSE_POL,1116100,"pulchny
-puszysty
-miękki",,,,,,,,
+SENSE_ENG,1116100,"firm and springy (e.g. of shrimp)
+plump and chewy",,,,,,,,
+SENSE_POL,1116100,"jędrne i sprężyste (np. krewetki)
+pulchne i ciągnące się",,,,,,,,
 END,1116100,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -610539,14 +610538,29 @@ READING,1519210,HIRAGANA,わすれる,wasureru,-,,,ichi1,,
 SENSE_COMMON,1519210,,,"Ichidan verb
 transitive verb",,,,,,
 SENSE_ENG,1519210,"to forget
-to leave carelessly
-to be forgetful of
 to forget about
-to forget (an article)",,,,,,,,
+to fail to remember",,,,,,,,
 SENSE_POL,1519210,"zapomnieć
 zapominać
 umknąć z pamięci
-być zapominalski",,,,,,,,
+nie pamiętać",,,,,,,,
+SENSE_COMMON,1519210,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1519210,"to leave behind (an umbrella, wallet, etc.)",,,,,,,,
+SENSE_POL,1519210,zostawić,"parasol, portfel itp.",,,,,,,
+SENSE_COMMON,1519210,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1519210,"to ignore
+to fail to think of",,,,,,,,
+SENSE_POL,1519210,"ignorować
+nie pomyśleć o",,,,,,,,
+SENSE_COMMON,1519210,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1519210,"to be unconscious (of)
+to be distracted",,,,,,,,
+SENSE_POL,1519210,"nie zdawać sobie sprawy z (czegoś)
+być nieświadomy
+być rozkojarzony",,,,,,,,
 END,1519210,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -611609,14 +611623,12 @@ BEGIN,1329590,,,,,,,,,
 KANJI,1329590,受ける,,"ichi1
 news1
 nf16",,,,,,
-KANJI,1329590,請ける,,"news1
-nf24",,,,,,
-KANJI,1329590,承ける,,,,,,,,
-KANJI,1329590,享ける,,,,,,,,
+KANJI,1329590,請ける,rarely used kanji form,,,,,,,
+KANJI,1329590,承ける,rarely used kanji form,,,,,,,
+KANJI,1329590,享ける,rarely used kanji form,,,,,,,
 READING,1329590,HIRAGANA,うける,ukeru,-,,,"ichi1
 news1
-nf16
-nf24",,
+nf16",,
 READING,1329590,KATAKANA_EXCEPTION,ウケる,ukeru,NO_KANJI,,,,,
 SENSE_COMMON,1329590,,,"Ichidan verb
 transitive verb",,,,,,
@@ -611632,8 +611644,11 @@ SENSE_POL,1329590,"łapać
 chwytać",np. piłkę,,,,,,,
 SENSE_COMMON,1329590,,,"Ichidan verb
 transitive verb",,,,,,
-SENSE_ENG,1329590,"to be struck by (wind, waves, sunlight, etc.)",,,,,,,,
-SENSE_POL,1329590,być uderzonym,"np. przez wiatr, wale, światło słoneczne i etc",,,,,,,
+SENSE_ENG,1329590,"to be struck by (wind, waves, sunlight, etc.)
+to take",,,,,,,,
+SENSE_POL,1329590,"być uderzonym
+być narażonym na działanie
+przyjąć","np. przez wiatr, fale, światło słoneczne i etc",,,,,,,
 SENSE_COMMON,1329590,,,"Ichidan verb
 transitive verb",,,,,,
 SENSE_ENG,1329590,"to sustain (damage)
@@ -611647,20 +611662,44 @@ odczuwać (np. wpływ)",,,,,,,,
 SENSE_COMMON,1329590,,,"Ichidan verb
 transitive verb",,,,,,
 SENSE_ENG,1329590,"to undergo (e.g. surgery)
-to take (a test)
-to accept (a challenge)",,,,,,,,
+to take (a test, an order, etc.)
+to accept (a request, challenge, offer, etc.)
+to take on",,,,,,,,
 SENSE_POL,1329590,"poddać się (np. operacji)
 przechodzić (np. operację)
+podjąć się
 zdawać egzamin
 przystępować do egzaminu
 przystępować do rozmowy kwalifikacyjnej
 przechodzić próbę
 przejść próbę
-podejmować wyzwanie",,,,,,,,
+podejmować wyzwanie
+przyjąć (prośbę, wyzwanie, ofertę itp.)",,,,,,,,
 SENSE_COMMON,1329590,,,"Ichidan verb
 transitive verb",,,,,,
-SENSE_ENG,1329590,"to be given (e.g. life, talent)","esp. 受ける, 享ける",,,,,,,
-SENSE_POL,1329590,otrzymać,"np. życie, talent, szczególnie 受ける, 享ける",,,,,,,
+SENSE_ENG,1329590,"to be given (e.g. life, talent)
+to be bestowed with (e.g. a price)",,,,,,,,
+SENSE_POL,1329590,otrzymać,"np. życie, talent, cenę i etc",,,,,,,
+SENSE_COMMON,1329590,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1329590,"to follow
+to succeed (e.g. one's parents)
+to continue (a bloodline)
+to inherit (e.g. a trait) from",esp. 承ける if in kanji,,,,,,,
+SENSE_POL,1329590,"podążać za
+następować po
+pochodzić od
+pójść w ślady (np. rodziców)
+kontynuować (linię rodową)
+odziedziczyć (np. cechę) po","szczególnie 承ける, gdy pisane w kanji",,,,,,,
+SENSE_COMMON,1329590,,,"Ichidan verb
+intransitive verb",,,word usually written using kana alone,,,
+SENSE_ENG,1329590,"to be well-received
+to become popular
+to go down well",esp. ウケる,,,,,,,
+SENSE_POL,1329590,"być dobrze przyjętym
+stać się popularnym
+odnieść sukces",szczególnie ウケる,,,,,,,
 SENSE_COMMON,1329590,,,"Ichidan verb
 intransitive verb",,,"colloquial
 word usually written using kana alone",,,
@@ -611672,32 +611711,14 @@ uznać za śmieszne
 być rozbawionym (czymś)",szczególnie ウケる,,,,,,,
 SENSE_COMMON,1329590,,,"Ichidan verb
 transitive verb",,,,,,
-SENSE_ENG,1329590,"to follow
-to succeed
-to be descended from","esp. 受ける, 享ける",,,,,,,
-SENSE_POL,1329590,"podążać za
-następować po
-pochodzić od","szczególnie 受ける, 享ける",,,,,,,
-SENSE_COMMON,1329590,,,"Ichidan verb
-transitive verb",,,,,,
-SENSE_ENG,1329590,"to face (south, etc.)",,,,,,,,
-SENSE_POL,1329590,stać twarzą w kierunku,np. południa,,,,,,,
-SENSE_COMMON,1329590,,,"Ichidan verb
-transitive verb",,linguistics,,,,
-SENSE_ENG,1329590,to be modified by,"esp. 受ける, 承ける",,,,,,,
-SENSE_POL,1329590,być modyfikowanym przez,"szczególnie 受ける, 承ける",,,,,,,
+SENSE_ENG,1329590,"to face (e.g. south)
+to turn toward",,,,,,,,
+SENSE_POL,1329590,"skierować się w stronę
+obrócić się w stronę",np. na południe,,,,,,,
 SENSE_COMMON,1329590,,,"Ichidan verb
 transitive verb",see|-|1848040|1|請け出す|-|請け出す[1],,,,,
-SENSE_ENG,1329590,"to obtain (a pawned item, etc.) by paying a fee",esp. 請ける; now primarily used in compound words,,,,,,,
-SENSE_POL,1329590,nabyć (zastawioną rzecz) po uiszczeniu opłaty,"szczególnie 請ける, obecnie głównie używane w złożeniach",,,,,,,
-SENSE_COMMON,1329590,,,"Ichidan verb
-intransitive verb",,,word usually written using kana alone,,,
-SENSE_ENG,1329590,"to be well-received
-to become popular
-to go down well","esp. ウケる, うける",,,,,,,
-SENSE_POL,1329590,"być dobrze przyjętym
-stać się popularnym
-odnieść sukces","szczególnie ウケる, うける",,,,,,,
+SENSE_ENG,1329590,"to obtain (a pawned item, etc.) by paying a fee",esp. 請ける if in kanji; now primarily used in compound words,,,,,,,
+SENSE_POL,1329590,nabyć (zastawioną rzecz) po uiszczeniu opłaty,"szczególnie 請ける, gdy pisane w kanji, obecnie głównie używane w złożeniach",,,,,,,
 SENSE_COMMON,1329590,,,"Ichidan verb
 intransitive verb",,go (game),,,,
 SENSE_ENG,1329590,"to answer (to an opponent's move)
@@ -611705,6 +611726,13 @@ to respond
 to react",,,,,,,,
 SENSE_POL,1329590,"odpowiadać
 reagować",na ruch przeciwnika,,,,,,,
+SENSE_COMMON,1329590,,,"Ichidan verb
+transitive verb",,linguistics,,,,
+SENSE_ENG,1329590,"to be modified by
+to take as a modifier",,,,,,,,
+SENSE_POL,1329590,"być modyfikowanym przez
+zostać zmodyfikowanym przez
+przyjąć jako modyfikator",,,,,,,,
 END,1329590,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -857969,6 +857997,10 @@ SENSE_COMMON,1416100,,,"Godan verb with 'su' ending
 transitive verb",,,,,,
 SENSE_ENG,1416100,"to hammer (pattern, etc.) into metal",,,,,,,,
 SENSE_POL,1416100,wbijać (np. wzór) na metal,,,,,,,,
+SENSE_COMMON,1416100,,,"Godan verb with 'su' ending
+transitive verb",,baseball,,,,
+SENSE_ENG,1416100,to bat in (a run),,,,,,,,
+SENSE_POL,1416100,odbić piłkę,,,,,,,,
 END,1416100,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -966553,7 +966585,7 @@ END,2153620,,,,,,,,,
 BEGIN,2173940,,,,,,,,,
 READING,2173940,HIRAGANA,きりり,kiriri,-,,,,,
 SENSE_COMMON,2173940,,,"adverb (fukushi)
-adverb taking the 'to' particle",see|-|2173930|-|-|きりっと|きりっと,,onomatopoeic or mimetic word,,,
+adverb taking the 'to' particle",see|-|2173930|1|-|きりっと|きりっと[1],,onomatopoeic or mimetic word,,,
 SENSE_ENG,2173940,"stiff and slackless
 tense without any looseness",,,,,,,,
 SENSE_POL,2173940,"sztywny i spięty
@@ -1281315,8 +1281347,11 @@ BEGIN,1747190,,,,,,,,,
 KANJI,1747190,活物,,,,,,,,
 READING,1747190,HIRAGANA,かつぶつ,katsubutsu,-,,,,,
 SENSE_COMMON,1747190,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1747190,living being,,,,,,,,
-SENSE_POL,1747190,żywa istota,,,,,,,,
+SENSE_ENG,1747190,"living thing
+living creature
+organism",,,,,,,,
+SENSE_POL,1747190,"żywa istota
+organizm",,,,,,,,
 END,1747190,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1286989,6 +1287024,11 @@ subordinate part",,,,,,,,
 SENSE_POL,1393020,"pomniejszy wykonawca
 podrzędny gawędziarz
 część podrzędna",,,,,,,,
+SENSE_COMMON,1393020,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1393020,"lowest rank of rakugo storyteller
+storyteller of this rank",,,,,,,,
+SENSE_POL,1393020,"najniższa ranga gawędziarza rakugo
+gawędziarz tej rangi",,,,,,,,
 END,1393020,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1379989,9 +1380029,19 @@ nf11",,
 SENSE_COMMON,1354250,,,"noun (common) (futsuumeishi)
 nouns which may take the genitive case particle 'no'",,,,,,
 SENSE_ENG,1354250,"top part
-surface",,,,,,,,
+upper part",,,,,,,,
 SENSE_POL,1354250,"górna część
-powierzchnia",,,,,,,,
+część górna",,,,,,,,
+SENSE_COMMON,1354250,,,"noun (common) (futsuumeishi)
+nouns which may take the genitive case particle 'no'",,,,,,
+SENSE_ENG,1354250,"higher level (in an organizational hierarchy)
+upper echelon",,,,,,,,
+SENSE_POL,1354250,wyższy szczebel,w hierarchii organizacyjnej,,,,,,,
+SENSE_COMMON,1354250,,,"noun (common) (futsuumeishi)
+nouns which may take the genitive case particle 'no'",,,,,,
+SENSE_ENG,1354250,"surface
+face",,,,,,,,
+SENSE_POL,1354250,powierzchnia,,,,,,,,
 END,1354250,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1412841,6 +1412891,12 @@ SENSE_POL,1847440,"doganiać
 wywierać nacisk
 wywrzeć nacisk
 naciskać",,,,,,,,
+SENSE_COMMON,1847440,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1847440,"to chase up (a hill, tree, etc.)
+to drive (someone or something) to higher ground",,,,,,,,
+SENSE_POL,1847440,"wspinać się (na wzgórze, drzewo itp.)
+doprowadzić (kogoś lub coś) na wyżej położony teren",,,,,,,,
 END,1847440,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1506188,7 +1506244,7 @@ SENSE_POL,1447020,"rzucać do
 wrzucić do",,,,,,,,
 SENSE_COMMON,1447020,,,"Godan verb with 'mu' ending
 transitive verb",,baseball,,,,
-SENSE_ENG,1447020,to throw a large number of pitches (in practice),,,,,,,,
+SENSE_ENG,1447020,to throw (a large number of practice pitches),,,,,,,,
 SENSE_POL,1447020,wykonać dużą liczbę rzutów,podczas treningu,,,,,,,
 END,1447020,,,,,,,,,
 ,,,,,,,,,,
@@ -1552156,9 +1552212,25 @@ SENSE_ENG,2081070,pushing back one's opponent while locked in close quarters,,,,
 SENSE_POL,2081070,odpychanie przeciwnika podczas walki w zwarciu,,,,,,,,
 SENSE_COMMON,2081070,,,suffix,,,,,,
 SENSE_ENG,2081070,"having a tendency towards
-being close to",,,,,,,,
+being close to
+leaning towards",,,,,,,,
 SENSE_POL,2081070,"mieć tendencję w kierunku
-będąc blisko do",,,,,,,,
+mieć tendencję w kierunku skłonność do
+będąc blisko do
+skłaniający się ku",,,,,,,,
+SENSE_COMMON,2081070,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,2081070,"gathering (of people)
+turnout",,,,,,,,
+SENSE_POL,2081070,"zgromadzenie (ludzi)
+frekwencja",,,,,,,,
+SENSE_COMMON,2081070,,,noun (common) (futsuumeishi),see|-|1778190|1|寄り付き|-|寄り付き[1],stock market,abbreviation,,,
+SENSE_ENG,2081070,"opening trade
+opening price",,,,,,,,
+SENSE_POL,2081070,"otwarcie sesji
+cena otwarcia",,,,,,,,
+SENSE_COMMON,2081070,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,2081070,cluster of skin eruptions (e.g. heat rash),,,,,,,,
+SENSE_POL,2081070,ognisko zmian skórnych,np. wysypka cieplna,,,,,,,
 END,2081070,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1632758,12 +1632830,14 @@ END,2846527,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1810630,,,,,,,,,
 KANJI,1810630,更生施設,,,,,,,,
-KANJI,1810630,更正施設,search-only kanji form,,,,,,,
+KANJI,1810630,更正施設,word containing irregular kanji usage,,,,,,,
 READING,1810630,HIRAGANA,こうせいしせつ,kousei shisetsu,-,,,,,
 SENSE_COMMON,1810630,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1810630,"rehabilitation facilities
+SENSE_ENG,1810630,"rehabilitation facility
 halfway house",,,,,,,,
-SENSE_POL,1810630,ośrodek resocjalizacji,,,,,,,,
+SENSE_POL,1810630,"ośrodek rehabilitacyjny
+ośrodek resocjalizacji
+ośrodek resocjalizacyjny",,,,,,,,
 END,1810630,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1941175,6 +1941249,10 @@ SENSE_POL,2173930,"mający schludny wygląd
 sztywny
 napięty
 elegancko (np. ubrany)",często きりっとした,,,,,,,
+SENSE_COMMON,2173930,,,"adverb (fukushi)
+noun or participle which takes the aux. verb suru",,,onomatopoeic or mimetic word,,,
+SENSE_ENG,2173930,crisp and refreshing (of a chilled drink),,,,,,,,
+SENSE_POL,2173930,orzeźwiający i rześki,o schłodzonym napoju,,,,,,,
 END,2173930,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2046984,9 +2047062,10 @@ END,1516590,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1008060,,,,,,,,,
 READING,1008060,HIRAGANA,つかつか,tsuka tsuka,-,,,,,
+READING,1008060,KATAKANA,ツカツカ,tsuka tsuka,-,,,,,
 SENSE_COMMON,1008060,,,"adverb (fukushi)
 adverb taking the 'to' particle",,,onomatopoeic or mimetic word,,,
-SENSE_ENG,1008060,"walking briskly
+SENSE_ENG,1008060,"briskly (walking)
 determinedly",,,,,,,,
 SENSE_POL,1008060,"szybkim krokiem
 chodzić energicznie
@@ -2048796,6 +2048875,11 @@ to refuse",,,,,,,,
 SENSE_POL,2012590,"odrzucać
 odmawiać
 nie zgodzić się",,,,,,,,
+SENSE_COMMON,2012590,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,2012590,to shove away,,,,,,,,
+SENSE_POL,2012590,"odsunąć
+odepchnąć",,,,,,,,
 END,2012590,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2063373,6 +2063457,11 @@ SENSE_ENG,1202330,"illustration
 drawing",,,,,,,,
 SENSE_POL,1202330,"ilustracja
 rysunek",,,,,,,,
+SENSE_COMMON,1202330,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1202330,"plan (of a building, garden, plot of land, etc.)
+pictorial map",,,,,,,,
+SENSE_POL,1202330,"plan (budynku, ogrodu, działki itp.)
+mapa poglądowa",,,,,,,,
 END,1202330,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2133011,9 +2133100,21 @@ KANJI,1671270,荒事,,"news2
 nf37",,,,,,
 READING,1671270,HIRAGANA,あらごと,aragoto,-,,,"news2
 nf37",,
+SENSE_COMMON,1671270,,,noun (common) (futsuumeishi),,kabuki,,,,
+SENSE_ENG,1671270,"aragoto
+(exaggerated) rough style of acting featuring tropes like valor and fierceness|expl",,,,,,,,
+SENSE_POL,1671270,"aragoto
+(przesadzony) szorstki styl gry aktorskiej, charakteryzujący się takimi motywami jak waleczność i zaciętość|expl",,,,,,,,
+SENSE_COMMON,1671270,,,noun (common) (futsuumeishi),,kabuki,,,,
+SENSE_ENG,1671270,"aragoto-style play
+genre dealing with valiant warriors, fierce gods, etc.",,,,,,,,
+SENSE_POL,1671270,"sztuka w stylu aragoto
+gatunek poświęcony dzielnym wojownikom, groźnym bogom itp.",,,,,,,,
 SENSE_COMMON,1671270,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1671270,(theatrical) fighting scene,,,,,,,,
-SENSE_POL,1671270,teatralna scena walki,,,,,,,,
+SENSE_ENG,1671270,"rough action
+use of force",,,,,,,,
+SENSE_POL,1671270,"brutalne działania
+użycie siły",,,,,,,,
 END,1671270,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2319656,7 +2319757,9 @@ END,2873796,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2873797,,,,,,,,,
+KANJI,2873797,ふき味噌,,,,,,,,
 KANJI,2873797,蕗味噌,,,,,,,,
+KANJI,2873797,フキ味噌,search-only kanji form,,,,,,,
 READING,2873797,HIRAGANA,ふきみそ,fukimiso,-,,,,,
 SENSE_COMMON,2873797,,,noun (common) (futsuumeishi),,"food, cooking",,,,
 SENSE_ENG,2873797,"butterbur shoot miso
