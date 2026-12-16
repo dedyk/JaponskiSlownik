@@ -1,4 +1,4 @@
-HEADER,1.10,2026-12-15,,,,,,,,
+HEADER,1.10,2026-12-16,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -69273,9 +69273,12 @@ END,2546100,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,2403780,,,,,,,,,
-READING,2403780,HIRAGANA,もちもち,mochi mochi,-,,,,,
+READING,2403780,HIRAGANA,もちもち,mochi mochi,-,,,spec2,,
+READING,2403780,KATAKANA,モチモチ,mochi mochi,-,,,spec2,,
 SENSE_COMMON,2403780,,,"nouns which may take the genitive case particle 'no'
-noun or participle which takes the aux. verb suru",,,onomatopoeic or mimetic word,,,
+noun or participle which takes the aux. verb suru
+adverb (fukushi)
+adverb taking the 'to' particle",,,onomatopoeic or mimetic word,,,
 SENSE_ENG,2403780,"springy (texture)
 doughy
 elastic",,,,,,,,
@@ -69283,6 +69286,14 @@ SENSE_POL,2403780,"elastyczny (materiał)
 ciastowaty
 rozciągliwy
 giętki",,,,,,,,
+SENSE_COMMON,2403780,,,"nouns which may take the genitive case particle 'no'
+noun or participle which takes the aux. verb suru
+adverb (fukushi)
+adverb taking the 'to' particle",,,onomatopoeic or mimetic word,,,
+SENSE_ENG,2403780,"plump
+fleshy",,,,,,,,
+SENSE_POL,2403780,"pulchny
+mięsisty",,,,,,,,
 END,2403780,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -314404,8 +314415,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-15,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-15,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-16,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-16,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -611836,7 +611847,7 @@ to turn in",,,,,,,,
 SENSE_POL,1338180,"oddać
 oddawać",np. wypracowanie,,,,,,,
 SENSE_COMMON,1338180,,,"Godan verb with 'su' ending
-transitive verb",see|-|1568900|-|あぶり出す|-|あぶり出す,,,,,
+transitive verb",see|-|1568900|1|あぶり出す|-|あぶり出す[1],,,,,
 SENSE_ENG,1338180,"to publish
 to make public",,,,,,,,
 SENSE_POL,1338180,"wydawać
@@ -779673,6 +779684,8 @@ END,2792670,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1850810,,,,,,,,,
 KANJI,1850810,仕立て上げる,,,,,,,,
+KANJI,1850810,仕立てあげる,search-only kanji form,,,,,,,
+KANJI,1850810,したて上げる,search-only kanji form,,,,,,,
 READING,1850810,HIRAGANA,したてあげる,shitate ageru,-,,,,,
 SENSE_COMMON,1850810,,,"Ichidan verb
 transitive verb",,,,,,
@@ -779681,7 +779694,16 @@ to set someone up (as)
 to prepare (e.g. someone for a role)
 ""to make (e.g. """"a man out of him"""")""
 to frame",,,,,,,,
-SENSE_POL,1850810,???,,,,,,,,
+SENSE_POL,1850810,"udawać, że ktoś jest
+wrobić kogoś (jako)
+przygotować (np. kogoś do roli)
+uczynić (np. z niego mężczyznę",,,,,,,,
+SENSE_COMMON,1850810,,,"Ichidan verb
+transitive verb",,,,,,
+SENSE_ENG,1850810,"to finish making (e.g. a garment)
+to make",,,,,,,,
+SENSE_POL,1850810,"dokończyć produkcję (np. ubrania)
+zrobić",,,,,,,,
 END,1850810,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -811742,7 +811764,7 @@ END,1233550,,,,,,,,,
 BEGIN,1234050,,,,,,,,,
 KANJI,1234050,競る,,"news1
 nf12",,,,,,
-KANJI,1234050,糶る,,,,,,,,
+KANJI,1234050,糶る,rarely used kanji form,,,,,,,
 READING,1234050,HIRAGANA,せる,seru,-,,,"news1
 nf12",,
 SENSE_COMMON,1234050,,,"Godan verb with 'ru' ending
@@ -1046657,6 +1046679,10 @@ SENSE_POL,1568900,"odsłonić
 odsłaniać
 odkrywać (np. dowody)
 wydobyć na światło dzienne",,,,,,,,
+SENSE_COMMON,1568900,,,"Godan verb with 'su' ending
+transitive verb",,,,,,
+SENSE_ENG,1568900,to reveal (invisible writing or pictures) by heating,,,,,,,,
+SENSE_POL,1568900,ujawnić (niewidoczny tekst lub obrazy) poprzez podgrzanie,,,,,,,,
 END,1568900,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1360537,9 +1360563,13 @@ READING,1342000,HIRAGANA,じゅんぶんがく,junbungaku,-,,,"news2
 nf32
 spec2",,
 SENSE_COMMON,1342000,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1342000,"pure literature
+SENSE_ENG,1342000,"literary writing
+serious literature
+pure literature
 belles-lettres",,,,,,,,
 SENSE_POL,1342000,"literatura piękna
+twórczość literacka
+literatura poważna
 beletrystyka",,,,,,,,
 END,1342000,,,,,,,,,
 ,,,,,,,,,,
@@ -1415305,6 +1415335,20 @@ nf03",,
 SENSE_COMMON,1376010,,,adjectival nouns or quasi-adjectives (keiyodoshi),,,,,,
 SENSE_ENG,1376010,political,,,,,,,,
 SENSE_POL,1376010,polityczny,,,,,,,,
+SENSE_COMMON,1376010,,,adjectival nouns or quasi-adjectives (keiyodoshi),,,,,,
+SENSE_ENG,1376010,"pragmatic
+practical
+realistic",,,,,,,,
+SENSE_POL,1376010,"pragmatyczny
+praktyczny
+realistyczny",,,,,,,,
+SENSE_COMMON,1376010,,,adjectival nouns or quasi-adjectives (keiyodoshi),,,,,,
+SENSE_ENG,1376010,"shrewd (e.g. in negotiations)
+politic
+strategical",,,,,,,,
+SENSE_POL,1376010,"przebiegły (np. w negocjacjach)
+roztropny
+strategiczny",,,,,,,,
 END,1376010,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2099509,7 +2099553,7 @@ END,1043300,,,,,,,,,
 BEGIN,2772190,,,,,,,,,
 READING,2772190,HIRAGANA,もっちり,mocchiri,-,,,,,
 SENSE_COMMON,2772190,,,"nouns which may take the genitive case particle 'no'
-noun or participle which takes the aux. verb suru",see|-|2403780|-|-|もちもち|もちもち,,,,,
+noun or participle which takes the aux. verb suru",see|-|2403780|1|-|もちもち|もちもち[1],,,,,
 SENSE_ENG,2772190,"springy (texture)
 puffy",,,,,,,,
 SENSE_POL,2772190,"sprężysty (konsystencja)
@@ -2314544,10 +2314588,17 @@ END,1701440,,,,,,,,,
 BEGIN,2172060,,,,,,,,,
 KANJI,2172060,形だけ,,,,,,,,
 READING,2172060,HIRAGANA,かたちだけ,katachidake,-,,,,,
-SENSE_COMMON,2172060,,,"expressions (phrases, clauses, etc.)",,,,,,
-SENSE_ENG,2172060,merely for form's sake,,,,,,,,
-SENSE_POL,2172060,"tylko ze względu na formę
-tylko dla zachowania formy",,,,,,,,
+SENSE_COMMON,2172060,,,"expressions (phrases, clauses, etc.)
+nouns which may take the genitive case particle 'no'",,,,,,
+SENSE_ENG,2172060,"merely for form's sake
+just for show
+token
+perfunctory",,,,,,,,
+SENSE_POL,2172060,"tylko dla pozoru
+tylko na pokaz
+symboliczny
+pobieżny
+powierzchowny",,,,,,,,
 END,2172060,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
