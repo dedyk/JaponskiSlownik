@@ -1,4 +1,4 @@
-HEADER,1.10,2026-12-17,,,,,,,,
+HEADER,1.10,2026-12-18,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1467640,,,,,,,,,
@@ -71830,7 +71830,7 @@ END,1419170,,,,,,,,,
 BEGIN,1729140,,,,,,,,,
 KANJI,1729140,縫製,,"news1
 nf24",,,,,,
-KANJI,1729140,縫成,,,,,,,,
+KANJI,1729140,縫成,rarely used kanji form,,,,,,,
 READING,1729140,HIRAGANA,ほうせい,housei,-,,,"news1
 nf24",,
 SENSE_COMMON,1729140,,,"noun (common) (futsuumeishi)
@@ -314416,8 +314416,8 @@ BEGIN,9999999,,,,,,,,,
 KANJI,9999999,ＪＭｄｉｃｔ,,,,,,,,
 READING,9999999,KATAKANA,ジェイエムディクト,jeiemudikuto,-,,,,,
 SENSE_COMMON,9999999,,,unclassified,,,,,,
-SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-17,,,,,,,,
-SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-17,,,,,,,,
+SENSE_ENG,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-18,,,,,,,,
+SENSE_POL,9999999,Japanese-Multilingual Dictionary Project - Creation Date: 2026-12-18,,,,,,,,
 END,9999999,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -583431,6 +583431,9 @@ SENSE_COMMON,1015390,,,adjectival nouns or quasi-adjectives (keiyodoshi),,,,,,
 SENSE_ENG,1015390,active,,,,,,,,
 SENSE_POL,1015390,"aktywny
 czynny",ang: active,,,,,,,
+SENSE_COMMON,1015390,,,noun (common) (futsuumeishi),,grammar,,,,
+SENSE_ENG,1015390,active voice,,,,,,,,
+SENSE_POL,1015390,strona czynna,,,,,,,,
 END,1015390,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -675214,8 +675217,8 @@ BEGIN,1355000,,,,,,,,,
 KANJI,1355000,乗り遅れる,,"ichi1
 news2
 nf47",,,,,,
-KANJI,1355000,乗りおくれる,,,,,,,,
-KANJI,1355000,乗遅れる,,,,,,,,
+KANJI,1355000,乗りおくれる,search-only kanji form,,,,,,,
+KANJI,1355000,乗遅れる,search-only kanji form,,,,,,,
 READING,1355000,HIRAGANA,のりおくれる,nori okureru,-,,,"ichi1
 news2
 nf47",,
@@ -983933,16 +983936,15 @@ KANJI,1589970,書き取り,,ichi1,,,,,,
 KANJI,1589970,書取,,ichi1,,,,,,
 READING,1589970,HIRAGANA,かきとり,kaki tori,-,,,ichi1,,
 SENSE_COMMON,1589970,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1589970,"writing down from other written material
-writing kanji text from hiragana",,,,,,,,
-SENSE_POL,1589970,"odpisywanie (z czegoś)
-przepisywanie (z czegoś)
-pisanie słowa w kanji z hiragana",,,,,,,,
-SENSE_COMMON,1589970,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1589970,"transcription (of spoken material)
+SENSE_ENG,1589970,"transcription (of written or spoken material)
 dictation",,,,,,,,
-SENSE_POL,1589970,"transkrypcja (z ustnych materiałów)
+SENSE_POL,1589970,"transkrypcja (tekstu pisanego lub wypowiedzi ustnej)
 dyktando",,,,,,,,
+SENSE_COMMON,1589970,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1589970,"writing (kana words) in kanji
+kanji writing test",,,,,,,,
+SENSE_POL,1589970,"zapisywanie (słów zapisanych w kanie) za pomocą znaków kanji
+test z pisania znaków kanji",,,,,,,,
 END,1589970,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -993482,6 +993484,12 @@ SENSE_POL,1520890,Biegun Północny,,,,,,,,
 SENSE_COMMON,1520890,,,noun (common) (futsuumeishi),see|-|1520920|-|北極圏|-|北極圏,,abbreviation,,,
 SENSE_ENG,1520890,the Arctic,,,,,,,,
 SENSE_POL,1520890,Arktyka,,,,,,,,
+SENSE_COMMON,1520890,,,noun (common) (futsuumeishi),,astronomy,,,,
+SENSE_ENG,1520890,north celestial pole,,,,,,,,
+SENSE_POL,1520890,północny biegun niebieski,,,,,,,,
+SENSE_COMMON,1520890,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1520890,north magnetic pole,,,,,,,,
+SENSE_POL,1520890,magnetyczny biegun północny,,,,,,,,
 END,1520890,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1042612,10 +1042620,15 @@ END,1128760,,,,,,,,,
 ,,,,,,,,,,
 BEGIN,1128860,,,,,,,,,
 READING,1128860,KATAKANA,マニフェスト,manifesuto,-,,,gai1,,
-READING,1128860,KATAKANA,マニュフェスト,manyufesuto,-,,word containing irregular kana usage,,,
+READING,1128860,KATAKANA,マニュフェスト,manyufesuto,-,,search-only kana form,,,
 SENSE_COMMON,1128860,,,noun (common) (futsuumeishi),,,,,,
 SENSE_ENG,1128860,manifesto,,,,,,,,
 SENSE_POL,1128860,manifest,ang: manifesto,,,,,,,
+SENSE_COMMON,1128860,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,1128860,"election manifesto
+election platform",,,,,,,,
+SENSE_POL,1128860,"program wyborczy
+platforma wyborcza",,,,,,,,
 END,1128860,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -1825725,8 +1825738,13 @@ END,2108680,,,,,,,,,
 BEGIN,2036790,,,,,,,,,
 READING,2036790,KATAKANA,ポーション,pooshon,-,,,,,
 SENSE_COMMON,2036790,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,2036790,portion,,,,,,,,
-SENSE_POL,2036790,porcja,ang: portion,,,,,,,
+SENSE_ENG,2036790,"portion
+share",,,,,,,,
+SENSE_POL,2036790,"część
+udział",ang: portion,,,,,,,
+SENSE_COMMON,2036790,,,noun (common) (futsuumeishi),,,,,,
+SENSE_ENG,2036790,serving (of food),,,,,,,,
+SENSE_POL,2036790,porcja jedzenia,ang: portion,,,,,,,
 END,2036790,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
@@ -2185766,8 +2185784,11 @@ END,2039780,,,,,,,,,
 BEGIN,1524390,,,,,,,,,
 KANJI,1524390,麻袋,,,,,,,,
 READING,1524390,HIRAGANA,あさぶくろ,asabukuro,-,,,,,
+READING,1524390,HIRAGANA,またい,matai,-,,,,,
 SENSE_COMMON,1524390,,,noun (common) (futsuumeishi),,,,,,
-SENSE_ENG,1524390,jute bag,,,,,,,,
+SENSE_ENG,1524390,"jute bag
+gunny sack
+burlap sack",,,,,,,,
 SENSE_POL,1524390,"torba wykonany z juty
 torba z juty
 worek z juty",,,,,,,,
@@ -2266013,7 +2266034,7 @@ END,1689120,,,,,,,,,
 BEGIN,2133550,,,,,,,,,
 KANJI,2133550,政権公約,,,,,,,,
 READING,2133550,HIRAGANA,せいけんこうやく,seiken kouyaku,-,,,,,
-SENSE_COMMON,2133550,,,noun (common) (futsuumeishi),see|-|1128860|-|-|マニフェスト|マニフェスト,,,,,
+SENSE_COMMON,2133550,,,noun (common) (futsuumeishi),see|-|1128860|1|-|マニフェスト|マニフェスト[1],,,,,
 SENSE_ENG,2133550,"policy statement
 manifesto",,,,,,,,
 SENSE_POL,2133550,"deklaracja polityczna
@@ -2315969,9 +2315990,15 @@ READING,1004020,HIRAGANA,ぐうぐう,guu guu,-,,,,,
 SENSE_COMMON,1004020,,,"adverb (fukushi)
 adverb taking the 'to' particle",,,onomatopoeic or mimetic word,,,
 SENSE_ENG,1004020,"fast (asleep)
-snoring or grumbling sound",,,,,,,,
+snoring loudly",,,,,,,,
 SENSE_POL,1004020,"szybkie zaśnięcie
-odgłos chrapania lub pomrukiwania",,,,,,,,
+głośne chrapanie",,,,,,,,
+SENSE_COMMON,1004020,,,"adverb (fukushi)
+adverb taking the 'to' particle",,,onomatopoeic or mimetic word,,,
+SENSE_ENG,1004020,"growling (of an empty stomach)
+rumbling",,,,,,,,
+SENSE_POL,1004020,"burczenie (pustego żołądka)
+brzęczenie",,,,,,,,
 END,1004020,,,,,,,,,
 ,,,,,,,,,,
 ,,,,,,,,,,
